@@ -1,0 +1,24 @@
+# Edward Amirain 与 Vaynerov Technologies
+
+我是 Edward Amirain，软件工程师。2024 年 1 月，我创办了 Vaynerov Technologies。我们为客户开发移动应用、网页平台和 AI 产品。软件以客户自己的品牌上线，云服务账号由客户持有。[工作室与创始人介绍（英文）](https://vaynerov.com/about#founder)
+
+## 看一个实际项目
+
+White Knight Auction 的竞拍者可以从图录进入在线竞拍厅，在浏览器里出价。拍卖师和记录员看到的是同一场拍卖的数据。我们为这家拍卖行设计、开发并运营这套平台。[项目案例（英文）](https://vaynerov.com/work/white-knight-auction) · [拍卖行对开发团队的介绍（英文）](https://whiteknightauction.com/about)
+
+## 怎样把一个想法说清楚？
+
+不用先写一份完整的需求文档。挑一个每天都会发生的场景，说清楚谁在操作、现在怎么做、哪里容易出错，以及怎样判断问题解决了。
+
+以一家虚构的维修店为例，可以这样写给开发团队：
+
+> 我们有两家门店，共用一位上门维修师傅。现在两边的前台各记一本预约簿。如果两家门店的前台同时给不同的客户预约周三上午十点，系统只能确认其中一单，并告诉另一家门店这个时段已被占用。谁有权改期，我们还没定。
+
+有了这几句话，团队就能讨论一个具体问题：两家门店同时提交预约，各自应该看到什么？至于改期规则，可以先列为待定事项。[项目需求简表（英文，可下载填写结果）](https://vaynerov.com/resources/project-brief.html)
+
+- **项目已经开工，要改需求？** 用[中英双语需求变更单](https://github.com/vayner0v/vayner0v/blob/main/worksheets/scope-change-zh-en.md)写下哪些情况受影响、怎样验收、由谁批准。
+- **准备交接软件？** 可以请接手的同事按[版本发布交接练习（含简体中文）](https://gist.github.com/vayner0v/6e6765cc144f87b2d9fbd35219bd2f13)在测试环境里改一个错字，再一起确认谁能批准发布、出了问题如何恢复到上一版。
+
+想聊聊你的项目？可以到[工作室联系页（英文）](https://vaynerov.com/contact)告诉我们，你希望谁能完成哪件事。
+
+本页在 AI 协助下整理。
