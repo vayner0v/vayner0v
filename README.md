@@ -26,6 +26,7 @@ These are public studio Lab projects and engineering experiments.
 | [Blueprint](https://vaynerov.com/blueprint) | Product architecture and planning, with project estimates calculated by a rules-based engine. Reference blueprints are available to explore. |
 | [Orrery](https://vaynerov.com/orrery) | An interactive satellite visualization that propagates orbital elements in the browser. |
 | [Backbone](https://vaynerov.com/backbone) | A visualization of internet networks and their relationships, with live BGP updates from RIPE route collectors. |
+| [Starforge](https://vaynerov.com/games/starforge) | A pipe rotation game. The [German and Italian classroom puzzle](worksheets/starforge-de-it.md) asks why the same pipe layout can take three moves or five. |
 
 
 I write about the implementation and tradeoffs in the [Vaynerov Journal](https://vaynerov.com/articles). Start with [how Blueprint keeps pricing outside the language model](https://vaynerov.com/articles/an-ai-architect-with-honest-prices), or join the engineering discussion on [Vaynerov’s DEV page](https://dev.to/vaynerov).
