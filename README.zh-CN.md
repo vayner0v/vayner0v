@@ -19,6 +19,10 @@ White Knight Auction 的竞拍者可以从图录进入在线竞拍厅，在浏�
 - **项目已经开工，要改需求？** 用[中英双语需求变更单](https://github.com/vayner0v/vayner0v/blob/main/worksheets/scope-change-zh-en.md)写下哪些情况受影响、怎样验收、由谁批准。
 - **准备交接软件？** 可以请接手的同事按[版本发布交接练习（含简体中文）](https://gist.github.com/vayner0v/6e6765cc144f87b2d9fbd35219bd2f13)在测试环境里改一个错字，再一起确认谁能批准发布、出了问题如何恢复到上一版。
 
+## 工作室实验室
+
+[台北跨年时，去哪个目录找卫星观测？（繁体中文）](worksheets/goes-taipei-midnight.zh-Hant.md) 从 NOAA 的两个闪电观测文件入手，把台北的午夜换算成 UTC，再从文件名读出观测开始、结束和文件创建的时间。
+
 想聊聊你的项目？可以到[工作室联系页（英文）](https://vaynerov.com/contact)告诉我们，你希望谁能完成哪件事。
 
 本页在 AI 协助下整理。
