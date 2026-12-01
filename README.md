@@ -34,6 +34,8 @@ I write about the implementation and tradeoffs in the [Vaynerov Journal](https:/
 
 ## Engineering notes
 
+[Which Swiss municipality is this parcel going to?](examples/gemeindeimport-de-ch/) is a German exercise for teams importing CSV files. Four shipments have a clear destination. The fifth label says only “Buchs”.
+
 [O ZIP mudou. A coleção também?](examples/integridade-de-acervos-pt/) is a ten-minute exercise in Portuguese for people receiving digital collections. Three sample deliveries let you find a missing file, an extra file and a one-byte change.
 
 [この見積書は、どの版の図面を見て作ったか](examples/drawing-revisions-ja/) is a Japanese guide for web agencies. Its runnable SQLite example shows which drawing a quote covered after a revised drawing and a delayed retry arrive.
