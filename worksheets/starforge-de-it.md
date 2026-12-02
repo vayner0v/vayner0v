@@ -54,4 +54,6 @@ Se puoi ruotare solo in senso orario, A richiede tre mosse e B ne richiede ancor
 
 **Per continuare.** Questo esercizio su carta riprende le regole di rotazione di Starforge. Nel gioco, ogni mossa riscalda la forgia. La griglia è stata ideata per questa scheda. [Gioco e istruzioni in tedesco](https://vaynerov.com/de/games/starforge) · [Gioco e istruzioni in inglese](https://vaynerov.com/games/starforge)
 
+Che cosa cambia se un comando ruota due pezzi contemporaneamente? [Due frecce, sedici posizioni](../examples/frecce-accoppiate-it/) propone una nuova sfida su carta e un simulatore da usare anche senza connessione.
+
 Spiel und Übung von Vaynerov Technologies, gegründet von Edward Amirain. Das Arbeitsblatt entstand mit KI-Unterstützung. · Gioco e scheda di Vaynerov Technologies, fondata da Edward Amirain. La scheda è stata preparata con l'aiuto dell'IA.

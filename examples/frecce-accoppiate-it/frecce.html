@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Due frecce · Laboratorio di Vaynerov Technologies</title>
+<style>
+* {box-sizing: border-box}
+body {max-width: 44rem; margin: 2rem auto; padding: 0 1rem; background: #faf8f2; color: #182d2a; font: 1.05rem/1.5 "Trebuchet MS", system-ui, sans-serif}
+h1 {font: bold clamp(2rem, 7vw, 3.6rem)/1.1 Georgia, serif; margin: 0 0 .7rem}
+h2 {font-size: 1.25rem; margin: 1.5rem 0 .4rem}
+p {margin: .5rem 0 1rem}
+.pair {display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .7rem; margin: 1.2rem 0 .5rem}
+.dial {background: #e7efea; border: 1px solid #a7b9b2; padding: .8rem .25rem; text-align: center; border-radius: .35rem}
+.dial strong {display: block; font-size: 1.25rem}
+.arrow {display: block; font: 3.7rem/1.25 system-ui, sans-serif}
+.controls {display: flex; flex-wrap: wrap; gap: .5rem}
+button {padding: .65rem 1rem; font: inherit; border-radius: .3rem; background: #17594f; color: white; border: 1px solid #17594f; cursor: pointer}
+button:last-child {background: transparent; color: #194940}
+button:focus-visible,summary:focus-visible,a:focus-visible {outline: 3px solid #9a4900; outline-offset: 3px}
+#status {min-height: 1.6em; margin: .4rem 0 .95rem}
+summary {cursor: pointer; font-weight: bold}
+details {margin: 1.4rem 0}
+footer {font-size: .92rem; margin-top: 1.8rem}
+a {color: #15574f}
+</style>
+</head>
+<body>
+<main>
+<h1>Due frecce</h1>
+<p>Entrambe partono da nord. Prova a portare la sinistra a sud e la destra a nord in due mosse. Poi riparti: riuscirai a ottenere <strong>nord, est</strong>?</p>
+<h2>I comandi</h2>
+<p><strong>Insieme</strong> ruota entrambe le frecce di un quarto di giro in senso orario. <strong>Opposte</strong> ruota la sinistra di un quarto in senso orario e la destra di un quarto in senso antiorario.</p>
+<div class="pair">
+ <div class="dial">Sinistra<span class="arrow" aria-hidden="true">↑</span><strong id="left">nord</strong></div>
+ <div class="dial">Destra<span class="arrow" aria-hidden="true">↑</span><strong id="right">nord</strong></div>
+</div>
+<p id="status" role="status" aria-atomic="true">Mosse: 0. Sinistra: nord. Destra: nord.</p>
+<div class="controls"><button id="together" type="button">Insieme</button><button id="opposite" type="button">Opposte</button><button id="reset" type="button">Ricomincia</button></div>
+<noscript><p>Per usare i pulsanti, attiva JavaScript. Puoi anche provare i due comandi muovendo due frecce di carta.</p></noscript>
+<details><summary>Un indizio</summary><p>Dopo ogni mossa chiediti su quale asse si trova ciascuna freccia: nord–sud oppure est–ovest?</p></details>
+<footer>Attività di Edward Amirain e <a href="https://vaynerov.com/about">Vaynerov Technologies</a>, ispirata a <a href="https://vaynerov.com/games/starforge">Project Starforge</a>. Preparata con assistenza di IA.</footer>
+</main>
+<script>
+const directions = ["nord", "est", "sud", "ovest"];
+const arrows = ["↑", "→", "↓", "←"];
+const symbols = document.querySelectorAll(".arrow");
+let left = 0;
+let right = 0;
+let moves = 0;
+function show() {
+  symbols[0].textContent = arrows[left];
+  symbols[1].textContent = arrows[right];
+  document.getElementById("left").textContent = directions[left];
+  document.getElementById("right").textContent = directions[right];
+  document.getElementById("status").textContent =
+    "Mosse: " + moves + ". Sinistra: " + directions[left] + ". Destra: " + directions[right] + ".";
+}
+function turn(rightStep) {
+  left = (left + 1) % 4;
+  right = (right + rightStep + 4) % 4;
+  moves += 1;
+  show();
+}
+document.getElementById("together").addEventListener("click", () => turn(1));
+document.getElementById("opposite").addEventListener("click", () => turn(-1));
+document.getElementById("reset").addEventListener("click", () => {
+  left = 0;
+  right = 0;
+  moves = 0;
+  show();
+});
+</script>
+</body>
+</html>
