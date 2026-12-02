@@ -1,0 +1,26 @@
+[
+  {
+    "source": "us",
+    "type": "origin",
+    "code": "us20003k7a",
+    "updateTime": 1442445178040,
+    "status": "UPDATE",
+    "properties": {
+      "eventtime": "2015-09-16T22:54:30.550Z",
+      "magnitude": "7.9",
+      "magnitude-type": "mwp"
+    }
+  },
+  {
+    "source": "us",
+    "type": "origin",
+    "code": "us20003k7a",
+    "updateTime": 1442445769040,
+    "status": "UPDATE",
+    "properties": {
+      "eventtime": "2015-09-16T22:54:31.290Z",
+      "magnitude": "8.3",
+      "magnitude-type": "mww"
+    }
+  }
+]

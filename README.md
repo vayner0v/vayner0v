@@ -25,6 +25,7 @@ These are public studio Lab projects and engineering experiments.
 | --- | --- |
 | [Blueprint](https://vaynerov.com/blueprint) | Product architecture and planning, with project estimates calculated by a rules-based engine. Reference blueprints are available to explore. |
 | [Orrery](https://vaynerov.com/orrery) | An interactive satellite visualization that propagates orbital elements in the browser. |
+| [Tremor](https://vaynerov.com/tremor) | Explore earthquakes at depth. A [Spanish guide to the Illapel earthquake](examples/illapel-revisiones-es/) uses two USGS records to show how the estimated start time changed by 740 milliseconds. |
 | [Backbone](https://vaynerov.com/backbone) | A visualization of internet networks and their relationships, with live BGP updates from RIPE route collectors. |
 | [Starforge](https://vaynerov.com/games/starforge) | A pipe rotation game. The [German and Italian classroom puzzle](worksheets/starforge-de-it.md) asks why the same pipe layout can take three moves or five. |
 
