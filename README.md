@@ -38,7 +38,7 @@ I write about the implementation and tradeoffs in the [Vaynerov Journal](https:/
 
 [O ZIP mudou. A coleção também?](examples/integridade-de-acervos-pt/) is a ten-minute exercise in Portuguese for people receiving digital collections. Three sample deliveries let you find a missing file, an extra file and a one-byte change.
 
-[この見積書は、どの版の図面を見て作ったか](examples/drawing-revisions-ja/) is a Japanese guide for web agencies. Its runnable SQLite example shows which drawing a quote covered after a revised drawing and a delayed retry arrive.
+[この見積書は、どの版の図面を見て作ったか](examples/drawing-revisions-ja/) is a Japanese guide for web agencies. Its runnable SQLite example shows which drawing a quote covered after a revised drawing and a delayed retry arrive. For teams printing product labels, [棚札のQRコード、同じ幅なら1セルは何ミリ？](examples/qr-labels-ja/) compares two QR images at the same print size.
 
 [Who can ship the next version?](https://gist.github.com/vayner0v/6e6765cc144f87b2d9fbd35219bd2f13) gives software buyers a handover exercise they can run with their team. It is available in English, Simplified Chinese and French.
 
