@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8">
+<meta name="author" content="Edward Amirain · Vaynerov Technologies">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أين يظهر عدد القطع في سطر الطلب؟</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #faf9f5; color: #192b34; font-family: Tahoma, Arial, sans-serif; line-height: 1.8; }
+  main { max-width: 40rem; margin: 2rem auto; padding: 0 1.15rem; }
+  h1 { font-size: clamp(1.65rem, 4vw, 2.25rem); line-height: 1.45; }
+  h2 { margin: 0; font-size: 1rem; font-weight: 600; }
+  select { margin-inline-start: .35rem; padding: .15rem .55rem; font: inherit; }
+  #comparison { margin-block: 1.25rem; border: 1px solid #b9c3bd; border-radius: .6rem; overflow: hidden; }
+  section { background: white; padding: .85rem 1.2rem; }
+  section + section { background: #edf6f2; border-top: 1px solid #b9c3bd; }
+  .order { margin: .2rem 0 0; font-size: clamp(1.45rem, 4vw, 1.9rem); }
+  pre { overflow: auto; background: #e9edef; padding: .55rem .8rem; font-size: 1rem; }
+  a { color: #07565b; }
+  footer { margin-top: 2rem; font-size: .9rem; }
+</style>
+<main>
+  <h1>أين يظهر عدد القطع في سطر الطلب؟</h1>
+  <p>اقرأ السطرين من اليمين إلى اليسار. في أيّهما يقع عدد القطع بجوار كلمة «قطع»؟</p>
+  <label hidden id="controls">عدد القطع
+    <select id="quantity"><option>3</option><option>5</option><option>8</option></select>
+  </label>
+  <div id="comparison">
+    <section>
+      <h2>قبل عزل رقم الطلب</h2>
+      <p class="order">الطلب <span>AB-1042</span> · <span data-count>3</span> قطع</p>
+    </section>
+    <section>
+      <h2>بعد عزل رقم الطلب</h2>
+      <p class="order">الطلب <bdi dir="ltr">AB-1042</bdi> · <span data-count>3</span> قطع</p>
+    </section>
+  </div>
+  <p>في السطر الأول يفصل رقم الطلب بين العدد وكلمة «قطع». في الثاني يبقى العدد بجوار الكلمة. النص نفسه في الحالتين. التغيير الوحيد هو عزل رقم الطلب باتجاهه المعروف من اليسار إلى اليمين.</p>
+  <pre dir="ltr"><code>&lt;bdi dir="ltr"&gt;AB-1042&lt;/bdi&gt;</code></pre>
+  <p>ضع الشرطة داخل العنصر لأنها جزء من رقم الطلب. اترك النقطة الوسطى والمسافتين خارج العنصر. وإذا كان الحقل اسمًا يدخله المستخدم ولا تعرف اتجاهه مسبقًا، فيمكنك استخدام <code dir="ltr">&lt;bdi&gt;</code> ليختار المتصفح الاتجاه تلقائيًا.</p>
+  <footer>
+    <p><bdi lang="en">Edward Amirain · Vaynerov Technologies</bdi><br>
+    أُعدّ هذا التمرين بمساعدة الذكاء الاصطناعي. بيانات الطلب افتراضية.</p>
+    <p><a href="https://www.w3.org/International/articles/inline-bidi-markup/">دليل W3C للنص ثنائي الاتجاه</a> ·
+    <a href="https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-bdi-element">تعريف العنصر في مواصفة HTML</a></p>
+  </footer>
+</main>
+<script>
+  const quantity = document.querySelector('#quantity');
+  quantity.addEventListener('change', () => {
+    for (const count of document.querySelectorAll('[data-count]')) {
+      count.textContent = quantity.value;
+    }
+  });
+  document.querySelector('#controls').hidden = false;
+</script>
+</html>

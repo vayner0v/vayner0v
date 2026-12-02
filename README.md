@@ -35,6 +35,8 @@ I write about the implementation and tradeoffs in the [Vaynerov Journal](https:/
 
 ## Engineering notes
 
+[أين يظهر عدد القطع في سطر الطلب؟](examples/order-id-ar/) is an Arabic browser exercise. Change the quantity on an order line and see how isolating its Latin identifier keeps the number beside its unit.
+
 [Which Swiss municipality is this parcel going to?](examples/gemeindeimport-de-ch/) is a German exercise for teams importing CSV files. Four shipments have a clear destination. The fifth label says only “Buchs”.
 
 [O ZIP mudou. A coleção também?](examples/integridade-de-acervos-pt/) is a ten-minute exercise in Portuguese for people receiving digital collections. Three sample deliveries let you find a missing file, an extra file and a one-byte change.
