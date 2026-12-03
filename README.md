@@ -36,6 +36,8 @@ I write about the implementation and tradeoffs in the [Vaynerov Journal](https:/
 
 ## Engineering notes
 
+[Can visitors still find a withdrawn quote in the catalogue?](examples/oral-history-search/) is an offline exercise for collection editors. Try removing one excerpt from two language editions, then look for it in the story and in search.
+
 [換了新網站，舊書籤還會跳到「票價」嗎？](examples/section-bookmarks-zh-hant/) is a Traditional Chinese guide for editors moving a website. Try two bookmarks for the same museum page and see why one still opens at the right heading after a redirect.
 
 [一張圖有兩個 QR Code，iOS App 該選哪一個？](examples/vision-qr-zh-hant/) is a Traditional Chinese guide for iOS developers. Four Swift tests check what a product-label importer should do with a blank image, a mismatched product and two codes in one picture.
