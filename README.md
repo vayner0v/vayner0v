@@ -36,6 +36,8 @@ I write about the implementation and tradeoffs in the [Vaynerov Journal](https:/
 
 ## Engineering notes
 
+[換了新網站，舊書籤還會跳到「票價」嗎？](examples/section-bookmarks-zh-hant/) is a Traditional Chinese guide for editors moving a website. Try two bookmarks for the same museum page and see why one still opens at the right heading after a redirect.
+
 [一張圖有兩個 QR Code，iOS App 該選哪一個？](examples/vision-qr-zh-hant/) is a Traditional Chinese guide for iOS developers. Four Swift tests check what a product-label importer should do with a blank image, a mismatched product and two codes in one picture.
 
 [أين يظهر عدد القطع في سطر الطلب؟](examples/order-id-ar/) is an Arabic browser exercise. Change the quantity on an order line and see how isolating its Latin identifier keeps the number beside its unit.
