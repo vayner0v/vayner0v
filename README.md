@@ -28,6 +28,7 @@ These are public studio Lab projects and engineering experiments.
 | [Tremor](https://vaynerov.com/tremor) | Explore earthquakes at depth. A [Spanish guide to the Illapel earthquake](examples/illapel-revisiones-es/) uses two USGS records to show how the estimated start time changed by 740 milliseconds. |
 | [Backbone](https://vaynerov.com/backbone) | A visualization of internet networks and their relationships, with live BGP updates from RIPE route collectors. |
 | [Starforge](https://vaynerov.com/games/starforge) | A pipe rotation game. The [German and Italian classroom puzzle](worksheets/starforge-de-it.md) asks why the same pipe layout can take three moves or five. |
+| [Tesseract](https://vaynerov.com/games/tesseract) | Four-dimensional chess. A [Polish chess-club worksheet](examples/zwiazanie-wiezy-pl/) asks which two moves a pinned rook can make across the boards. |
 
 
 I write about the implementation and tradeoffs in the [Vaynerov Journal](https://vaynerov.com/articles). Start with [how Blueprint keeps pricing outside the language model](https://vaynerov.com/articles/an-ai-architect-with-honest-prices), or join the engineering discussion on [Vaynerov’s DEV page](https://dev.to/vaynerov).
