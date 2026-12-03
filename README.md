@@ -36,6 +36,8 @@ I write about the implementation and tradeoffs in the [Vaynerov Journal](https:/
 
 ## Engineering notes
 
+[Zimmerwald reicht nicht aus · Un seul point ne suffit pas](examples/swiss-grid-checks/) uses three swisstopo control points to check a Swiss coordinate export. The German and French guide includes a small offline comparison tool.
+
 [Can visitors still find a withdrawn quote in the catalogue?](examples/oral-history-search/) is an offline exercise for collection editors. Try removing one excerpt from two language editions, then look for it in the story and in search.
 
 [換了新網站，舊書籤還會跳到「票價」嗎？](examples/section-bookmarks-zh-hant/) is a Traditional Chinese guide for editors moving a website. Try two bookmarks for the same museum page and see why one still opens at the right heading after a redirect.
