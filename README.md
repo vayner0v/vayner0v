@@ -55,6 +55,8 @@ I write about the implementation and tradeoffs in the [Vaynerov Journal](https:/
 
 [この見積書は、どの版の図面を見て作ったか](examples/drawing-revisions-ja/) is a Japanese guide for web agencies. Its runnable SQLite example shows which drawing a quote covered after a revised drawing and a delayed retry arrive. For teams printing product labels, [棚札のQRコード、同じ幅なら1セルは何ミリ？](examples/qr-labels-ja/) compares two QR images at the same print size.
 
+[日本語の保存ボタン、名前は英語のまま？](https://vaynerov-button-name-ja.easy-luck-0377.chatgpt.site) lets you switch a button between English and Japanese and inspect the name it exposes to assistive technology.
+
 [Who can ship the next version?](https://gist.github.com/vayner0v/6e6765cc144f87b2d9fbd35219bd2f13) gives software buyers a handover exercise they can run with their team. It is available in English, Simplified Chinese and French.
 
 [When does an online auction lot actually sell?](https://telegra.ph/When-does-an-online-auction-lot-actually-sell-11-27) follows a bid from its arrival to the auctioneer’s decision and explains which event the screens should trust.
