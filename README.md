@@ -37,6 +37,8 @@ I write about the implementation and tradeoffs in the [Vaynerov Journal](https:/
 
 ## Engineering notes
 
+[主專案還原了，箱子上的標籤是哪一版？](examples/git-submodule-handover-zh-hant/) · A Traditional Chinese exercise for teams taking over a Git repository and its submodule. Two offline backups let you recover the label printed by a particular release.
+
 [Zimmerwald reicht nicht aus · Un seul point ne suffit pas](examples/swiss-grid-checks/) uses three swisstopo control points to check a Swiss coordinate export. The German and French guide includes a small offline comparison tool.
 
 [Can visitors still find a withdrawn quote in the catalogue?](examples/oral-history-search/) is an offline exercise for collection editors. Try removing one excerpt from two language editions, then look for it in the story and in search.
