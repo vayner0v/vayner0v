@@ -37,6 +37,8 @@ I write about the implementation and tradeoffs in the [Vaynerov Journal](https:/
 
 ## Engineering notes
 
+[¿Cuándo se comprobó este servicio por última vez?](examples/revision-directorio-es/) is a Spanish exercise for community directory editors. Use five fictional listings to decide which provider to call before referring a reader.
+
 [Quelle vue partager pour citer la page 10 ?](examples/page-imprimee-iiif-fr/) is a French exercise for digital librarians. Compare two scans of an 1866 Swiss library volume and use its IIIF manifest to link directly to the printed page.
 
 [主專案還原了，箱子上的標籤是哪一版？](examples/git-submodule-handover-zh-hant/) · A Traditional Chinese exercise for teams taking over a Git repository and its submodule. Two offline backups let you recover the label printed by a particular release.
