@@ -1,0 +1,23 @@
+# Edward Amirain · Vaynerov Technologies
+
+J’ai fondé Vaynerov Technologies en janvier 2024. Nous concevons des applications web et mobiles. Nous travaillons aussi en marque blanche pour des agences qui souhaitent livrer un logiciel sous leur propre nom. Le client garde la main sur les comptes qui hébergent son produit. [Le studio et son fondateur](https://vaynerov.com/fr/a-propos) · [Le travail en marque blanche](https://vaynerov.com/fr/private-label)
+
+## Une question à poser avant de signer un devis
+
+Imaginez une association qui commande un site d’inscription. Un atelier de dix places affiche complet. Malik est le premier sur la liste d’attente, Chloé la deuxième. À 14 h, une personne annule et la place est proposée à Malik. Il a dix minutes pour l’accepter.
+
+Deux devis indiquent « gestion de la liste d’attente ». Demandez à chaque prestataire de montrer ce que verra l’équipe d’accueil dans ces deux cas.
+
+| Essai | Résultat attendu à l’accueil |
+| --- | --- |
+| Malik accepte à 14 h 09. | Il figure parmi les dix inscrits. Chloé est désormais première sur la liste d’attente. |
+| À 14 h 10, Malik n’a pas répondu. | La place est proposée à Chloé. Malik ne peut plus accepter la place avec son ancien lien. |
+
+Si l’un des devis prévoit que l’équipe appelle chaque personne et que l’autre inclut l’envoi automatique d’une offre qui expire, l’équipe d’accueil aura plus de travail avec la première solution. Demandez si le temps d’appel a été pris en compte dans la comparaison. Faites préciser dans le devis qui envoie l’offre, qui la clôt et comment l’accueil voit qu’une inscription est confirmée. Ces deux essais pourront servir à vérifier la livraison.
+
+## Deux outils pour les équipes de Suisse romande
+
+- **Comparer les offres en francs.** Faites varier la durée du contrat et le prix du dernier export. Le classeur montre comment ces deux hypothèses peuvent changer le choix du prestataire. Les prix sont fictifs. [Exercice et classeur Excel](examples/offres-logiciel-fr-ch/README.md)
+- **Vérifier un export cartographique.** Deux fichiers affichent le même écart après arrondi. L’un respecte la tolérance de l’exercice, l’autre la dépasse. Le jeu d’essai utilise trois points de référence de swisstopo et des écarts ajoutés pour la démonstration. [Exercice en français et en allemand, avec script de vérification](examples/swiss-grid-checks/handover.md)
+
+Présentation préparée avec l’aide de l’IA. [English](README.md) · [简体中文](README.zh-CN.md)
