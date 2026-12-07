@@ -30,6 +30,25 @@ Są to jedyne dwa legalne ruchy **białej wieży** w tej pozycji. W stronę *w* 
 
 </details>
 
-Pozycję ułożono specjalnie do tej karty. Możesz także zagrać w Tesseract i przeczytać, jak studio sprawdza legalność ruchów. [Gra Tesseract](https://vaynerov.com/games/tesseract) · [Opis silnika Vaynerov Technologies](https://vaynerov.com/articles/chess-in-four-dimensions) · [Związanie w szachach klasycznych, podręcznik AZS](https://szachy.azs.pl/wp-content/uploads/2023/11/AZS_OdPionkaDoHetmana_KSIAZKA_Cz2_Siec.pdf#page=7)
+## Czy legalny ruch ratuje wieżę?
+
+Tę samą linię związania można ustawić na zwykłej szachownicy. Ustaw białego króla na a1, białą wieżę na a2, czarną wieżę na a4 i czarnego króla na h8. Pozostałe pola są puste. Ruch białych.
+
+**[Pobierz pozycję i warianty (PGN)](https://raw.githubusercontent.com/vayner0v/vayner0v/main/examples/zwiazanie-wiezy-pl/wieza-na-a2.pgn)** i otwórz plik w programie szachowym. Przed odtworzeniem ruchów spróbuj przesunąć białą wieżę na b2, na a3 albo na a4. Które ruchy są legalne? Po którym czarne mogą od razu zbić białą wieżę z szachem?
+
+<details>
+<summary>Porównaj warianty na szachownicy 8 × 8</summary>
+
+Na **b2** wieża odsłoniłaby własnego króla. Ten ruch jest niedozwolony.
+
+Na **a3** wieża wciąż osłania króla, więc ruch jest legalny. Czarne mogą jednak zagrać **Wxa3+**. Białe tracą wieżę i muszą zejść królem z linii szacha. Mogą wybrać b1 albo b2.
+
+Na **a4** biała wieża od razu bije czarną. Czarny król stoi na h8 i nie może jej odbić w następnym ruchu.
+
+W polskim zapisie wieżę oznacza litera **W**, a w pliku PGN litera **R** (od angielskiego *rook*). Dlatego zapis **Wxa3+** zobaczysz w pliku jako **Rxa3+**.
+
+</details>
+
+Pozycję czterowymiarową ułożono specjalnie do karty pracy. Możesz także zagrać w Tesseract i przeczytać, jak studio sprawdza legalność ruchów. [Gra Tesseract](https://vaynerov.com/games/tesseract) · [Opis silnika Vaynerov Technologies](https://vaynerov.com/articles/chess-in-four-dimensions) · [Związanie w szachach klasycznych, podręcznik AZS](https://szachy.azs.pl/wp-content/uploads/2023/11/AZS_OdPionkaDoHetmana_KSIAZKA_Cz2_Siec.pdf#page=7)
 
 Edward Amirain, założyciel Vaynerov Technologies. Materiał przygotowano z pomocą AI. [O studiu i założycielu](https://vaynerov.com/about#founder)

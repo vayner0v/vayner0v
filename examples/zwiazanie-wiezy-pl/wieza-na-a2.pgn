@@ -1,0 +1,12 @@
+[Event "Wieza na a2 - zadanie dla kolka szachowego"]
+[Site "?"]
+[Date "2026.12.07"]
+[Round "-"]
+[White "?"]
+[Black "?"]
+[Result "*"]
+[Annotator "Edward Amirain / Vaynerov Technologies"]
+[SetUp "1"]
+[FEN "7k/8/8/8/r7/8/R7/K7 w - - 0 1"]
+
+1. Ra3 (1. Rxa4) 1... Rxa3+ 2. Kb2 (2. Kb1) *

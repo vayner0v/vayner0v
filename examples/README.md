@@ -49,7 +49,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 
 ## Polski
 
-- [Czy związana wieża może się ruszyć?](zwiazanie-wiezy-pl/README.md) · dwustronicowa karta pracy do druku (PDF)
+- [Czy związana wieża może się ruszyć?](zwiazanie-wiezy-pl/README.md) · karta pracy do druku (PDF) i pozycja na zwykłą szachownicę z wariantami (PGN)
 
 ## Português
 
