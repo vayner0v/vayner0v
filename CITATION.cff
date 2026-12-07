@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: >-
+  To cite the collection, use the preferred citation below.
+  To cite an individual exercise, use its title, its credited authors and a
+  link to the revision you used. The exercise identifies its source material.
+title: "Edward Amirain: Engineering notes and examples"
+authors:
+  - family-names: Amirain
+    given-names: Edward
+    affiliation: Vaynerov Technologies
+repository-code: "https://github.com/vayner0v/vayner0v"
+preferred-citation:
+  type: generic
+  title: "Exercises by language"
+  authors:
+    - family-names: Amirain
+      given-names: Edward
+      affiliation: Vaynerov Technologies
+  publisher:
+    name: Vaynerov Technologies
+  year: 2026
+  url: "https://github.com/vayner0v/vayner0v/tree/main/examples"

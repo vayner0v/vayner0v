@@ -55,4 +55,12 @@ Choose an exercise to open its instructions. The files listed beside the title a
 
 - [O ZIP mudou. A coleção também?](integridade-de-acervos-pt/README.md) · arquivo ZIP e verificação em Python
 
+## Citing the exercises
+
+For one exercise, cite its title and the author credited on its page. Open the file on GitHub and press **Y** to get a link to the exact version you used. If you use a dataset, image or standard referenced in the exercise, follow its source credit as well.
+
+For the whole collection, open **Cite this repository** on the [repository page](https://github.com/vayner0v/vayner0v) for APA or BibTeX, or use this credit.
+
+Edward Amirain (2026). *[Exercises by language](https://github.com/vayner0v/vayner0v/tree/main/examples)*. Vaynerov Technologies. [Citation file](../CITATION.cff)
+
 This index was prepared with AI assistance.
