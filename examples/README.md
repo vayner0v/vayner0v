@@ -16,11 +16,13 @@ Choose an exercise to open its instructions. The files listed beside the title a
 
 ## Deutsch
 
+- [Wohin gehört CHF?](chf-format/README.md#deutsch) · Zahlen- und Währungsformat im Browser vergleichen
 - [Fünf Sendungen, drei Gemeinden und ein offener Fall](gemeindeimport-de-ch/README.md) · CSV mit fünf fiktiven Sendungen
 - [Zimmerwald reicht nicht aus](swiss-grid-checks/README.md#deutsch) · Referenzpunkte als CSV, Prüfung mit Python
 
 ## Français
 
+- [Où placer CHF ?](chf-format/README.md#français) · comparaison des formats de prix dans le navigateur
 - [Deux offres logicielles : combien coûtera la sortie ?](offres-logiciel-fr-ch/README.md) · classeur Excel pour comparer les coûts
 - [Quelle vue partager pour citer la page 10 ?](page-imprimee-iiif-fr/README.md) · extrait de manifeste IIIF au format JSON
 - [Un seul point ne suffit pas](swiss-grid-checks/README.md#français) · points de référence au format CSV et vérification en Python

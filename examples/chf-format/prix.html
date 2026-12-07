@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr-CH">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Où placer CHF ? · Wohin gehört CHF?</title>
+<style>
+  :root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.55; }
+  body { max-width: 48rem; margin: 2rem auto; padding: 0 1rem; }
+  h1, h2 { line-height: 1.2; }
+  select { font: inherit; padding: .25rem; }
+  table { border-collapse: collapse; width: 100%; margin: .75rem 0; }
+  th, td { border-bottom: 1px solid #888; text-align: start; padding: .3rem; }
+  th { font-weight: 600; }
+  .price { font-variant-numeric: tabular-nums; }
+  .currency { font-size: .82em; font-weight: 600; }
+  .parts { font-family: ui-monospace, monospace; }
+  footer { margin-top: 2rem; }
+</style>
+<main>
+  <h1>Où placer CHF ? · <span lang="de-CH">Wohin gehört CHF?</span></h1>
+  <label for="amount">Montant · <span lang="de-CH">Betrag</span></label>
+  <select id="amount">
+    <option selected>1234.50</option><option>12.50</option><option>0.00</option><option>-12.50</option>
+  </select>
+  <noscript>Activez JavaScript. <span lang="de-CH">Bitte JavaScript aktivieren.</span></noscript>
+  <section lang="fr-CH" id="fr-CH">
+    <h2>Français (Suisse)</h2>
+    <table><tbody>
+      <tr><th scope="row">Nombre + « CHF »</th><td class="plain"></td></tr>
+      <tr><th scope="row">Format monétaire</th><td class="price"></td></tr>
+    </tbody></table>
+    <details><summary>Voir les éléments du prix</summary>
+      <table><thead><tr><th>Type</th><th>Texte</th><th>Unicode</th></tr></thead><tbody class="parts"></tbody></table>
+    </details>
+  </section>
+  <section lang="de-CH" id="de-CH">
+    <h2>Deutsch (Schweiz)</h2>
+    <table><tbody>
+      <tr><th scope="row">Zahl + «CHF»</th><td class="plain"></td></tr>
+      <tr><th scope="row">Währungsformat</th><td class="price"></td></tr>
+    </tbody></table>
+    <details><summary>Bestandteile des Preises anzeigen</summary>
+      <table><thead><tr><th>Typ</th><th>Text</th><th>Unicode</th></tr></thead><tbody class="parts"></tbody></table>
+    </details>
+  </section>
+</main>
+<footer>Edward Amirain · Vaynerov Technologies</footer>
+<script>
+  const amount = document.querySelector('#amount');
+  const digits = { minimumFractionDigits: 2, maximumFractionDigits: 2 };
+
+  function codePoints(text) {
+    return Array.from(text, char =>
+      'U+' + char.codePointAt(0).toString(16).toUpperCase().padStart(4, '0')
+    ).join(' ');
+  }
+
+  function update() {
+    const value = Number(amount.value);
+    for (const section of document.querySelectorAll('section[lang]')) {
+      const decimal = new Intl.NumberFormat(section.lang, digits);
+      const money = new Intl.NumberFormat(section.lang, {
+        ...digits, style: 'currency', currency: 'CHF', currencyDisplay: 'code'
+      });
+      section.querySelector('.plain').textContent = decimal.format(value) + ' CHF';
+      const price = section.querySelector('.price');
+      const table = section.querySelector('.parts');
+      price.replaceChildren();
+      table.replaceChildren();
+      for (const part of money.formatToParts(value)) {
+        if (part.type === 'currency') {
+          const code = document.createElement('span');
+          code.className = 'currency';
+          code.textContent = part.value;
+          price.append(code);
+        } else {
+          price.append(part.value);
+        }
+        const row = table.insertRow();
+        for (const field of [part.type, part.value, codePoints(part.value)]) {
+          row.insertCell().textContent = field;
+        }
+      }
+    }
+  }
+
+  amount.addEventListener('change', update);
+  update();
+</script>
+</html>
