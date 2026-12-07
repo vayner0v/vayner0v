@@ -1,0 +1,58 @@
+# Exercises by language
+
+[Edward Amirain · Vaynerov Technologies](https://vaynerov.com/about#founder)
+
+Choose an exercise to open its instructions. The files listed beside the title are included in its folder.
+
+## 简体中文
+
+- [《Gravitas》第一关，为什么先空射一次？](gravitas-zh-hans/README.md) · 轨迹示意图（PNG），附浏览器游戏链接
+
+## 繁體中文
+
+- [主專案還原了，箱子上的標籤是哪一版？](git-submodule-handover-zh-hant/README.md) · 兩個可離線還原的 Git 封存檔
+- [換了新網站，舊書籤還會跳到「票價」嗎？](section-bookmarks-zh-hant/README.md) · Python 測試伺服器
+- [一張圖有兩個 QR Code，iOS App 該選哪一個？](vision-qr-zh-hant/README.md) · Swift 套件、XCTest 測試與範例圖片
+
+## Deutsch
+
+- [Fünf Sendungen, drei Gemeinden und ein offener Fall](gemeindeimport-de-ch/README.md) · CSV mit fünf fiktiven Sendungen
+- [Zimmerwald reicht nicht aus](swiss-grid-checks/README.md#deutsch) · Referenzpunkte als CSV, Prüfung mit Python
+
+## Français
+
+- [Deux offres logicielles : combien coûtera la sortie ?](offres-logiciel-fr-ch/README.md) · classeur Excel pour comparer les coûts
+- [Quelle vue partager pour citer la page 10 ?](page-imprimee-iiif-fr/README.md) · extrait de manifeste IIIF au format JSON
+- [Un seul point ne suffit pas](swiss-grid-checks/README.md#français) · points de référence au format CSV et vérification en Python
+
+## العربية
+
+- [أين يظهر عدد القطع في سطر الطلب؟](order-id-ar/README.md) · مثال HTML وصورة للمقارنة وملف ZIP
+
+## English
+
+- [Can visitors still find a withdrawn quote in the catalogue?](oral-history-search/README.md) · Python example with English and Welsh catalogue text
+
+## Español
+
+- [¿Cuándo se comprobó este servicio por última vez?](revision-directorio-es/README.md) · ejercicio con SQL
+- [Illapel: dos magnitudes y dos relojes para un mismo sismo](illapel-revisiones-es/README.md) · registros en JSON y comprobación con Python
+
+## Italiano
+
+- [Due frecce, sedici posizioni: quali si possono raggiungere?](frecce-accoppiate-it/README.md) · simulatore in HTML
+
+## 日本語
+
+- [この見積書は、どの版の図面を見て作ったか](drawing-revisions-ja/README.md) · SQLで確認できる見積書の受入テスト
+- [棚札のQRコード、同じ幅なら1セルは何ミリ？](qr-labels-ja/README.md) · 2枚のPNG画像とNode.jsの確認スクリプト
+
+## Polski
+
+- [Czy związana wieża może się ruszyć?](zwiazanie-wiezy-pl/README.md) · dwustronicowa karta pracy do druku (PDF)
+
+## Português
+
+- [O ZIP mudou. A coleção também?](integridade-de-acervos-pt/README.md) · arquivo ZIP e verificação em Python
+
+This index was prepared with AI assistance.
