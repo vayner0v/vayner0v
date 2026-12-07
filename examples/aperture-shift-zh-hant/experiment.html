@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>兩個光點一起移動，望遠鏡看得出來嗎？</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 2rem auto; padding: 0 1rem; max-width: 43rem; font: 1rem/1.65 system-ui, sans-serif; color: #142a33; background: #fcfaf6; }
+  h1 { font-size: clamp(1.55rem, 5vw, 2.3rem); line-height: 1.3; }
+  h2 { font-size: 1.15rem; }
+  fieldset { margin: 1.3rem 0; border: 1px solid #889a9d; border-radius: .4rem; }
+  label { display: block; padding: .3rem 0; }
+  select { font: inherit; padding: .1rem .4rem; }
+  input { vertical-align: middle; max-width: 38vw; }
+  a { color: #125065; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 1.1rem; font-variant-numeric: tabular-nums; }
+  th, td { text-align: center; border-bottom: 1px solid #c3cdcd; padding: .4rem .1rem; }
+  #pixels { table-layout: fixed; }
+  #pixels td { border: 1px solid #84979c; }
+  [data-level="2"] { background: #175561; color: white; font-weight: bold; }
+  [data-level="1"] { background: #b7dbda; color: #102b30; }
+  footer { border-top: 1px solid #889a9d; padding-top: .7rem; font-size: .88rem; }
+  @media print { body { margin: 0; } }
+</style>
+<main>
+  <h1>兩個光點一起移動，望遠鏡看得出來嗎？</h1>
+  <p>把兩個光點放進首尾相連的八格裡。較亮的光點亮度為 2，較暗的亮度為 1。兩點一起移動時，下面哪個角度會保持原值？</p>
+  <fieldset><legend>調整光點</legend>
+    <label for="shift">整組向右平移 <input type="range" id="shift" min="0" max="7" value="0"> <output for="shift" id="distance">0 格</output></label>
+    <label for="spacing">兩點間距
+      <select id="spacing"><option value="1">一格</option><option value="2">兩格</option></select>
+    </label>
+  </fieldset>
+  <table id="pixels"><caption>八格亮度，從左到右</caption><thead><tr id="positions"></tr></thead><tbody><tr id="brightness"></tr></tbody></table>
+  <table><caption>三條基線各自量到的訊號</caption>
+    <thead><tr><th scope="col">空間頻率</th><th scope="col">可見度振幅</th><th scope="col">相位</th></tr></thead>
+    <tbody id="signals"></tbody>
+  </table>
+  <p aria-live="polite">閉合相位：<strong id="closure"></strong></p>
+  <p>先記下目前的角度。只改變平移格數，觀察三條基線的相位。再保持平移格數不變，把間距從一格改成兩格，看看閉合相位會變成多少。</p>
+  <noscript>互動計算需要啟用 JavaScript。<a href="https://github.com/vayner0v/vayner0v/tree/main/examples/aperture-shift-zh-hant">閱讀完整數值表和解答</a>。</noscript>
+</main>
+<footer>Edward Amirain · <a href="https://vaynerov.com/about#founder">Vaynerov Technologies</a>。
+  教學模型使用自訂亮度值。<a href="https://vaynerov.com/aperture">Aperture 實驗室</a> ·
+  <a href="https://doi.org/10.1017/pasa.2022.6">平移與閉合相位的研究</a>。本練習使用 AI 協助編寫。</footer>
+<script>
+  const cellCount = 8;
+  const frequencies = [1, 2, -3];
+  const shift = document.getElementById("shift");
+  const spacing = document.getElementById("spacing");
+
+  function cell(tag, value) {
+    const element = document.createElement(tag);
+    element.textContent = value;
+    return element;
+  }
+
+  function visibility(samples, frequency) {
+    let real = 0;
+    let imaginary = 0;
+    samples.forEach((brightness, position) => {
+      const angle = -2 * Math.PI * frequency * position / cellCount;
+      real += brightness * Math.cos(angle);
+      imaginary += brightness * Math.sin(angle);
+    });
+    return { magnitude: Math.hypot(real, imaginary), phase: Math.atan2(imaginary, real) };
+  }
+
+  function degrees(radians) {
+    const value = Math.atan2(Math.sin(radians), Math.cos(radians)) * 180 / Math.PI;
+    return (Math.abs(value) < 0.005 ? 0 : value).toFixed(2) + "°";
+  }
+
+  function render() {
+    const start = Number(shift.value);
+    const samples = Array(cellCount).fill(0);
+    samples[start] = 2;
+    samples[(start + Number(spacing.value)) % cellCount] = 1;
+    document.getElementById("distance").textContent = start + " 格";
+    document.getElementById("brightness").replaceChildren(...samples.map(level => {
+      const pixel = cell("td", level);
+      pixel.dataset.level = level;
+      return pixel;
+    }));
+    let summedPhase = 0;
+    const rows = frequencies.map(frequency => {
+      const signal = visibility(samples, frequency);
+      summedPhase += signal.phase;
+      const row = document.createElement("tr");
+      const heading = cell("th", frequency);
+      heading.scope = "row";
+      row.append(heading, cell("td", signal.magnitude.toFixed(4)), cell("td", degrees(signal.phase)));
+      return row;
+    });
+    document.getElementById("signals").replaceChildren(...rows);
+    document.getElementById("closure").textContent = degrees(summedPhase);
+  }
+
+  for (let i = 0; i < cellCount; i++) {
+    const heading = cell("th", i);
+    heading.scope = "col";
+    document.getElementById("positions").append(heading);
+  }
+  shift.addEventListener("input", render);
+  spacing.addEventListener("change", render);
+  render();
+</script>
+</html>

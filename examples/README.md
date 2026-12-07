@@ -10,6 +10,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 
 ## 繁體中文
 
+- [兩個光點一起移動，望遠鏡看得出來嗎？](aperture-shift-zh-hant/README.md) · 八格亮度與閉合相位的離線實驗
 - [主專案還原了，箱子上的標籤是哪一版？](git-submodule-handover-zh-hant/README.md) · 兩個可離線還原的 Git 封存檔
 - [換了新網站，舊書籤還會跳到「票價」嗎？](section-bookmarks-zh-hant/README.md) · Python 測試伺服器
 - [一張圖有兩個 QR Code，iOS App 該選哪一個？](vision-qr-zh-hant/README.md) · Swift 套件、XCTest 測試與範例圖片
