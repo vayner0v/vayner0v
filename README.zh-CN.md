@@ -17,7 +17,7 @@ White Knight Auction 的竞拍者可以从图录进入在线竞拍厅，在浏�
 有了这几句话，团队就能讨论一个具体问题：两家门店同时提交预约，各自应该看到什么？至于改期规则，可以先列为待定事项。[项目需求简表（英文，可下载填写结果）](https://vaynerov.com/resources/project-brief.html)
 
 - **项目已经开工，要改需求？** 用[中英双语需求变更单](https://github.com/vayner0v/vayner0v/blob/main/worksheets/scope-change-zh-en.md)写下哪些情况受影响、怎样验收、由谁批准。
-- **页面上的小字怎么验收？** 打开[同样是 50%，哪行字更清楚？](https://vaynerov-text-contrast-zh.easy-luck-0377.chatgpt.site)，把卡片背后的底色从黑色换成白色。整张卡片半透明时，文字对比度从约 5.3∶1 降到约 4.0∶1，低于本例 16 像素普通正文所需的 4.5∶1。验收时，记下字号、底色和实测对比度。
+- **页面上的小字怎么验收？** 在[文字对比度练习](https://vaynerov-text-contrast-zh.easy-luck-0377.chatgpt.site)里，把卡片背后的底色从黑色换成白色。整张卡片半透明时，文字对比度从约 5.3∶1 降到约 4.0∶1，低于本例 16 像素普通正文所需的 4.5∶1。验收时，记下字号、底色和实测对比度。
 - **准备交接软件？** 可以请接手的同事按[版本发布交接练习（含简体中文）](https://gist.github.com/vayner0v/6e6765cc144f87b2d9fbd35219bd2f13)在测试环境里改一个错字，再一起确认谁能批准发布、出了问题如何恢复到上一版。
 
 ## 工作室实验室
