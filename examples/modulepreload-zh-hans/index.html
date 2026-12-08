@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>预加载之后，游戏启动了吗？</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #122d37; background: #f4f5f0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(100% - 2rem, 43rem); margin: clamp(2rem, 8vh, 6rem) auto; }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.7rem); line-height: 1.3; }
+    p { line-height: 1.8; }
+    .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.7rem 0; }
+    button { font: inherit; font-weight: 600; color: white; background: #175656; border: 1px solid #175656; border-radius: .45rem; padding: .72rem 1.2rem; cursor: pointer; }
+    button:disabled { color: #4d5d5c; border-color: #bdc8c3; background: #e2e7e3; cursor: default; }
+    :focus-visible { outline: 3px solid #a14e15; outline-offset: 3px; }
+    dl { border-block: 1px solid #aebbb5; margin: 1.6rem 0 1rem; }
+    dl div { display: flex; align-items: baseline; justify-content: space-between; gap: .9rem; padding: .7rem 0; }
+    dl div + div { border-top: 1px solid #d3dcd6; }
+    dd { margin: 0; font: 600 1.65rem ui-monospace, monospace; }
+    #status { min-height: 3rem; }
+    footer { margin-top: 2.2rem; font-size: .92rem; }
+    a { color: #145858; text-underline-offset: .18em; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>预加载之后，游戏启动了吗？</h1>
+  <p>先点“只预加载”，等页面显示完成，再点两次“运行一回合”。猜猜下面哪一项会变成 2？</p>
+  <div class="actions">
+    <button type="button" id="preload">只预加载</button>
+    <button type="button" id="run">运行一回合</button>
+  </div>
+  <dl>
+    <div><dt>模块顶层执行次数</dt><dd id="evaluations">0</dd></div>
+    <div><dt>导出函数调用次数</dt><dd id="rounds">0</dd></div>
+  </dl>
+  <p id="status" role="status">还没有加载回合模块。</p>
+  <noscript>请启用 JavaScript 后刷新页面，再试一次。</noscript>
+  <footer>Edward Amirain，Vaynerov Technologies · <a href="https://vaynerov.com/articles/the-registry-that-shipped-every-game">工作室工程笔记（英文）</a></footer>
+</main>
+<script>
+  const preloadButton = document.querySelector("#preload");
+  const runButton = document.querySelector("#run");
+  const statusLine = document.querySelector("#status");
+  const evaluations = document.querySelector("#evaluations");
+  const rounds = document.querySelector("#rounds");
+  const moduleUrl = new URL("./round.mjs", document.baseURI).href;
+
+  document.addEventListener("round-module-evaluated", () => {
+    evaluations.textContent = String(Number(evaluations.textContent) + 1);
+  });
+
+  const link = document.createElement("link");
+  if (location.protocol === "file:") {
+    preloadButton.disabled = runButton.disabled = true;
+    statusLine.textContent = "请按说明在本机启动 HTTP 服务，然后用浏览器打开页面。";
+  } else if (!link.relList.supports("modulepreload")) {
+    preloadButton.disabled = true;
+    statusLine.textContent = "此浏览器未声明支持模块预加载。你仍可直接运行一回合。";
+  }
+
+  preloadButton.addEventListener("click", () => {
+    preloadButton.disabled = runButton.disabled = true;
+    statusLine.textContent = "正在预加载 round.mjs…";
+    link.rel = "modulepreload";
+    link.href = moduleUrl;
+    link.onload = () => {
+      statusLine.textContent = "预加载已完成。现在看看计数，再运行一回合。";
+      runButton.disabled = false;
+    };
+    link.onerror = () => {
+      statusLine.textContent = "预加载失败。请确认 round.mjs 与本页在同一目录。";
+      runButton.disabled = false;
+    };
+    document.head.append(link);
+  });
+
+  runButton.addEventListener("click", async () => {
+    preloadButton.disabled = runButton.disabled = true;
+    try {
+      const { playRound } = await import(moduleUrl);
+      rounds.textContent = String(playRound());
+      statusLine.textContent = "第 " + rounds.textContent + " 回合已完成。再点一次，观察两项计数。";
+    } catch {
+      statusLine.textContent = "无法运行模块。请检查文件名和本地 HTTP 服务。";
+    } finally {
+      runButton.disabled = false;
+    }
+  });
+</script>
+</body>
+</html>
