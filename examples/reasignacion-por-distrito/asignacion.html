@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reasignar proyectos por distrito · Vaynerov Technologies</title>
+  <style>
+    :root { color-scheme: light; font: 100%/1.5 system-ui, sans-serif; color: #172c36; background: #f2f5f3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main, footer { width: min(100% - 2rem, 43rem); margin: 2rem auto; }
+    h1 { font-size: clamp(1.7rem, 5vw, 2.5rem); line-height: 1.12; margin: 0; }
+    h2, legend { font-size: 1.12rem; font-weight: 700; }
+    h2 { margin: 0 0 .5rem; }
+    p { margin: .5rem 0 1rem; }
+    .panel, #review { background: white; border: 1px solid #c6d3d0; border-radius: .6rem; padding: clamp(.85rem, 3vw, 1.4rem); }
+    fieldset { min-width: 0; padding: 0; margin: 1.4rem 0; border: 0; }
+    legend { padding: 0; }
+    .field-label { display: block; font-weight: 650; margin-bottom: .25rem; }
+    select, button { font: inherit; min-height: 2.75rem; max-width: 100%; padding: .45rem .75rem; border: 1px solid #667b7a; border-radius: .35rem; }
+    select { color: inherit; background: white; }
+    button { font-weight: 650; background: #155c51; color: white; cursor: pointer; }
+    button:disabled { cursor: default; background: #e5ebe8; color: #495954; border-color: #aab8b2; }
+    #restart { color: #174f49; background: transparent; }
+    :focus-visible { outline: 3px solid #965104; outline-offset: 3px; }
+    .row { display: flex; align-items: center; gap: .65rem; padding: .65rem .25rem; border-top: 1px solid #d8e1de; cursor: pointer; }
+    .row:last-child { border-bottom: 1px solid #d8e1de; }
+    .row input { width: 1.15rem; height: 1.15rem; flex: none; accent-color: #155c51; }
+    .row small { display: block; color: #3d5758; }
+    .actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .9rem; }
+    #scope { color: #395654; }
+    #review { margin-top: 1rem; border-inline-start: .3rem solid #2c7467; }
+    #review ul { padding-inline-start: 1.4rem; }
+    #status { font-weight: 650; }
+    #status:empty { margin: 0; }
+    footer { font-size: .9rem; }
+    a { color: #12574d; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Reasignar proyectos por distrito</h1>
+    <p>Selecciona dos proyectos, elige quién los llevará y revisa el cambio. Prueba a cambiar de distrito antes de confirmar. ¿Qué ocurre con tu selección?</p>
+    <noscript>Activa JavaScript para probar este ejercicio interactivo.</noscript>
+    <div class="panel">
+      <label class="field-label" for="district">Distrito</label>
+      <select id="district">
+        <option value="N">Distrito Norte</option>
+        <option value="S">Distrito Sur</option>
+      </select>
+      <fieldset aria-describedby="scope">
+        <legend>Proyectos</legend>
+        <p id="scope"></p>
+        <div id="rows"></div>
+      </fieldset>
+      <label class="field-label" for="target">Nuevo responsable</label>
+      <select id="target">
+        <option value="">Elige una persona</option>
+        <option>Ana Sol</option>
+        <option>Luis Gil</option>
+        <option>Lucía Vega</option>
+      </select>
+      <div class="actions">
+        <button type="button" id="preview" disabled>Revisar cambios</button>
+        <button type="button" id="restart">Reiniciar ejercicio</button>
+      </div>
+      <section id="review" aria-labelledby="review-title" hidden>
+        <h2 id="review-title" tabindex="-1">Vista previa</h2>
+        <p id="review-scope"></p>
+        <ul id="changes"></ul>
+        <button type="button" id="confirm">Confirmar reasignación</button>
+      </section>
+      <p id="status" role="status" aria-live="polite" aria-atomic="true"></p>
+    </div>
+  </main>
+  <footer>
+    <p>Ejercicio con datos ficticios. Los cambios solo duran mientras esta página siga abierta.</p>
+    <a href="https://vaynerov.com/es/about#founder">Edward Amirain · Vaynerov Technologies</a>
+  </footer>
+  <script>
+    const initialProjects = [
+      { id: 'N-14', district: 'N', name: 'Biblioteca', manager: 'Ana Sol' },
+      { id: 'N-27', district: 'N', name: 'Taller', manager: 'Luis Gil' },
+      { id: 'S-08', district: 'S', name: 'Archivo', manager: 'Luis Gil' },
+      { id: 'S-19', district: 'S', name: 'Mercado', manager: 'Ana Sol' }
+    ];
+    let projects = [];
+    let pending = null;
+    const byId = id => document.getElementById(id);
+    const district = byId('district');
+    const target = byId('target');
+    const rows = byId('rows');
+    const preview = byId('preview');
+    const review = byId('review');
+    const confirmButton = byId('confirm');
+    const status = byId('status');
+    const districtName = () => district.selectedOptions[0].text;
+    const currentProjects = () => projects.filter(project => project.district === district.value);
+
+    function selectedProjects() {
+      const ids = new Set(Array.from(rows.querySelectorAll('input:checked'), input => input.value));
+      return currentProjects().filter(project => ids.has(project.id));
+    }
+
+    function invalidatePreview() {
+      pending = null;
+      review.hidden = true;
+      preview.disabled = !target.value || selectedProjects().length === 0;
+    }
+
+    function renderRows() {
+      rows.replaceChildren();
+      byId('scope').textContent = districtName() + ' · Los cambios solo se aplican a los proyectos que marques aquí.';
+      for (const project of currentProjects()) {
+        const label = document.createElement('label');
+        label.className = 'row';
+        const box = document.createElement('input');
+        box.type = 'checkbox';
+        box.value = project.id;
+        const details = document.createElement('span');
+        const title = document.createElement('strong');
+        title.textContent = project.id + ' · ' + project.name;
+        const manager = document.createElement('small');
+        manager.textContent = 'Responsable actual: ' + project.manager;
+        details.append(title, manager);
+        label.append(box, details);
+        rows.append(label);
+      }
+      invalidatePreview();
+    }
+
+    function selectionChanged() {
+      const hadPreview = pending !== null;
+      invalidatePreview();
+      status.textContent = hadPreview ? 'La vista previa se ha cerrado. Revisa la nueva selección.' : '';
+    }
+    rows.addEventListener('change', selectionChanged);
+    target.addEventListener('change', selectionChanged);
+    district.addEventListener('change', () => {
+      target.value = '';
+      renderRows();
+      status.textContent = districtName() + '. La selección anterior se ha borrado.';
+    });
+
+    preview.addEventListener('click', () => {
+      const selected = selectedProjects();
+      if (!selected.length || !target.value) return;
+      pending = { district: district.value, manager: target.value, ids: selected.map(project => project.id) };
+      byId('review-scope').textContent = districtName() + ' · ' + selected.length + (selected.length === 1 ? ' proyecto seleccionado.' : ' proyectos seleccionados.');
+      const list = byId('changes');
+      list.replaceChildren();
+      for (const project of selected) {
+        const item = document.createElement('li');
+        const change = project.manager === pending.manager
+          ? 'sigue con ' + project.manager + ' (sin cambio)'
+          : 'de ' + project.manager + ' a ' + pending.manager;
+        item.textContent = project.id + ' · ' + project.name + ': ' + change + '.';
+        list.append(item);
+      }
+      confirmButton.disabled = selected.every(project => project.manager === pending.manager);
+      review.hidden = false;
+      status.textContent = confirmButton.disabled ? 'Todos los proyectos seleccionados ya tienen ese responsable.' : '';
+      byId('review-title').focus();
+    });
+
+    confirmButton.addEventListener('click', () => {
+      if (!pending || pending.district !== district.value || pending.manager !== target.value) return;
+      const ids = new Set(pending.ids);
+      const changed = currentProjects().filter(project => ids.has(project.id) && project.manager !== pending.manager);
+      for (const project of changed) project.manager = pending.manager;
+      const message = (changed.length === 1 ? '1 proyecto reasignado' : changed.length + ' proyectos reasignados')
+        + ' a ' + pending.manager + ' en ' + districtName() + ': ' + changed.map(project => project.id).join(', ') + '.';
+      target.value = '';
+      renderRows();
+      status.textContent = message;
+      district.focus();
+    });
+
+    function restart() {
+      projects = initialProjects.map(project => ({ ...project }));
+      district.value = 'N';
+      target.value = '';
+      renderRows();
+    }
+    byId('restart').addEventListener('click', () => {
+      restart();
+      status.textContent = 'Ejercicio reiniciado. Se han recuperado los cuatro proyectos originales.';
+      district.focus();
+    });
+    restart();
+  </script>
+</body>
+</html>

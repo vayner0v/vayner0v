@@ -38,6 +38,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 
 ## Español
 
+- [¿Qué proyectos cambiarán de responsable?](reasignacion-por-distrito/README.md) · ejercicio de reasignación en HTML, para usar sin conexión
 - [¿Cuándo se comprobó este servicio por última vez?](revision-directorio-es/README.md) · ejercicio con SQL
 - [Illapel: dos magnitudes y dos relojes para un mismo sismo](illapel-revisiones-es/README.md) · registros en JSON y comprobación con Python
 
