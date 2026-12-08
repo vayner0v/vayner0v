@@ -38,6 +38,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 
 ## Español
 
+- [¿Cómo desaparecen 142 relámpagos al filtrar una tabla?](energia-glm-es/README.md) · datos de NOAA y comprobación en Python
 - [La API devuelve tres entradas. ¿Por qué el contador dice 506?](wordpress-total-entradas/README.md) · tres consultas a la API de WordPress España
 - [«Concedido» o «Retirado»: cómo comprobar qué dice una página sin JavaScript](leer-sin-javascript/README.md) · prueba en Chrome con captura y árbol de accesibilidad
 - [¿Qué proyectos cambiarán de responsable?](reasignacion-por-distrito/README.md) · ejercicio de reasignación en HTML, para usar sin conexión
