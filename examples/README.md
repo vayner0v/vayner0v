@@ -6,6 +6,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 
 ## 简体中文
 
+- [归档一条 Nostr 笔记时，可以重新排版 JSON 吗？](nostr-archive-zh-hans/README.md) · 用一条公开签名笔记离线核对迁移前后的事件 ID
 - [预加载之后，游戏启动了吗？](modulepreload-zh-hans/README.md) · 两个按钮，区分模块预加载、顶层执行和函数调用
 - [《Gravitas》第一关，为什么先空射一次？](gravitas-zh-hans/README.md) · 轨迹示意图（PNG），附浏览器游戏链接
 

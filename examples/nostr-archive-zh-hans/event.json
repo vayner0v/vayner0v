@@ -1,0 +1,9 @@
+{
+  "content": "If two auction screens show the same price, can they still both be wrong? Yes. Comparing them with each other misses the case where both have moved ahead of the recorded bid.\n\nFor White Knight Auction, we checked simulated screens against the database. Across 916,206 displayed figures in that check, none was ahead. Phone-network delay is a separate question.\n\nEdward Amirain, Vaynerov Technologies\nhttps://vaynerov.com/articles/three-hundred-bidders-two-seconds",
+  "created_at": 1795757870,
+  "id": "592efcbc93d3ce8280e0278b32aebc77e32f09016d767f1a240b94a55883c08e",
+  "kind": 1,
+  "pubkey": "510f9bdcdfcb7d3bba19e2696012ba6266da29e6eb0753bcb490791de814ecdb",
+  "sig": "943db848fd4941ef16eff370ab8da5eecd4145ece4c77d407d81220c0f909b59e5c3f2a9023bc08155a096f9be0387810376a0e612db0fcce5bc3a21032993d8",
+  "tags": []
+}
