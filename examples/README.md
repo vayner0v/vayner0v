@@ -61,6 +61,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 
 ## Português
 
+- [Quem recebe a resposta à confirmação de reserva?](resposta-da-reserva-pt/README.md) · duas mensagens fictícias para testar o destino de uma resposta
 - [O ZIP mudou. A coleção também?](integridade-de-acervos-pt/README.md) · arquivo ZIP e verificação em Python
 
 ## Citing the exercises

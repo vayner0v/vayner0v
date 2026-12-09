@@ -1,0 +1,12 @@
+Return-Path: <falhas@entregas.example>
+From: Livraria Duas Dobras <reservas@livraria.example>
+To: Lia <lia@leitura.example>
+Date: Tue, 08 Dec 2026 15:00:00 -0300
+Subject: Reserva de duas vagas
+Message-ID: <reserva-42@livraria.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Reserva 42: duas vagas na oficina de encadernação.
+Para mudar a quantidade, responda a esta mensagem.
