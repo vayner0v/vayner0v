@@ -26,6 +26,45 @@ Edward Amirain · Vaynerov Technologies
 
 gzip 把每个独立压缩的数据段称为一个“成员”（member）。文件格式允许把多个成员依次排列。Python 的 `gzip.decompress` 会解开连续的成员。浏览器的 `DecompressionStream("gzip")` 接口则规定，一个流只能有一个成员，结束后还有输入就应报错。这解释了为什么一个符合文件格式的样本也可能被读取工具拒绝。[RFC 1952 §2.2](https://datatracker.ietf.org/doc/html/rfc1952#section-2.2) · [Python gzip 文档](https://docs.python.org/3/library/gzip.html#gzip.decompress) · [WHATWG 压缩标准](https://compression.spec.whatwg.org/#supported-formats)
 
-**交接时怎么验收？** 如果接收工具只支持一个成员，请发送方先合并原文再压缩。如果约定接收多个成员，就把第二份样本留作验收用例。等读取正常结束，再核对两行的内容和顺序。只在预览里看到第一行“预约”，还不能确认“归还”已经入库。
+## 更难发现的情况：程序没有报错，却少了一行
+
+在存放样本的目录运行下面这段 Python。将同一个 76 字节的文件交给两个标准库函数，`gzip.decompress(data)` 返回 34 字节，`zlib.decompress(data, 31)` 却只返回 17 字节。后者返回的是一整行中文，连换行符都有。如果验收条件只是“能解析成 CSV”，这一次导入就会被当成成功。
+
+```python
+import gzip
+import zlib
+from pathlib import Path
+
+data = Path("two-members.csv.gz").read_bytes()
+print(len(gzip.decompress(data)), len(zlib.decompress(data, 31)))  # 34 17
+
+reader = zlib.decompressobj(wbits=31)  # 读取带 gzip 头和尾的压缩流
+first = reader.decompress(data)
+print(first.decode("utf-8").splitlines())       # ['图书馆,预约']
+print(reader.eof, len(reader.unused_data))      # True 38
+print(gzip.decompress(reader.unused_data).decode("utf-8").splitlines())  # ['图书馆,归还']
+```
+
+这里的 `eof` 表示这个解压器已经读到**第一个成员**的结尾。输入还有 38 字节，正好是第二个成员，从文件偏移量 38 开始。要排查“没有异常但少了一行”，看 `unused_data` 比只看返回值更有用。[Python zlib 文档](https://docs.python.org/3/library/zlib.html#zlib.Decompress.unused_data)
+
+## 如果一个汉字横跨两个成员呢？
+
+前面的样本特意让每个成员都装一整行，实际导出程序可能只按字节切分。“图”的 UTF-8 编码是 `e5 9b be`。现在把第一个字节放进成员一，剩下的放进成员二。单独解码第一个成员，手里只有一个不完整的汉字。下面让文本读取器跨成员处理 UTF-8，再把连续的文本交给 CSV 解析器。
+
+```python
+import csv
+import gzip
+from io import BytesIO
+
+raw = "图书馆,预约\n图书馆,归还\n".encode("utf-8")
+packed = gzip.compress(raw[:1], mtime=0) + gzip.compress(raw[1:], mtime=0)
+with gzip.open(BytesIO(packed), "rt", encoding="utf-8", newline="") as text:
+    rows = list(csv.reader(text))
+
+assert rows == [["图书馆", "预约"], ["图书馆", "归还"]]
+print(rows)
+```
+
+**交接时怎么验收？** 如果接收工具只支持一个成员，请发送方先合并原文再压缩。如果约定支持多个成员，保留这两个测试：第一项能抓到静默丢行，第二项能抓到按成员切开字符的问题。对于小样本，可以逐字节比较还原结果。实际按行导入时，再核对记录数和关键字段。等读取正常结束才确认整批完成。
 
 工作室介绍工具实现的[工程文章（英文）](https://vaynerov.com/articles/twenty-five-tools-zero-uploads)署名 Vaynerov Technologies。本练习使用合成样本，撰写与校对使用了 AI 辅助。
