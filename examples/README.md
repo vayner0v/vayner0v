@@ -20,6 +20,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 
 ## Deutsch
 
+- [In welche Kalenderwoche fällt der 1. Januar 2027?](kalenderwoche-de-ch/README.md) · Drei Paketbuchungen in Zürich als CSV und ein ausführbarer Wochenbericht
 - [Welcher Preis gehört zur gewählten Laptop-Variante?](katalogpreis-de/README.md) · Produktkarte und Artikelnummer mit vier Preisen aus dem Vendure-Demoshop prüfen
 - [Wohin gehört CHF?](chf-format/README.md#deutsch) · Zahlen- und Währungsformat im Browser vergleichen
 - [Fünf Sendungen, drei Gemeinden und ein offener Fall](gemeindeimport-de-ch/README.md) · CSV mit fünf fiktiven Sendungen
