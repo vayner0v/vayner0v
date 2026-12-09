@@ -1,0 +1,9 @@
+mot,categorie,feuille_A,feuille_B
+phare,absent_sans_lien,non,oui
+encre,presente,oui,oui
+stylo,absent_lie,oui,oui
+cahier,presente,non,oui
+navet,absent_sans_lien,non,non
+plume,presente,oui,non
+crayon,absent_lie,oui,non
+papier,presente,oui,oui
