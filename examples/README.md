@@ -53,6 +53,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 
 ## Italiano
 
+- [Perché il numero postale finisce nel campo del numero civico?](qr-fattura-it/README.md) · confronto fra due esportazioni dello stesso indirizzo per la QR-fattura svizzera
 - [Due frecce, sedici posizioni: quali si possono raggiungere?](frecce-accoppiate-it/README.md) · simulatore in HTML
 
 ## 日本語
