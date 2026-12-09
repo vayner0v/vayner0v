@@ -4,6 +4,10 @@
 
 Choose an exercise to open its instructions. The files listed beside the title are included in its folder.
 
+## Bahasa Indonesia
+
+- [Mengapa dua gempa bisa sama-sama berlabel 10 km?](kedalaman-gempa-id/README.md) · Bandingkan dua catatan USGS untuk membaca cara penentuan kedalaman.
+
 ## 简体中文
 
 - [两个 .gz 文件拼在一起，第二行还读得到吗？](gzip-members-zh-hans/README.md) · 用两份样本核对浏览器和 Python 的解压结果
