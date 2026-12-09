@@ -19,6 +19,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 
 ## Deutsch
 
+- [Welcher Preis gehört zur gewählten Laptop-Variante?](katalogpreis-de/README.md) · Produktkarte und Artikelnummer mit vier Preisen aus dem Vendure-Demoshop prüfen
 - [Wohin gehört CHF?](chf-format/README.md#deutsch) · Zahlen- und Währungsformat im Browser vergleichen
 - [Fünf Sendungen, drei Gemeinden und ein offener Fall](gemeindeimport-de-ch/README.md) · CSV mit fünf fiktiven Sendungen
 - [Zimmerwald reicht nicht aus](swiss-grid-checks/README.md#deutsch) · Referenzpunkte als CSV, Prüfung mit Python

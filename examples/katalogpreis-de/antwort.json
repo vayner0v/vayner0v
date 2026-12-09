@@ -1,0 +1,48 @@
+{
+  "data": {
+    "search": {
+      "items": [
+        {
+          "productId": "1",
+          "slug": "laptop",
+          "currencyCode": "USD",
+          "priceWithTax": {
+            "__typename": "PriceRange",
+            "min": 155880,
+            "max": 275880
+          }
+        }
+      ]
+    },
+    "product": {
+      "id": "1",
+      "name": "Laptop",
+      "variants": [
+        {
+          "sku": "L2201308",
+          "name": "Laptop 13 inch 8GB",
+          "currencyCode": "USD",
+          "priceWithTax": 155880
+        },
+        {
+          "sku": "L2201508",
+          "name": "Laptop 15 inch 8GB",
+          "currencyCode": "USD",
+          "priceWithTax": 167880
+        },
+        {
+          "sku": "L2201316",
+          "name": "Laptop 13 inch 16GB",
+          "currencyCode": "USD",
+          "priceWithTax": 263880
+        },
+        {
+          "sku": "L2201516",
+          "name": "Laptop 15 inch 16GB",
+          "currencyCode": "USD",
+          "priceWithTax": 275880
+        }
+      ]
+    }
+  }
+}

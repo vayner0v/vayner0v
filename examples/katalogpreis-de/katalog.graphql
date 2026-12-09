@@ -1,0 +1,19 @@
+query KatalogUndVarianten {
+  search(input: {term: "laptop", groupByProduct: true, take: 10}) {
+    items {
+      productId
+      slug
+      currencyCode
+      priceWithTax {
+        __typename
+        ... on SinglePrice { value }
+        ... on PriceRange { min max }
+      }
+    }
+  }
+  product(slug: "laptop") {
+    id
+    name
+    variants { sku name currencyCode priceWithTax }
+  }
+}
