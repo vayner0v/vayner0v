@@ -24,6 +24,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 
 ## Français
 
+- [Quel âge donner au séisme de Bersezio ?](faille-de-bersezio-fr/README.md) · fiche élève et corrigé imprimables pour dater une rupture alpine
 - [Où placer CHF ?](chf-format/README.md#français) · comparaison des formats de prix dans le navigateur
 - [Deux offres logicielles : combien coûtera la sortie ?](offres-logiciel-fr-ch/README.md) · classeur Excel pour comparer les coûts
 - [Quelle vue partager pour citer la page 10 ?](page-imprimee-iiif-fr/README.md) · extrait de manifeste IIIF au format JSON
