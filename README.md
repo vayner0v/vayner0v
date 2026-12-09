@@ -40,6 +40,8 @@ I write about the implementation and tradeoffs in the [Vaynerov Journal](https:/
 
 [Browse the exercises by language](https://github.com/vayner0v/vayner0v/tree/main/examples) to find worksheets, sample data and code.
 
+[两个 .gz 文件拼在一起，第二行还读得到吗？](https://github.com/vayner0v/vayner0v/blob/main/examples/gzip-members-zh-hans/README.md) is a Simplified Chinese guide for Python developers. Import two library records from the same file and find out why one reader silently skips the second row.
+
 [¿Cuándo se comprobó este servicio por última vez?](examples/revision-directorio-es/) is a Spanish exercise for community directory editors. Use five fictional listings to decide which provider to call before referring a reader.
 
 [Quelle vue partager pour citer la page 10 ?](examples/page-imprimee-iiif-fr/) is a French exercise for digital librarians. Compare two scans of an 1866 Swiss library volume and use its IIIF manifest to link directly to the printed page.
