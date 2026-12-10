@@ -58,6 +58,7 @@ Choose an exercise to open its instructions.
 
 ## Español
 
+- [Un contacto llena dos formularios. ¿Qué recibe cada equipo?](solicitudes-crm-es/README.md) · tres entregas de prueba para comprobar las bandejas de ventas y soporte
 - [¿Cómo desaparecen 142 relámpagos al filtrar una tabla?](energia-glm-es/README.md) · datos de NOAA y comprobación en Python
 - [La API devuelve tres entradas. ¿Por qué el contador dice 506?](wordpress-total-entradas/README.md) · tres consultas a la API de WordPress España
 - [«Concedido» o «Retirado»: cómo comprobar qué dice una página sin JavaScript](leer-sin-javascript/README.md) · prueba en Chrome con captura y árbol de accesibilidad
