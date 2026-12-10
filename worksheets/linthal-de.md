@@ -49,9 +49,24 @@ Für das Beben vom 6. März 2017 bei Linthal gibt der Schweizerische Erdbebendie
 <details>
 <summary>Die beiden Meldungen vergleichen</summary>
 
-Die deutsche Meldung verortet das Epizentrum rund 4 km westlich von Linthal, die französische rund 6 km. Beide nennen eine Herdtiefe von 5 km. Wenn du nur über die Tiefe berichtest, reicht die Ortsangabe «bei Linthal». Für eine genaue Entfernung vom Ort brauchst du eine zusätzliche Prüfung.
+Die deutsche Meldung verortet das Epizentrum rund 4 km westlich von Linthal, die französische rund 6 km. Beide nennen eine Herdtiefe von 5 km. Wenn du nur über die Tiefe berichtest, reicht die Ortsangabe «bei Linthal».
 
 </details>
+
+## Wo beginnt ein Kilometer «von Linthal»?
+
+Nimm das Epizentrum aus der Katalogauswertung vom Januar 2018. Miss einmal bis zum Punkt, an dem swisstopo den Ortsnamen Linthal verzeichnet, und einmal bis zum Bahnhof Linthal. Schätze zuerst: Ergibt sich beim Runden auf ganze Kilometer ein Unterschied?
+
+| Bezugspunkt | Entfernung zum Epizentrum am 10. Dezember 2026 nachgerechnet |
+| --- | ---: |
+| [Linthal, Ortsname (©swisstopo)](https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&searchText=Linthal&origins=gazetteer&limit=3&lang=de&sr=4326) | 5,6 km |
+| [Bahnhof Linthal, Nr. 8503239 (data.sbb.ch)](https://data.sbb.ch/api/explore/v2.1/catalog/datasets/dienststellen-gemass-opentransportdataswiss/records?where=number%3D8503239&limit=1) | 5,9 km |
+
+Beide Strecken ergeben gerundet 6 km. Wir messen an der Erdoberfläche auf einer Kugel mit mittlerem Erdradius. Die Herdtiefe geht dabei nicht in die Rechnung ein. Der verwendete Bahnhofseintrag gilt seit April 2021. Welche Punkte oder welche Auswertung den Redaktionen im März 2017 vorlagen, geht aus den Meldungen nicht hervor. Der Unterschied zwischen 4 und 6 km bleibt offen.
+
+**Selbst nachmessen.** Lade [das Kartenprogramm](https://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/linthal-geojson.py) als `linthal-geojson.py` herunter. Führe im Downloadordner mit Python 3 und curl den Befehl `python3 linthal-geojson.py > linthal.geojson` aus. Das Programm fragt die drei Quellen neu ab. Öffne die Datei in einem Texteditor und suche nach `distance_km`, oder lade sie in QGIS und betrachte die drei Punkte und zwei Verbindungslinien.
+
+Kartenauswertung von Edward Amirain, Vaynerov Technologies. Epizentrum: Schweizerischer Erdbebendienst an der ETH Zürich. Ortsname: ©swisstopo. Bahnhof: Bundesamt für Verkehr / SBB Infrastruktur, [data.sbb.ch](https://data.sbb.ch), [opentransportdata.swiss](https://opentransportdata.swiss), ©swisstopo.
 
 ## Quellen und Arbeitsblatt
 

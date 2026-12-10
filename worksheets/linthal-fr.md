@@ -49,9 +49,24 @@ Ouvre les bulletins français et allemand ci-dessous. L’un indique environ 6 k
 <details>
 <summary>Comparer les deux bulletins</summary>
 
-Le bulletin français situe l’épicentre à environ 6 km à l’ouest de Linthal. Le bulletin allemand indique environ 4 km à l’ouest. Tous deux situent le foyer à 5 km de profondeur. Pour un article sur la profondeur, « près de Linthal » suffit. Il faudrait une vérification supplémentaire pour donner une distance précise depuis le village.
+Le bulletin français situe l’épicentre à environ 6 km à l’ouest de Linthal. Le bulletin allemand indique environ 4 km à l’ouest. Tous deux situent le foyer à 5 km de profondeur. Pour un article sur la profondeur, « près de Linthal » suffit.
 
 </details>
+
+## Où commence une distance « depuis Linthal » ?
+
+Prends l’épicentre de l’analyse de janvier 2018. Mesure la distance jusqu’au point où swisstopo place le nom de Linthal, puis jusqu’à la gare. Avant de faire le calcul, que prévois-tu si tu arrondis chaque distance au kilomètre le plus proche ?
+
+| Point de référence | Distance à l’épicentre recalculée le 10 décembre 2026 |
+| --- | ---: |
+| [Linthal, nom de localité (©swisstopo)](https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&searchText=Linthal&origins=gazetteer&limit=3&lang=de&sr=4326) | 5,6 km |
+| [Gare de Linthal, n° 8503239 (data.sbb.ch)](https://data.sbb.ch/api/explore/v2.1/catalog/datasets/dienststellen-gemass-opentransportdataswiss/records?where=number%3D8503239&limit=1) | 5,9 km |
+
+Les deux distances s’arrondissent à 6 km. On mesure le trajet le plus court à la surface d’une sphère de rayon égal au rayon moyen de la Terre. La profondeur du foyer n’intervient pas. La fiche de la gare utilisée ici est valable depuis avril 2021. Les bulletins de mars 2017 ne précisent ni les points ni l’analyse utilisés à l’époque. L’écart entre 4 et 6 km reste inexpliqué.
+
+**À toi de mesurer.** Télécharge [le programme de cartographie](https://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/linthal-geojson.py) sous le nom `linthal-geojson.py`. Dans le dossier de téléchargement, avec Python 3 et curl, lance `python3 linthal-geojson.py > linthal.geojson`. Le programme interroge à nouveau les trois sources. Ouvre le fichier dans un éditeur de texte et cherche `distance_km`, ou charge-le dans QGIS pour voir les trois points et les deux segments.
+
+Calculs d’Edward Amirain, Vaynerov Technologies. Épicentre : Service Sismologique Suisse à l’ETH de Zurich. Nom de localité : ©swisstopo. Gare : Office fédéral des transports / CFF Infrastructure, [data.sbb.ch](https://data.sbb.ch), [opentransportdata.swiss](https://opentransportdata.swiss), ©swisstopo.
 
 ## Sources et fiche pédagogique
 
