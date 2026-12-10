@@ -1,0 +1,21 @@
+<div lang="es">
+
+# Edward Amirain · Vaynerov Technologies
+
+Soy Edward Amirain, ingeniero de software. Fundé Vaynerov Technologies en enero de 2024. Desarrollamos aplicaciones web y móviles y herramientas de IA aplicada. Si tu agencia se encarga del diseño y el cliente necesita conectar su web con los sistemas que ya usa, la [guía para agencias](https://vaynerov.com/es/servicios/engineering-partners) explica qué conviene acordar antes de empezar. [Sobre el estudio y su fundador](https://vaynerov.com/es/sobre-nosotros#founder)
+
+## Una pregunta antes de pedir presupuesto
+
+Imagina que una tienda envía un pedido en dos paquetes. El primero llega al cliente y el segundo vuelve al almacén. ¿Qué debe aparecer en la cuenta del comprador cuando abre ese pedido? ¿Qué necesita ver la persona que atiende su llamada?
+
+Para comprobar que el sistema muestra bien el pedido, ábrelo en ambas pantallas. El comprador debería distinguir qué artículo llegó y cuál sigue pendiente. Atención al cliente debería ver además qué paquete volvió al almacén para poder localizarlo. Si vas a pedir presupuesto para algo parecido, lleva un pedido ficticio y anota lo que cada persona debe poder comprobar. Puedes [contarnos ese caso en español](https://vaynerov.com/es/contacto).
+
+## Trabajo que puedes explorar
+
+- **Una plataforma en uso.** Para White Knight Auction diseñamos, construimos y gestionamos el catálogo, la sala de pujas y las herramientas de la oficina. El [caso de la casa de subastas](https://vaynerov.com/es/trabajos/white-knight-auction) recorre el camino de un lote hasta la factura.
+- **Una prueba para ventas y soporte.** Dos formularios asignan el número 017 a solicitudes diferentes de una misma persona. Una de ellas llega dos veces. En el [ejercicio de integración con un CRM](examples/solicitudes-crm-es/README.md) puedes comprobar qué debería recibir cada equipo ejecutando un ejemplo en SQLite con datos ficticios.
+- **Un ejercicio para quienes trabajan con mapas.** El catálogo del Servicio Geológico de Estados Unidos (USGS) conserva dos estimaciones del mismo sismo cerca de Illapel, Chile. La [práctica con los registros de Illapel](examples/illapel-revisiones-es/README.md) muestra cómo distinguir una revisión de un segundo terremoto. En [Tremor](https://vaynerov.com/es/tremor), el proyecto del estudio, puedes explorar sismos recientes y sus profundidades.
+
+Presentación preparada con ayuda de IA. [English](README.md) · [Français](README.fr.md) · [简体中文](README.zh-CN.md)
+
+</div>

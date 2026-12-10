@@ -1,6 +1,6 @@
 # Edward Amirain
 
-[简体中文 · 工作室介绍与项目合作](https://github.com/vayner0v/vayner0v/blob/main/README.zh-CN.md) · [Français · Le studio et ses outils pour comparer des offres](https://github.com/vayner0v/vayner0v/blob/main/README.fr.md)
+[简体中文 · 工作室介绍与项目合作](https://github.com/vayner0v/vayner0v/blob/main/README.zh-CN.md) · [Français · Le studio et ses outils pour comparer des offres](https://github.com/vayner0v/vayner0v/blob/main/README.fr.md) · [Español · El estudio y sus proyectos](https://github.com/vayner0v/vayner0v/blob/main/README.es.md)
 
 
 Software & applied AI engineer. Founder of [Vaynerov Technologies](https://vaynerov.com), a software studio building mobile apps, SaaS platforms and applied AI products. I founded Vaynerov in January 2024.
