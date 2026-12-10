@@ -33,6 +33,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 
 ## Français
 
+- [Cinq avis de marché. Combien de fois faut-il changer la date dans son agenda ?](avis-echeance-fr/README.md) · deux changements de date à retrouver dans un dossier public britannique
 - [Même score, mêmes souvenirs ?](reconnaissance-fr/README.md) · deux feuilles de réponses et huit mots pour comparer les fausses reconnaissances
 - [Quel âge donner au séisme de Bersezio ?](faille-de-bersezio-fr/README.md) · fiche élève et corrigé imprimables pour dater une rupture alpine
 - [Où placer CHF ?](chf-format/README.md#français) · comparaison des formats de prix dans le navigateur
