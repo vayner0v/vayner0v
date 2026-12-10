@@ -19,7 +19,7 @@ Choose an exercise to open its instructions.
 
 ## 繁體中文
 
-- [切回台中取貨，為什麼庫存又變了？](https://vaynerov-pickup-stock-zh.easy-luck-0377.chatgpt.site/) · 指定門市庫存的回覆順序，比較三種畫面更新規則
+- [切回台中取貨，為什麼庫存又變了？](https://vaynerov-pickup-stock-zh.easy-luck-0377.chatgpt.site/) · 指定回覆順序，比較三種畫面更新規則。延伸練習：[檢查晚到的錯誤和提前消失的載入提示](late-stock-errors-zh-hant/README.md)
 - [同一座涼亭，60 人的活動改到隔天還能辦嗎？](pavilion-capacity-zh-hant/README.md) · 用 SQLite 檢查改期後的場地容量
 - [兩個光點一起移動，望遠鏡看得出來嗎？](aperture-shift-zh-hant/README.md) · 八格亮度與閉合相位的離線實驗
 - [主專案還原了，箱子上的標籤是哪一版？](git-submodule-handover-zh-hant/README.md) · 兩個可離線還原的 Git 封存檔
