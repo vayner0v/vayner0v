@@ -10,6 +10,7 @@ Choose an exercise to open its instructions.
 
 ## 简体中文
 
+- [客服改了退款说明，主管刚才的批准还算数吗？](refund-reply-zh-hans/README.md) · 用三次测试投递核对客服系统的退款回复审批规则
 - [两个 .gz 文件拼在一起，第二行还读得到吗？](gzip-members-zh-hans/README.md) · 用两份样本核对浏览器和 Python 的解压结果
 - [归档一条 Nostr 笔记时，可以重新排版 JSON 吗？](nostr-archive-zh-hans/README.md) · 用一条公开签名笔记离线核对迁移前后的事件 ID
 - [预加载之后，游戏启动了吗？](modulepreload-zh-hans/README.md) · 两个按钮，区分模块预加载、顶层执行和函数调用
