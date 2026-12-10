@@ -33,7 +33,7 @@ Choose an exercise to open its instructions.
 - [Wohin gehört CHF?](chf-format/README.md#deutsch) · Zahlen- und Währungsformat im Browser vergleichen
 - [Fünf Sendungen, drei Gemeinden und ein offener Fall](gemeindeimport-de-ch/README.md) · CSV mit fünf fiktiven Sendungen
 - [Zimmerwald reicht nicht aus](swiss-grid-checks/README.md#deutsch) · Referenzpunkte als CSV, Prüfung mit Python
-- [Wie tief lag der Erdbebenherd?](../worksheets/linthal-de-fr.pdf) · Zwei Tiefenangaben zum Beben bei Linthal für die Schülerzeitung einordnen (PDF, Aufgabe auf Seite 1, Lösungen auf Seite 3)
+- [Wie tief lag der Erdbebenherd?](../worksheets/linthal-de.md) · zwei Meldungen für die Schülerzeitung vergleichen, mit aufklappbaren Lösungen und [Druckbogen](../worksheets/linthal-de-fr.pdf)
 - [Zwei Rohrbögen, drei Züge?](../worksheets/starforge-de-it.md#deutsch) · Zwei Papierwinkel drehen und die kürzeste Lösung für jede der beiden Spielregeln finden
 
 ## Français
@@ -45,7 +45,7 @@ Choose an exercise to open its instructions.
 - [Deux offres logicielles : combien coûtera la sortie ?](offres-logiciel-fr-ch/README.md) · classeur Excel pour comparer les coûts
 - [Quelle vue partager pour citer la page 10 ?](page-imprimee-iiif-fr/README.md) · extrait de manifeste IIIF au format JSON
 - [Un seul point ne suffit pas](swiss-grid-checks/README.md#français) · points de référence au format CSV et vérification en Python
-- [À quelle profondeur se situait le foyer du séisme ?](../worksheets/linthal-de-fr.pdf) · choisir la profondeur à publier dans le journal de l’école pour le séisme de Linthal (PDF, exercice page 2, corrigé page 3)
+- [À quelle profondeur se situait le foyer du séisme ?](../worksheets/linthal-fr.md) · comparer deux bulletins pour le journal de l’école, avec corrigés à déplier et [fiche à imprimer](../worksheets/linthal-de-fr.pdf)
 
 ## العربية
 
