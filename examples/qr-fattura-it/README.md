@@ -6,11 +6,11 @@ Un fornitore di Lugano ha una casella postale. Nell’anteprima dell’esportazi
 
 ## Trova la differenza
 
-Copia il contenuto dei due file di prova in [Text diff di Vaynerov](https://vaynerov.com/tools/text-diff). Metti [originale.txt](originale.txt) in **Original** e [dopo-export.txt](dopo-export.txt) in **Changed**, poi scegli **Patch**. I file contengono soltanto l’indirizzo di un destinatario immaginario.
+Copia il contenuto dei due file di prova in [Text diff di Vaynerov](https://vaynerov.com/tools/text-diff). Metti [originale.txt](originale.txt) in **Original** e [dopo-export.txt](dopo-export.txt) in **Changed**, poi scegli **Patch**. I file contengono soltanto l’indirizzo del creditore immaginario, Laboratorio Esempio, che deve ricevere il pagamento.
 
 Il confronto passa da sette righe a sei. Tra «Casella postale 42» e «6900» compare una riga con il solo segno meno. Il programma ha eliminato una riga vuota. Tutte le parole sono ancora presenti.
 
-| Riga nel testo completo del codice QR | Campo del destinatario | Originale | Dopo l’esportazione simulata |
+| Riga nel testo completo del codice QR | Campo del creditore | Originale | Dopo l’esportazione simulata |
 | ---: | --- | --- | --- |
 | 5 | Tipo di indirizzo | S | S |
 | 6 | Nome | Laboratorio Esempio | Laboratorio Esempio |
@@ -21,6 +21,10 @@ Il confronto passa da sette righe a sei. Tra «Casella postale 42» e «6900» c
 | 11 | Paese | CH | *(il frammento è già finito)* |
 
 Il numero 42 fa parte della casella postale. Il campo del numero civico può restare vuoto, ma occupa comunque la riga 8. Un importatore che legge per posizione troverà il NPA una riga troppo presto se il programma di esportazione elimina quella riga vuota.
+
+## Quale indirizzo confrontare con la fattura?
+
+Sulla sezione pagamento cerca «Conto / Pagabile a». È qui che dovresti leggere il nome del laboratorio e 6900 Lugano. «Pagabile da» indica invece il cliente che paga. Per rendere visibile un eventuale scambio, assegna al cliente di prova un NPA diverso da 6900. Le due diciture compaiono nello [schema della QR-fattura pubblicato da SIX in italiano, pagina 2](https://www.six-group.com/dam/download/banking-services/standardization/qr-bill/style-guide-qr-bill-it.pdf#page=2).
 
 ## Una prova da aggiungere al collaudo
 
