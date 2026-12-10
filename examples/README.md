@@ -2,7 +2,7 @@
 
 [Edward Amirain · Vaynerov Technologies](https://vaynerov.com/about#founder)
 
-Choose an exercise to open its instructions. The files listed beside the title are included in its folder.
+Choose an exercise to open its instructions.
 
 ## Bahasa Indonesia
 
@@ -14,6 +14,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 - [归档一条 Nostr 笔记时，可以重新排版 JSON 吗？](nostr-archive-zh-hans/README.md) · 用一条公开签名笔记离线核对迁移前后的事件 ID
 - [预加载之后，游戏启动了吗？](modulepreload-zh-hans/README.md) · 两个按钮，区分模块预加载、顶层执行和函数调用
 - [《Gravitas》第一关，为什么先空射一次？](gravitas-zh-hans/README.md) · 轨迹示意图（PNG），附浏览器游戏链接
+- [软件需求变更单](../worksheets/scope-change-zh-en.md) · 用一笔已生成面单的订单，和客户一起写清楚什么时候还能改收货地址
 
 ## 繁體中文
 
@@ -22,6 +23,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 - [主專案還原了，箱子上的標籤是哪一版？](git-submodule-handover-zh-hant/README.md) · 兩個可離線還原的 Git 封存檔
 - [換了新網站，舊書籤還會跳到「票價」嗎？](section-bookmarks-zh-hant/README.md) · Python 測試伺服器
 - [一張圖有兩個 QR Code，iOS App 該選哪一個？](vision-qr-zh-hant/README.md) · Swift 套件、XCTest 測試與範例圖片
+- [台北跨年時，要去哪一年的資料夾找衛星觀測？](../worksheets/goes-taipei-midnight.zh-Hant.md) · 把台北時間換成 UTC，找出涵蓋指定時刻的 NOAA 美洲閃電觀測檔
 
 ## Deutsch
 
@@ -30,6 +32,8 @@ Choose an exercise to open its instructions. The files listed beside the title a
 - [Wohin gehört CHF?](chf-format/README.md#deutsch) · Zahlen- und Währungsformat im Browser vergleichen
 - [Fünf Sendungen, drei Gemeinden und ein offener Fall](gemeindeimport-de-ch/README.md) · CSV mit fünf fiktiven Sendungen
 - [Zimmerwald reicht nicht aus](swiss-grid-checks/README.md#deutsch) · Referenzpunkte als CSV, Prüfung mit Python
+- [Wie tief lag der Erdbebenherd?](../worksheets/linthal-de-fr.pdf) · Zwei Tiefenangaben zum Beben bei Linthal für die Schülerzeitung einordnen (PDF, Aufgabe auf Seite 1, Lösungen auf Seite 3)
+- [Zwei Rohrbögen, drei Züge?](../worksheets/starforge-de-it.md#deutsch) · Zwei Papierwinkel drehen und die kürzeste Lösung für jede der beiden Spielregeln finden
 
 ## Français
 
@@ -40,6 +44,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 - [Deux offres logicielles : combien coûtera la sortie ?](offres-logiciel-fr-ch/README.md) · classeur Excel pour comparer les coûts
 - [Quelle vue partager pour citer la page 10 ?](page-imprimee-iiif-fr/README.md) · extrait de manifeste IIIF au format JSON
 - [Un seul point ne suffit pas](swiss-grid-checks/README.md#français) · points de référence au format CSV et vérification en Python
+- [À quelle profondeur se situait le foyer du séisme ?](../worksheets/linthal-de-fr.pdf) · choisir la profondeur à publier dans le journal de l’école pour le séisme de Linthal (PDF, exercice page 2, corrigé page 3)
 
 ## العربية
 
@@ -48,6 +53,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 ## English
 
 - [Can visitors still find a withdrawn quote in the catalogue?](oral-history-search/README.md) · Python example with English and Welsh catalogue text
+- [Software scope change worksheet](../worksheets/scope-change-zh-en.md) · Decide when a shipping address should lock, then write a check the client and developer can both run.
 
 ## Español
 
@@ -62,6 +68,7 @@ Choose an exercise to open its instructions. The files listed beside the title a
 
 - [Perché il numero postale finisce nel campo del numero civico?](qr-fattura-it/README.md) · confronto fra due esportazioni dello stesso indirizzo per la QR-fattura svizzera
 - [Due frecce, sedici posizioni: quali si possono raggiungere?](frecce-accoppiate-it/README.md) · simulatore in HTML
+- [Due curve, tre mosse?](../worksheets/starforge-de-it.md#italiano) · Ruota due gomiti di carta e trova il numero minimo di mosse con ciascuna delle due regole.
 
 ## 日本語
 
