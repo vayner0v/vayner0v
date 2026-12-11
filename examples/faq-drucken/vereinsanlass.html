@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de-CH">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fragen zum Vereinstag · Druckübung</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 1.05rem/1.55 system-ui, sans-serif; color: #192925; background: #f3f6f3; }
+  main { margin: 2rem auto; max-width: 43rem; padding: clamp(1rem, 4vw, 2rem); background: white; }
+  h1, h2 { line-height: 1.2; }
+  h1 { margin-top: 0; }
+  h2 { font-size: 1.15rem; }
+  .frage { padding: .5rem 0; border-top: 1px solid #adbdb5; }
+  .frage button { width: 100%; text-align: left; border: 0; padding: .45rem .2rem; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+  .frage button::after { content: ' +'; }
+  .frage button[aria-expanded="true"]::after { content: ' −'; }
+  button:focus-visible, input:focus-visible { outline: 3px solid #186049; outline-offset: 3px; }
+  fieldset { padding: .7rem 1rem; margin: 1.4rem 0 .7rem; border: 1px solid #687c74; }
+  label { display: block; padding: .15rem 0; }
+  #drucken { font: inherit; color: white; background: #185640; border: 0; padding: .4rem .9rem; cursor: pointer; }
+  footer { margin-top: 2rem; color: #374b42; font-size: .9rem; }
+  @page { size: A4; margin: 18mm; }
+  .druckhinweis { display: none; }
+  @media print {
+    .druckhinweis { display: block; color: #35473e; }
+    main[data-druck="alle"] .nur-offen, main[data-druck="offen"] .alle-antworten { display: none; }
+    body, main { margin: 0; padding: 0; background: white; }
+    .bedienung, .frage button::after { display: none; }
+    .frage, h2 { break-inside: avoid; }
+    main[data-druck="alle"] .antwort[hidden] { display: block !important; }
+    footer { margin-top: 1rem; }
+  }
+</style>
+<main data-druck="alle">
+  <h1>Fragen zum Vereinstag</h1>
+  <p>Ein fiktiver Anlass für diese Druckübung.</p>
+  <p class="druckhinweis"><span class="nur-offen">Druckfassung: nur die geöffneten Antworten.</span><span class="alle-antworten">Druckfassung: alle drei Antworten.</span></p>
+  <div class="bedienung" hidden>
+    <p>Öffne eine Frage. Wähle dann, was in der Druckvorschau stehen soll.</p>
+    <fieldset><legend>Druckfassung</legend>
+      <label><input type="radio" name="druck" value="offen"> Nur die geöffneten Antworten</label>
+      <label><input type="radio" name="druck" value="alle" checked> Alle drei Antworten</label>
+    </fieldset>
+    <button id="drucken" type="button">Druckvorschau öffnen</button>
+  </div>
+  <section class="frage"><h2>Wo treffen wir uns?</h2><p class="antwort" id="treffpunkt">Der Treffpunkt ist beim roten Gartentor.</p></section>
+  <section class="frage"><h2>Was soll ich mitbringen?</h2><p class="antwort" id="mitbringen">Bitte bring eine leere Trinkflasche mit.</p></section>
+  <section class="frage"><h2>Was passiert bei Regen?</h2><p class="antwort" id="regen">Bei Regen treffen wir uns im kleinen Werkraum.</p></section>
+  <footer>Erstellt vom KI-Assistenten für Edward Amirain und Vaynerov Technologies.</footer>
+</main>
+<script>
+  const main = document.querySelector('main');
+  for (const section of main.querySelectorAll('.frage')) {
+    const heading = section.querySelector('h2');
+    const answer = section.querySelector('.antwort');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = heading.textContent;
+    button.setAttribute('aria-controls', answer.id);
+    const initiallyOpen = answer.id === 'treffpunkt';
+    answer.hidden = !initiallyOpen;
+    button.setAttribute('aria-expanded', String(initiallyOpen));
+    button.addEventListener('click', () => {
+      answer.hidden = !answer.hidden;
+      button.setAttribute('aria-expanded', String(!answer.hidden));
+    });
+    heading.replaceChildren(button);
+  }
+  for (const radio of main.querySelectorAll('input[name="druck"]')) {
+    radio.addEventListener('change', () => { main.dataset.druck = radio.value; });
+  }
+  document.querySelector('#drucken').addEventListener('click', () => window.print());
+  document.querySelector('.bedienung').hidden = false;
+</script>
+</html>
