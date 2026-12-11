@@ -10,7 +10,7 @@ Choose an exercise to open its instructions.
 
 ## 简体中文
 
-- [建站费少 £1,900，为什么两年后反而多花 £1,820？](website-quotes-zh-hans/README.md) · 用离线比较器核对托管费、技术支持和两年预算
+- [建站费少 £1,900，为什么两年后反而多花 £1,820？](website-quotes-zh-hans/README.md) · [打开在线比较器](https://vaynerov-website-quotes-zh.easy-luck-0377.chatgpt.site/)，核对托管费、技术支持和两年预算。支持离线使用。
 - [斐济附近的搜索框，为什么一排序就漏掉了地震？](fiji-bbox-zh-hans/README.md) · 用两次真实地震对比跨越 180° 经线的两种筛选范围
 - [客服改了退款说明，主管刚才的批准还算数吗？](refund-reply-zh-hans/README.md) · 用三次测试投递核对客服系统的退款回复审批规则
 - [两个 .gz 文件拼在一起，第二行还读得到吗？](gzip-members-zh-hans/README.md) · 用两份样本核对浏览器和 Python 的解压结果
