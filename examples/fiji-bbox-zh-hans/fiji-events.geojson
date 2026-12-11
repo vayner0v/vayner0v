@@ -1,0 +1,37 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "us6000nh4g",
+      "properties": {
+        "source": "USGS",
+        "utc": "2024-07-31T15:18:03.258Z",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000nh4g"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.9548,
+          -17.6696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "us6000p7aq",
+      "properties": {
+        "source": "USGS",
+        "utc": "2024-11-23T19:04:30.553Z",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000p7aq"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.5153,
+          -17.8504
+        ]
+      }
+    }
+  ]
+}
