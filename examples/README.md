@@ -80,6 +80,7 @@ Choose an exercise to open its instructions.
 
 ## 日本語
 
+- [Gridhop 日本語ガイド：一歩戻ると得点はどうなる？](gridhop-ja/README.md) · 英語のゲーム画面を読みながら、五回のキー操作で得点を確かめる
 - [「漢字」を確定したら、メッセージまで送られた？](ime-submit-ja/README.md) · 日本語入力で変換を確定したときと、フォームを送信したときの記録を比べる実習
 - [この見積書は、どの版の図面を見て作ったか](drawing-revisions-ja/README.md) · SQLで確認できる見積書の受入テスト
 - [棚札のQRコード、同じ幅なら1セルは何ミリ？](qr-labels-ja/README.md) · 2枚のPNG画像とNode.jsの確認スクリプト
