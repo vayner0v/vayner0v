@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>24 个月网站报价比较器 · Vaynerov Technologies</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; color: #19312c; background: #f3f5ee; font: 1rem/1.6 system-ui, sans-serif; }
+main { max-width: 58rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
+header, section { margin-block-end: 1.6rem; }
+h1, h2, h3, p { margin: 0 0 .55rem; }
+h1 { font-size: clamp(1.75rem, 4.7vw, 2.85rem); line-height: 1.2; }
+h2 { font-size: 1.25rem; }
+.byline, .hint, footer { color: #4c6056; font-size: .92rem; }
+.quotes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+fieldset, .budget, .result { min-width: 0; border: 1px solid #a8b8ad; border-radius: .65rem; background: #fff; padding: 1rem 1.15rem; }
+legend { color: #1b573f; padding-inline: .3rem; font-weight: 750; font-size: 1.18rem; }
+.field { display: block; margin: .25rem 0 .85rem; }
+.field:last-child { margin-bottom: .15rem; }
+label { display: block; font-weight: 650; }
+input { display: block; width: 100%; margin-top: .2rem; padding: .45rem .65rem; border: 1px solid #72877a; border-radius: .3rem; background: #fff; color: #19312c; font: inherit; font-variant-numeric: tabular-nums; }
+input:focus-visible { outline: 3px solid #215f9b; outline-offset: 2px; }
+input[aria-invalid="true"] { border: 2px solid #a03326; }
+input:disabled { background: #eff1ec; color: #58665c; }
+.error { color: #91291e; font-size: .9rem; }
+.hint, .error { display: block; }
+.budget { margin-top: 1rem; }
+.budget input { max-width: 18rem; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+caption { text-align: start; font-weight: 600; margin-bottom: .4rem; }
+th, td { padding: .55rem .35rem; border-bottom: 1px solid #ccd6ce; vertical-align: top; }
+th:first-child { text-align: start; }
+td, thead th:not(:first-child) { text-align: end; }
+.total { font-weight: 750; }
+.summary { margin: 1rem 0 0; padding: .65rem .85rem; background: #e6f1e7; border-inline-start: 3px solid #2a6a45; }
+footer { margin-top: 1.6rem; }
+@media (max-width: 36rem) { .quotes { grid-template-columns: 1fr; } .result { padding: .75rem; } th, td { padding-inline: .17rem; overflow-wrap: anywhere; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="byline">Vaynerov Technologies · 非营利机构采购工具</p>
+<h1>24 个月网站报价比较器</h1>
+<p>哪份方案能在预算内覆盖网站上线和两年运营？填入两家供应商的费用，逐项比较。</p>
+</header>
+<section aria-labelledby="inputs-title">
+<h2 id="inputs-title">填写报价</h2>
+<p id="rules">金额均为英镑（GBP），不含英国增值税（VAT）。未知金额请留空，明确免费才填 0。金额最多两位小数，每项输入上限为 £1,000,000,000。</p>
+<p class="hint">示例数据为虚构数字，不构成报价。假设托管费连续收取 24 个月，支持费从已包含的月份结束后开始按月收取。</p>
+<noscript><p>请启用浏览器的 JavaScript，以便在本机计算结果。</p></noscript>
+<div id="quotes" class="quotes"></div>
+<div class="budget">
+<label for="budget">24 个月总预算（£，不含税）</label>
+<input id="budget" type="number" inputmode="decimal" min="0" max="1000000000" step="0.01" value="20000" aria-describedby="budget-hint budget-error">
+<span class="hint" id="budget-hint">预算未知时可留空，仍可比较两份报价。</span>
+<span class="error" id="budget-error"></span>
+</div>
+</section>
+<section aria-labelledby="result-title" class="result">
+<h2 id="result-title">比较结果</h2>
+<table>
+<caption>24 个月费用明细（英镑，不含税）</caption>
+<thead><tr><th scope="col">项目</th><th scope="col">方案 A</th><th scope="col">方案 B</th></tr></thead>
+<tbody>
+<tr><th scope="row">一次性建站费</th><td id="a-setup">待计算</td><td id="b-setup">待计算</td></tr>
+<tr><th scope="row">托管费合计</th><td id="a-host">待计算</td><td id="b-host">待计算</td></tr>
+<tr><th scope="row">另付支持费合计</th><td id="a-support">待计算</td><td id="b-support">待计算</td></tr>
+<tr class="total"><th scope="row">总费用</th><td id="a-total">待计算</td><td id="b-total">待计算</td></tr>
+<tr><th scope="row">与预算比较</th><td id="a-budget">待计算</td><td id="b-budget">待计算</td></tr>
+</tbody>
+</table>
+<p class="summary" id="summary" role="status" aria-live="polite" aria-atomic="true">待计算</p>
+</section>
+<footer>本工具可离线使用。填写内容仅用于本页计算，关闭或重新载入页面前请自行保存所需的结果。</footer>
+</main>
+<script>
+'use strict';
+const months = 24;
+const moneyLimit = 1000000000;
+const format = new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP' });
+const pounds = pence => format.format(pence / 100);
+const byId = id => document.getElementById(id);
+const fields = [
+  ['build', '一次性建站费（£）'],
+  ['hosting', '每月托管费（£）'],
+  ['included', '已包含支持的月数（0 至 24）'],
+  ['rate', '包含期结束后的每月支持费（£）']
+];
+const samples = { a: [15300, 120, 12, 260], b: [17200, 95, 24, ''] };
+for (const [key, values] of Object.entries(samples)) {
+  const card = document.createElement('fieldset');
+  const title = document.createElement('legend');
+  title.textContent = '方案 ' + key.toUpperCase();
+  card.append(title);
+  fields.forEach(([name, labelText], index) => {
+    const id = key + '-' + name;
+    const group = document.createElement('div');
+    group.className = 'field';
+    const label = document.createElement('label');
+    label.htmlFor = id;
+    label.textContent = labelText;
+    const input = document.createElement('input');
+    Object.assign(input, {
+      id, type: 'number', inputMode: name === 'included' ? 'numeric' : 'decimal',
+      min: '0', max: String(name === 'included' ? months : moneyLimit),
+      step: name === 'included' ? '1' : '0.01', value: String(values[index])
+    });
+    const error = document.createElement('span');
+    error.className = 'error';
+    error.id = id + '-error';
+    group.append(label, input, error);
+    let descriptions = error.id;
+    if (name === 'rate') {
+      const hint = document.createElement('span');
+      hint.id = id + '-hint';
+      hint.className = 'hint';
+      group.append(hint);
+      descriptions += ' ' + hint.id;
+    }
+    input.setAttribute('aria-describedby', descriptions);
+    card.append(group);
+  });
+  byId('quotes').append(card);
+}
+function setText(id, text) {
+  const target = byId(id);
+  if (target.textContent !== text) target.textContent = text;
+}
+function read(id, isMonths = false) {
+  const input = byId(id);
+  const raw = input.value;
+  let number = null;
+  let error = '';
+  if (!input.disabled && (raw !== '' || input.validity.badInput)) {
+    const valid = isMonths ? /^\d+$/.test(raw) : /^(?:\d+(?:\.\d{0,2})?|\.\d{1,2})$/.test(raw);
+    if (!valid || Number(raw) > (isMonths ? months : moneyLimit)) {
+      error = isMonths ? '请输入 0 至 24 的整数。' : '请输入 0 至 1,000,000,000 之间的金额，最多两位小数。';
+    } else if (isMonths) {
+      number = Number(raw);
+    } else {
+      const [whole, fraction = ''] = raw.split('.');
+      number = Number(whole) * 100 + Number(fraction.padEnd(2, '0'));
+    }
+  }
+  setText(id + '-error', error);
+  input.setAttribute('aria-invalid', error ? 'true' : 'false');
+  return number;
+}
+function showOption(key, budget) {
+  const setup = read(key + '-build');
+  const monthlyHost = read(key + '-hosting');
+  const included = read(key + '-included', true);
+  const allIncluded = included === months;
+  byId(key + '-rate').disabled = allIncluded;
+  setText(key + '-rate-hint', allIncluded ? '24 个月均已包含支持，无需填写此项。' : '');
+  const rate = read(key + '-rate');
+  const host = monthlyHost === null ? null : monthlyHost * months;
+  let support = null;
+  if (allIncluded || (rate === 0 && byId(key + '-included').getAttribute('aria-invalid') === 'false')) support = 0;
+  else if (included !== null && rate !== null) support = (months - included) * rate;
+  const total = [setup, host, support].includes(null) ? null : setup + host + support;
+  for (const [line, value] of Object.entries({ setup, host, support, total })) {
+    setText(key + '-' + line, value === null ? '待补充' : pounds(value));
+  }
+  let status = '费用待补充';
+  if (total !== null) {
+    if (budget === null) status = '预算待补充';
+    else if (total > budget) status = '超出 ' + pounds(total - budget);
+    else if (total < budget) status = '结余 ' + pounds(budget - total);
+    else status = '刚好符合预算';
+  }
+  setText(key + '-budget', status);
+  return total;
+}
+function refresh() {
+  const budget = read('budget');
+  const a = showOption('a', budget);
+  const b = showOption('b', budget);
+  let summary = '尚无法比较两份报价。请补充未知费用或修正输入。';
+  if (a !== null && b !== null) {
+    if (a === b) summary = '两份方案的 24 个月总费用相同。';
+    else summary = '方案 ' + (a < b ? 'A' : 'B') + ' 的 24 个月总费用较低，两者相差 ' + pounds(Math.abs(a - b)) + '。';
+  }
+  setText('summary', summary);
+}
+document.addEventListener('input', refresh);
+refresh();
+</script>
+</body>
+</html>
