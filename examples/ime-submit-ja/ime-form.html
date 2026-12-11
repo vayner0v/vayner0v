@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>変換確定とフォーム送信を見分ける</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f8f7f3; color: #202b2a; font: 1rem/1.7 system-ui, sans-serif; }
+  main { max-width: 44rem; margin: auto; padding: 2rem clamp(1rem, 4vw, 2rem); }
+  h1 { font-size: clamp(1.55rem, 4vw, 2.25rem); line-height: 1.4; }
+  h2 { margin-top: 1.7rem; font-size: 1.25rem; }
+  label, output { font-weight: 700; }
+  input { width: 100%; padding: .65rem; margin: .3rem 0 .7rem; font: inherit; }
+  button { padding: .45rem 1rem; margin-right: .4rem; border: 1px solid #365551; border-radius: .3rem; background: white; color: #203e39; font: inherit; }
+  button[type=submit] { background: #20584f; color: white; }
+  :focus-visible { outline: 3px solid #956000; outline-offset: 2px; }
+  .counts { padding: .6rem 1rem; background: #e0ece7; }
+  table { width: 100%; border-collapse: collapse; background: white; }
+  th, td { border-bottom: 1px solid #cbd5d0; padding: .4rem; text-align: start; overflow-wrap: anywhere; }
+  caption { text-align: start; font-size: .9rem; }
+  footer { margin-top: 2rem; font-size: .9rem; }
+</style>
+<main>
+  <h1>変換確定とフォーム送信を見分ける</h1>
+  <p>「かんじ」と入力し、「漢字」に変換して Enter で確定します。そこで一度止まり、送信回数を確認してから、もう一度 Enter を押してください。</p>
+  <noscript>この実習には JavaScript が必要です。</noscript>
+  <form id="practice">
+    <label for="message">練習用のメッセージ</label>
+    <input id="message" type="text" autocomplete="off" disabled>
+    <button type="submit" disabled>送信を試す</button>
+    <button id="clear-trial" type="button" disabled>最初から</button>
+  </form>
+  <p>このページは入力した文章を送信しません。下の表にはイベントの種類と変換状態が表示されます。</p>
+  <div class="counts">フォームの送信回数　<output id="submits">0</output> 回<br>
+    入力欄で識別できた Enter　<span id="enters">0</span> 回</div>
+  <h2>操作の記録</h2>
+  <table>
+    <caption>発生順。直近 20 件を表示します。</caption>
+    <thead><tr><th scope="col">順番</th><th scope="col">イベント</th><th scope="col">isComposing</th></tr></thead>
+    <tbody id="events"></tbody>
+  </table>
+  <footer>Edward Amirain · Vaynerov Technologies<br>AI の支援を受けて制作しました。</footer>
+</main>
+<script>
+  const form = document.getElementById('practice');
+  const message = document.getElementById('message');
+  const rows = document.getElementById('events');
+  const enters = document.getElementById('enters');
+  const submits = document.getElementById('submits');
+  let sequence = 0;
+
+  function record(label, composing = '—') {
+    const row = rows.insertRow();
+    for (const value of [++sequence, label, composing]) {
+      row.insertCell().textContent = value;
+    }
+    if (rows.rows.length > 20) rows.deleteRow(0);
+  }
+
+  for (const type of ['compositionstart', 'compositionend']) {
+    message.addEventListener(type, () => record(type));
+  }
+  message.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.code === 'Enter' || event.code === 'NumpadEnter') {
+      enters.textContent = Number(enters.textContent) + 1;
+      record('keydown (Enter)', String(event.isComposing));
+    }
+  });
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    submits.value = String(Number(submits.value) + 1);
+    record('submit');
+  });
+  document.getElementById('clear-trial').addEventListener('click', () => {
+    form.reset();
+    rows.replaceChildren();
+    enters.textContent = '0';
+    submits.value = '0';
+    sequence = 0;
+    message.focus();
+  });
+  for (const control of form.elements) control.disabled = false;
+</script>
+</html>
