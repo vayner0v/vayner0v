@@ -23,6 +23,8 @@ White Knight Auction 的竞拍者可以从图录进入在线竞拍厅，在浏�
 
 ## 工作室实验室
 
+**浏览器打不开三维视图时，怎么验收交付？** 用[两张中文验收单](worksheets/webgl2-release-zh-CN.md)分别检查 Arc 的二维地图能否操作，以及 Backbone 的说明卡能否带访客返回首页。
+
 **Sleight 的记忆实验，换一种语言要换哪些词？** 在 [Sleight（英文）](https://vaynerov.com/sleight) 里选一个图案，写下理由，结束后可以对照当时的记录，回看自己写的那句话。实验里还有一组要记住的词。一个词会让人联想到什么，各种语言并不一样。我们为每种语言分别选词。[开发笔记（英文）](https://vaynerov.com/articles/sleight-is-live)解释了西班牙语、德语等版本的词表是怎么来的。
 
 **Driftdock：松开 E 键后，稳定辅助有什么用？** 打开[工作室的飞船停靠游戏（英文）](https://vaynerov.com/games/driftdock)，保留默认开启的稳定辅助（Stability assist），点「Start shift」。短按 E 后松开，不碰推进键，看右侧 ROT 条上的亮点。点暂停，再选「Quit to menu」，关掉稳定辅助，用相同的按法再试一次。我们在桌面版 Chrome 里试玩时，开启辅助的那一局，亮点更快回到了中线附近。ROT 显示飞船的转速，VEL 显示它的移动速度。[在 Yokily 游戏屋查看中文操作说明](https://yokily.com/g/1000067/)
