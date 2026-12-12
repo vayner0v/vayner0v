@@ -44,6 +44,7 @@ Choose an exercise to open its instructions.
 
 ## Français
 
+- [Pourquoi le voilier blanc disparaît-il de l’affiche du club ?](logo-blanc-fr/README.md) · Un logo à essayer sur deux fonds, avec les deux JPEG du convertisseur.
 - [La salle a fermé. Quel objet avons-nous vu ?](salle-et-notice/README.md) · Quatre cartes à découper pour retrouver un outil de programmation sur ruban perforé.
 - [Pourquoi le titre du symposium de Bussigny se coupe-t-il au milieu d’un mot ?](agenda-ical-romandie/README.md) · trois vérifications sur les lignes repliées d’un agenda suisse
 - [Cinq avis de marché. Combien de fois faut-il changer la date dans son agenda ?](avis-echeance-fr/README.md) · deux changements de date à retrouver dans un dossier public britannique
