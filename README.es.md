@@ -16,6 +16,8 @@ Para comprobar que el sistema muestra bien el pedido, ábrelo en ambas pantallas
 - **Una prueba para ventas y soporte.** Dos formularios asignan el número 017 a solicitudes diferentes de una misma persona. Una de ellas llega dos veces. En el [ejercicio de integración con un CRM](examples/solicitudes-crm-es/README.md) puedes comprobar qué debería recibir cada equipo ejecutando un ejemplo en SQLite con datos ficticios.
 - **Un ejercicio para quienes trabajan con mapas.** El catálogo del Servicio Geológico de Estados Unidos (USGS) conserva dos estimaciones del mismo sismo cerca de Illapel, Chile. La [práctica con los registros de Illapel](examples/illapel-revisiones-es/README.md) muestra cómo distinguir una revisión de un segundo terremoto. En [Tremor](https://vaynerov.com/es/tremor), el proyecto del estudio, puedes explorar sismos recientes y sus profundidades.
 
+Para seguir el diario de ingeniería del estudio en inglés, añade [su canal RSS](https://vaynerov.com/articles/rss.xml) a tu lector. Allí puedes leer completos los diez artículos más recientes.
+
 Presentación preparada con ayuda de IA. [English](README.md) · [Français](README.fr.md) · [简体中文](README.zh-CN.md)
 
 </div>

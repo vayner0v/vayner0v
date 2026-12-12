@@ -29,6 +29,8 @@ White Knight Auction 的竞拍者可以从图录进入在线竞拍厅，在浏�
 
 [台北跨年时，去哪个目录找卫星观测？（繁体中文）](worksheets/goes-taipei-midnight.zh-Hant.md) 从 NOAA 的两个闪电观测文件入手，把台北的午夜换算成 UTC，再从文件名读出观测开始、结束和文件创建的时间。
 
+在 RSS 阅读器中添加[工作室的英文订阅源](https://vaynerov.com/articles/rss.xml)，就能读到最近十篇文章的全文。
+
 想聊聊你的项目？可以到[工作室联系页（英文）](https://vaynerov.com/contact)告诉我们，你希望谁能完成哪件事。
 
 本页在 AI 协助下整理。

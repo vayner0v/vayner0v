@@ -35,6 +35,8 @@ These are public studio Lab projects and engineering experiments.
 
 I write about the implementation and tradeoffs in the [Vaynerov Journal](https://vaynerov.com/articles). Start with [how Blueprint keeps pricing outside the language model](https://vaynerov.com/articles/an-ai-architect-with-honest-prices), or join the engineering discussion on [Vaynerov’s DEV page](https://dev.to/vaynerov).
 
+To read the journal in a feed reader, add [the studio’s RSS feed](https://vaynerov.com/articles/rss.xml). The ten newest posts include the full article.
+
 
 ## Engineering notes
 
