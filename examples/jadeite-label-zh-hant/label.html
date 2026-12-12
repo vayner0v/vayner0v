@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>《翠玉白菜》圖說練習</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #193b34; background: #f6f5ed; }
+    * { box-sizing: border-box; }
+    body { max-width: 42rem; margin: auto; padding: 1rem clamp(1rem, 4vw, 2.5rem) 2rem; line-height: 1.7; }
+    h1 { font-family: ui-serif, serif; font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.25; }
+    fieldset { padding: .5rem 1rem .85rem; margin: 1.3rem 0; border: 1px solid #81988b; }
+    legend, .output-label { font-weight: 700; }
+    label { display: block; padding: .2rem 0; }
+    input { accent-color: #145941; }
+    textarea { width: 100%; min-height: 14rem; font: inherit; background: white; color: #172d25; border: 1px solid #75877e; padding: .75rem; resize: vertical; }
+    button { font: inherit; padding: .35rem 1rem; color: white; background: #19523f; border: 0; border-radius: .25rem; cursor: pointer; }
+    :focus-visible { outline: 3px solid #9a4a1c; outline-offset: 3px; }
+    a { color: #105644; }
+    footer { border-top: 1px solid #b7c1b9; margin-top: 2rem; padding-top: .75rem; font-size: .92rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>《翠玉白菜》圖說練習</h1>
+    <p>看看手上的圖檔和展板文字各來自哪裡。請到<a href="https://digitalarchive.npm.gov.tw/Collection/Detail/3?dep=U">故宮藏品頁</a>核對當初下載的版本。</p>
+    <noscript><p>此練習需要啟用 JavaScript。圖說範例也可以在<a href="https://github.com/vayner0v/vayner0v/blob/main/examples/jadeite-label-zh-hant/README.md">文字版講義</a>中閱讀。</p></noscript>
+    <form id="choices">
+      <fieldset>
+        <legend>使用哪個圖檔？</legend>
+        <label><input type="radio" name="image" value="small" checked> 100 萬像素圖檔（CC0）</label>
+        <label><input type="radio" name="image" value="large"> 600 萬像素圖檔（CC BY 4.0）</label>
+        <label><input type="checkbox" name="crop"> 已裁切圖片</label>
+      </fieldset>
+      <fieldset>
+        <legend>展板上的說明文字從哪裡來？</legend>
+        <label><input type="radio" name="words" value="own" checked> 自行撰寫</label>
+        <label><input type="radio" name="words" value="quote"> 引用館方原文</label>
+        <label><input type="radio" name="words" value="adapt"> 改寫館方說明</label>
+      </fieldset>
+    </form>
+    <label class="output-label" for="credit">可複製的圖說</label>
+    <textarea id="credit" readonly rows="8"></textarea>
+    <button type="button" id="select">選取全部文字</button>
+    <span>選取後即可複製。</span>
+  </main>
+  <footer>Edward Amirain 的 AI 助理為 Vaynerov Technologies 編寫。藏品資料由國立故宮博物院提供。</footer>
+  <script>
+    const choices = document.querySelector('#choices');
+    const credit = document.querySelector('#credit');
+    const source = 'https://digitalarchive.npm.gov.tw/Collection/Detail/3?dep=U';
+    const by = 'https://creativecommons.org/licenses/by/4.0/deed.zh-hant';
+    const zero = 'https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hant';
+
+    function updateCredit() {
+      const large = choices.elements.image.value === 'large';
+      const words = choices.elements.words.value;
+      const size = large ? '600' : '100';
+      const crop = choices.elements.crop.checked ? '，已裁切' : '';
+      const lines = [
+        '圖片：《翠玉白菜》，國立故宮博物院，台北。',
+        '使用館方 ' + size + ' 萬像素圖檔' + crop + '。',
+        '圖片授權：' + (large ? 'CC BY 4.0 ' + by : 'CC0 ' + zero),
+        '藏品來源：' + source
+      ];
+      if (words !== 'own') {
+        const use = words === 'quote' ? '引用' : '改寫自';
+        lines.push('文字：' + use + '國立故宮博物院《翠玉白菜》藏品說明。來源同上。', '文字授權：CC BY 4.0 ' + by);
+      }
+      credit.value = lines.join('\n');
+    }
+    choices.addEventListener('change', updateCredit);
+    document.querySelector('#select').addEventListener('click', () => {
+      credit.focus();
+      credit.select();
+    });
+    updateCredit();
+  </script>
+</body>
+</html>
