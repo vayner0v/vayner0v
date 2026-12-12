@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>De onde veio essa reta? · Vaynerov Technologies</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; color: #172b30; background: #f8f7f2; font: 1rem/1.5 system-ui, sans-serif }
+    main { max-width: 52rem; margin: auto; padding: clamp(1rem, 4vw, 3rem) }
+    h1 { font: 650 clamp(2.15rem, 6vw, 3.4rem)/1.1 Georgia, serif; margin: 0 0 .7rem }
+    h2 { font-size: 1.1rem; margin: 0 }
+    fieldset { border: 1px solid #778788; margin: 1.6rem 0 1rem; padding: .6rem .8rem }
+    legend { font-weight: 650; padding: 0 .35rem }
+    label { display: inline-flex; gap: .4rem; align-items: center; padding: .35rem .7rem .35rem 0; cursor: pointer }
+    input { accent-color: #075c66 }
+    input:focus-visible { outline: 3px solid #075c66; outline-offset: 3px }
+    .panels { display: grid; gap: .8rem; grid-template-columns: repeat(2, minmax(0, 1fr)) }
+    figure { margin: 0; background: #fff; border: 1px solid #c8d1ce; padding: 1rem; border-radius: .35rem }
+    svg { width: 100%; height: auto; display: block }
+    svg text { font: 14px system-ui,sans-serif; fill: #374d50 }
+    .gridline { stroke: #d8e0df } .trace { stroke: #12616a; stroke-width: 3; fill: none }
+    .sample { fill: #12616a; stroke: white; stroke-width: 1.5 }
+    figcaption { color: #374d50; font-size: .95rem }
+    output { font-variant-numeric: tabular-nums }
+    footer { border-top: 1px solid #c8d1ce; padding-top: .8rem; margin-top: 1.8rem; font-size: .9rem }
+    a { color: #005a69 }
+    @media (max-width: 39rem) { .panels { grid-template-columns: 1fr } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>De onde veio essa reta?</h1>
+  <p>Os dois gráficos recebem as mesmas cinco amostras fictícias. Mude a terceira e observe o que acontece entre as posições 2 e 4.</p>
+  <fieldset>
+    <legend>Terceira amostra</legend>
+    <label><input type="radio" name="middle" value="missing" checked> Ausente</label>
+    <label><input type="radio" name="middle" value="0"> Valor zero</label>
+    <label><input type="radio" name="middle" value="2"> Valor dois</label>
+  </fieldset>
+  <p>Valores por posição · <output id="values"></output></p>
+  <section class="panels" aria-label="Comparação dos traçados">
+    <figure><h2>Ligar todos os pontos visíveis</h2><svg id="joined" viewBox="0 0 320 185" aria-hidden="true"></svg><figcaption id="first-caption"></figcaption></figure>
+    <figure><h2>Interromper na lacuna</h2><svg id="broken" viewBox="0 0 320 185" aria-hidden="true"></svg><figcaption id="second-caption"></figcaption></figure>
+  </section>
+  <p id="conclusion" aria-live="polite"></p>
+  <noscript>Ative o JavaScript para mudar a amostra. A explicação e a figura inicial também estão no artigo que acompanha este arquivo.</noscript>
+  <footer>Exercício do assistente de IA de Edward Amirain para a Vaynerov Technologies. A <a href="https://vaynerov.com/articles/listening-to-earthquakes#one-isochron-per-frame">nota técnica do Tremor</a> explica como o estúdio desenha frentes de onda.</footer>
+</main>
+<script>
+  const svgNS = 'http://www.w3.org/2000/svg';
+  const xAt = index => 32 + index * 65;
+  const yAt = value => 140 - value * 36;
+
+  function add(parent, name, attrs, label) {
+    const child = document.createElementNS(svgNS, name);
+    for (const [key, value] of Object.entries(attrs)) child.setAttribute(key, value);
+    if (label !== undefined) child.textContent = label;
+    parent.append(child);
+  }
+
+  function draw(svg, values, breakOnMissing) {
+    svg.replaceChildren();
+    for (let value = 0; value <= 3; value++) {
+      const y = yAt(value);
+      add(svg, 'line', {x1: 32, x2: 292, y1: y, y2: y, class: 'gridline'});
+      add(svg, 'text', {x: 13, y: y + 5, 'text-anchor': 'middle'}, value);
+    }
+    const commands = [];
+    let start = true;
+    values.forEach((value, index) => {
+      add(svg, 'text', {x: xAt(index), y: 161, 'text-anchor': 'middle'}, index + 1);
+      if (value === null) {
+        if (breakOnMissing) start = true;
+        return;
+      }
+      commands.push((start ? 'M' : 'L') + ' ' + xAt(index) + ' ' + yAt(value));
+      start = false;
+    });
+    add(svg, 'text', {x: 162, y: 182, 'text-anchor': 'middle'}, 'Posição da amostra');
+    add(svg, 'path', {d: commands.join(' '), class: 'trace'});
+    values.forEach((value, index) => {
+      if (value !== null) add(svg, 'circle', {cx: xAt(index), cy: yAt(value), r: 5, class: 'sample'});
+    });
+  }
+
+  function update() {
+    const choice = document.querySelector('input[name="middle"]:checked').value;
+    const missing = choice === 'missing';
+    const values = [1, 3, missing ? null : Number(choice), 3, 1];
+    document.getElementById('values').value = values.map(v => v === null ? 'ausente' : v).join(' · ');
+    draw(document.getElementById('joined'), values, false);
+    draw(document.getElementById('broken'), values, true);
+    document.getElementById('first-caption').textContent = missing
+      ? 'Quatro pontos e uma reta que passa pela posição 3 sem um ponto ali.'
+      : 'Cinco pontos. A linha passa pelo valor ' + choice + ' na posição 3.';
+    document.getElementById('second-caption').textContent = missing
+      ? 'Quatro pontos em dois trechos. A posição 3 fica em aberto.'
+      : 'Cinco pontos consecutivos formam um único trecho.';
+    document.getElementById('conclusion').textContent = missing
+      ? 'Ao descartar a posição vazia antes de desenhar, o primeiro gráfico sugere um valor 3 onde a série não fornece valor algum.'
+      : 'Os dois desenhos coincidem. O valor ' + choice + ' foi fornecido para a terceira posição e tem seu próprio ponto.';
+  }
+  document.querySelector('fieldset').addEventListener('change', update);
+  update();
+</script>
+</body>
+</html>
