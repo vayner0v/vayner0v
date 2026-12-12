@@ -1,0 +1,10 @@
+board,direction,minute,notice_de,notice_fr
+A,Brig,0,Halt auf Verlangen,Arrêt sur demande
+A,Spiez,60,Halt auf Verlangen,Arrêt sur demande
+A,Brig,120,Halt auf Verlangen,Arrêt sur demande
+B,Brig,0,Halt auf Verlangen,Arrêt sur demande
+B,Brig,60,Halt auf Verlangen,
+B,Brig,120,Halt auf Verlangen,Arrêt sur demande
+C,Brig,0,Halt auf Verlangen,Arrêt sur demande
+C,Brig,60,Halt auf Verlangen,Arrêt sur demande
+C,Brig,120,Halt auf Verlangen,Arrêt sur demande

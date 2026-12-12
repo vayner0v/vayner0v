@@ -33,6 +33,7 @@ Choose an exercise to open its instructions.
 
 ## Deutsch
 
+- [Drei Abfahrten in Lalden. Wie viele fahren nach Brig?](lalden-re1/README.md#deutsch) · Fahrtrichtung und zweisprachigen Hinweis auf einen Halt auf Verlangen prüfen
 - [Drei Linien oder 101 Nachbarn?](backbone-schweiz-de/README.md) · Am Beispiel des Schweizer Hochschulnetzes AS559 nachrechnen, welche Verbindungen eine Internetkarte zeichnet
 - [Der Treffpunkt steht auf dem Ausdruck. Und der Regenplan?](faq-drucken/README.md) · Zwei PDF-Fassungen einer Vereinsseite vergleichen und die Druckvorschau selbst testen
 - [In welche Kalenderwoche fällt der 1. Januar 2027?](kalenderwoche-de-ch/README.md) · Drei Paketbuchungen in Zürich als CSV und ein ausführbarer Wochenbericht
@@ -45,6 +46,7 @@ Choose an exercise to open its instructions.
 
 ## Français
 
+- [À Lalden, combien de ces trois trains vont à Brigue ?](lalden-re1/README.md#français) · vérifier la direction et la mention de l’arrêt sur demande dans les deux langues
 - [Pourquoi le voilier blanc disparaît-il de l’affiche du club ?](logo-blanc-fr/README.md) · Un logo à essayer sur deux fonds, avec les deux JPEG du convertisseur.
 - [La salle a fermé. Quel objet avons-nous vu ?](salle-et-notice/README.md) · Quatre cartes à découper pour retrouver un outil de programmation sur ruban perforé.
 - [Pourquoi le titre du symposium de Bussigny se coupe-t-il au milieu d’un mot ?](agenda-ical-romandie/README.md) · trois vérifications sur les lignes repliées d’un agenda suisse
