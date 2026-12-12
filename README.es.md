@@ -18,6 +18,6 @@ Para comprobar que el sistema muestra bien el pedido, ábrelo en ambas pantallas
 
 Para seguir el diario de ingeniería del estudio en inglés, añade [su canal RSS](https://vaynerov.com/articles/rss.xml) a tu lector. Allí puedes leer completos los diez artículos más recientes.
 
-Presentación preparada con ayuda de IA. [English](README.md) · [Français](README.fr.md) · [简体中文](README.zh-CN.md)
+Presentación preparada con ayuda de IA. [English](README.md) · [Français](README.fr.md) · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
 
 </div>

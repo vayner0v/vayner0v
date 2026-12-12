@@ -33,4 +33,4 @@ White Knight Auction 的竞拍者可以从图录进入在线竞拍厅，在浏�
 
 想聊聊你的项目？可以到[工作室联系页（英文）](https://vaynerov.com/contact)告诉我们，你希望谁能完成哪件事。
 
-本页在 AI 协助下整理。
+本页在 AI 协助下整理。 [Deutsch](README.de.md)

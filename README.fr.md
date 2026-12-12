@@ -22,4 +22,4 @@ Si l’un des devis prévoit que l’équipe appelle chaque personne et que l’
 
 Pour suivre le journal du studio en anglais, ajoutez [son flux RSS](https://vaynerov.com/articles/rss.xml) à votre lecteur. Les dix articles les plus récents y figurent en entier.
 
-Présentation préparée avec l’aide de l’IA. [English](README.md) · [简体中文](README.zh-CN.md)
+Présentation préparée avec l’aide de l’IA. [English](README.md) · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
