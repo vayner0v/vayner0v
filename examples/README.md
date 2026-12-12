@@ -31,6 +31,7 @@ Choose an exercise to open its instructions.
 
 ## Deutsch
 
+- [Drei Linien oder 101 Nachbarn?](backbone-schweiz-de/README.md) · Am Beispiel des Schweizer Hochschulnetzes AS559 nachrechnen, welche Verbindungen eine Internetkarte zeichnet
 - [Der Treffpunkt steht auf dem Ausdruck. Und der Regenplan?](faq-drucken/README.md) · Zwei PDF-Fassungen einer Vereinsseite vergleichen und die Druckvorschau selbst testen
 - [In welche Kalenderwoche fällt der 1. Januar 2027?](kalenderwoche-de-ch/README.md) · Drei Paketbuchungen in Zürich als CSV und ein ausführbarer Wochenbericht
 - [Welcher Preis gehört zur gewählten Laptop-Variante?](katalogpreis-de/README.md) · Produktkarte und Artikelnummer mit vier Preisen aus dem Vendure-Demoshop prüfen
