@@ -4,7 +4,7 @@ Na terceira posição não chegou nenhum valor. Mesmo assim, um dos gráficos ab
 
 ![Dois gráficos recebem os valores 1, 3, ausente, 3 e 1. O primeiro liga os pontos das posições 2 e 4. O segundo deixa um espaço entre eles.](comparacao.png)
 
-**Faça o teste.** Abra [laboratorio.html](laboratorio.html) no GitHub, clique em **Download raw file** e abra o arquivo salvo no navegador. Ele funciona sem conexão. Na opção **Valor zero**, procure o ponto que aparece sobre o eixo, na posição 3. Em **Valor dois**, esse mesmo ponto sobe. Volte a **Ausente** e veja qual gráfico ainda atravessa a lacuna.
+**Faça o teste.** [Baixe o laboratório em ZIP](https://raw.githubusercontent.com/vayner0v/vayner0v/main/examples/lacuna-svg-pt/laboratorio.zip), extraia o arquivo `laboratorio.html` e abra-o no navegador. Ele funciona sem conexão. Na opção **Valor zero**, procure o ponto que aparece sobre o eixo, na posição 3. Em **Valor dois**, esse mesmo ponto sobe. Volte a **Ausente** e veja qual gráfico ainda atravessa a lacuna. [Ver o código do exercício](laboratorio.html)
 
 ## O que um teste pode conferir
 
