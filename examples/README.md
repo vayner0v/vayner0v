@@ -21,7 +21,7 @@ Choose an exercise to open its instructions.
 
 ## 繁體中文
 
-- [同一件《翠玉白菜》，換一張圖，圖說要改哪裡？](jadeite-label-zh-hant/README.md) · 依故宮的下載版本、裁切方式及文字來源，做一張能帶走的展品圖說
+- [同一件《翠玉白菜》，換一張圖，圖說要改哪裡？](jadeite-label-zh-hant/README.md) · 依故宮的下載版本、裁切方式及文字來源，[產生可複製的展品圖說](https://vaynerov-jadeite-label-tw.easy-luck-0377.chatgpt.site/)
 - [切回台中取貨，為什麼庫存又變了？](https://vaynerov-pickup-stock-zh.easy-luck-0377.chatgpt.site/) · 指定回覆順序，比較三種畫面更新規則。延伸練習：[檢查晚到的錯誤和提前消失的載入提示](late-stock-errors-zh-hant/README.md)
 - [同一座涼亭，60 人的活動改到隔天還能辦嗎？](pavilion-capacity-zh-hant/README.md) · 用 SQLite 檢查改期後的場地容量
 - [兩個光點一起移動，望遠鏡看得出來嗎？](aperture-shift-zh-hant/README.md) · 八格亮度與閉合相位的離線實驗

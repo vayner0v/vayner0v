@@ -12,7 +12,7 @@
 
 **先試兩次。** 第一次選「100 萬像素」及「引用館方原文」，看哪一行仍會出現 CC BY 4.0。第二次換成「600 萬像素」，勾選「已裁切」，再把文字改成「自行撰寫」。這次需要標示 CC BY 4.0 的是圖片。請同學只看產生的圖說，指出是誰提供原圖、你改了什麼，以及去哪裡看完整藏品。
 
-[下載離線圖說練習（HTML）](https://raw.githubusercontent.com/vayner0v/vayner0v/main/examples/jadeite-label-zh-hant/label.html)。將檔案儲存後用瀏覽器開啟。選好後可以整段複製到海報草稿，再依實際使用方式調整。做成紙本時，保留可讀的來源與授權網址。
+[直接開啟線上圖說練習](https://vaynerov-jadeite-label-tw.easy-luck-0377.chatgpt.site/)。也可以[下載離線圖說練習（HTML）](https://raw.githubusercontent.com/vayner0v/vayner0v/main/examples/jadeite-label-zh-hant/label.html)。將檔案儲存後用瀏覽器開啟。選好後可以整段複製到海報草稿，再依實際使用方式調整。做成紙本時，保留可讀的來源與授權網址。
 
 不使用工具也可以直接寫。以上述裁切圖搭配學生自寫的觀察題為例：
 
