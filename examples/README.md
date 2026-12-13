@@ -46,6 +46,7 @@ Choose an exercise to open its instructions.
 
 ## Français
 
+- [Mon inscription à l’atelier est-elle annulée ?](annulation-atelier-fr/README.md) · Quatre essais pour vérifier ce qu’un assistant de réservation peut annoncer au guichet.
 - [À Lalden, combien de ces trois trains vont à Brigue ?](lalden-re1/README.md#français) · vérifier la direction et la mention de l’arrêt sur demande dans les deux langues
 - [Pourquoi le voilier blanc disparaît-il de l’affiche du club ?](logo-blanc-fr/README.md) · Un logo à essayer sur deux fonds, avec les deux JPEG du convertisseur.
 - [La salle a fermé. Quel objet avons-nous vu ?](salle-et-notice/README.md) · Quatre cartes à découper pour retrouver un outil de programmation sur ruban perforé.

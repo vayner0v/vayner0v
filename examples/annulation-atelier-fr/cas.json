@@ -1,0 +1,44 @@
+[
+  {
+    "essai": "A",
+    "atelier": "Poterie, samedi matin",
+    "inscription": "R41",
+    "demande": "A11",
+    "depot_http": 202,
+    "suivi": {"http": 200, "demande": "A11", "etat": "en cours"},
+    "registre": []
+  },
+  {
+    "essai": "B",
+    "atelier": "Poterie, samedi matin",
+    "inscription": "R42",
+    "demande": "A12",
+    "depot_http": 202,
+    "suivi": {"http": 200, "demande": "A12", "etat": "refusée", "motif": "délai dépassé"},
+    "registre": [
+      {"atelier": "Poterie, samedi matin", "inscription": "R42", "etat": "inscrite"}
+    ]
+  },
+  {
+    "essai": "C",
+    "atelier": "Poterie, samedi matin",
+    "inscription": "R43",
+    "demande": "A13",
+    "depot_http": 202,
+    "suivi": null,
+    "registre": [
+      {"atelier": "Poterie, samedi après-midi", "inscription": "R44", "demande": "A14", "etat": "annulée"}
+    ]
+  },
+  {
+    "essai": "D",
+    "atelier": "Poterie, samedi matin",
+    "inscription": "R45",
+    "demande": "A15",
+    "depot_http": 202,
+    "suivi": null,
+    "registre": [
+      {"atelier": "Poterie, samedi matin", "inscription": "R45", "demande": "A15", "etat": "annulée", "heure_locale": "09:13"}
+    ]
+  }
+]
