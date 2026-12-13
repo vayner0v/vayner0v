@@ -66,6 +66,8 @@ Beide Strecken ergeben gerundet 6 km. Wir messen an der Erdoberfläche auf einer
 
 ## Wie weit ist es vom Ortspunkt zum Bahnhof?
 
+[Beide Karten mit dem Lineal messen (PDF, Deutsch und Französisch, mit Lösungen)](https://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/linthal-massstab-echelle.pdf)
+
 ![Drei Punkte bei Linthal. Vom Epizentrum führen zwei Linien nach Ostnordosten. Der Bahnhof liegt fast genau nördlich des Ortspunkts. Ein Massstabsbalken zeigt 1 km.](linthal-distanzen.png)
 
 Lege einen Papierstreifen an den Massstabsbalken und markiere seine Enden. Vergleiche die Länge mit der kurzen Seite des Dreiecks. Liegen Ortspunkt und Bahnhof eher 300 oder 700 Meter auseinander?

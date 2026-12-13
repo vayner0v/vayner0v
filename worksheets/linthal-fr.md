@@ -66,6 +66,8 @@ Les deux distances s’arrondissent à 6 km. On mesure le trajet le plus court �
 
 ## Quelle distance sépare le point de localité de la gare ?
 
+[Mesurer les deux cartes à la règle (PDF en français et en allemand, avec corrigé)](https://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/linthal-massstab-echelle.pdf)
+
 ![Trois points près de Linthal. Deux segments partent de l’épicentre vers l’est-nord-est. Pour aller du point de localité à la gare, on se dirige presque plein nord. La barre d’échelle représente 1 km.](linthal-distanzen.png)
 
 Sur une bande de papier, marque les deux extrémités de la barre d’échelle. Compare cette longueur au petit côté du triangle. La gare se trouve-t-elle à environ 300 ou 700 mètres du point qui représente la localité ?
