@@ -9,6 +9,8 @@ Le 6 mars 2017 à 21 h 12, la terre a tremblé près de Linthal, dans le canton 
 - **Bulletin du soir du séisme.** Le SED situe le foyer à 5 km de profondeur.
 - **Analyse manuelle du 22 janvier 2018.** Le catalogue donne une profondeur de 4 223,144531 m et une incertitude de 552,7772575 m sur cette profondeur.
 
+**Où se situe le point zéro ?** Pour le [SED](https://www.seismo.ethz.ch/fr/knowledge/faq/negative-depth/), le niveau de la mer correspond à une profondeur de zéro. La profondeur augmente vers le bas. Pour calculer la distance entre le foyer et le sol juste au-dessus, il te faudrait aussi connaître l’altitude du terrain à cet endroit.
+
 ## Quelles valeurs compares-tu ?
 
 Convertis les deux valeurs en mètres en kilomètres. Quel écart sépare la profondeur annoncée dans le bulletin de celle du catalogue ?
@@ -38,7 +40,7 @@ En deux phrases, indique quand le séisme s’est produit, de quelle analyse vie
 <details>
 <summary>Lire un exemple pour le journal</summary>
 
-Pour le séisme du 6 mars 2017 près de Linthal, le Service Sismologique Suisse à l’ETH de Zurich situe le foyer à environ 4,2 km de profondeur. L’analyse manuelle de janvier 2018 donne une incertitude d’environ 0,55 km.
+Pour le séisme du 6 mars 2017 près de Linthal, le Service Sismologique Suisse à l’ETH de Zurich situe le foyer à environ 4,2 km sous le niveau de la mer. L’analyse manuelle de janvier 2018 donne une incertitude d’environ 0,55 km.
 
 </details>
 

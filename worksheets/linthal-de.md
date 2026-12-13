@@ -4,10 +4,12 @@
 
 [Französische Fassung](linthal-fr.md) · [Druckbogen mit Lösungen (PDF, 3 Seiten)](https://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/linthal-de-fr.pdf)
 
-Am 6. März 2017 um 21.12 Uhr bebte die Erde bei Linthal im Kanton Glarus. Für die Schülerzeitung sollst du erklären, wie tief unter der Erdoberfläche das Beben begann. Du hast zwei Quellen des Schweizerischen Erdbebendienstes an der ETH Zürich (SED).
+Am 6. März 2017 um 21.12 Uhr bebte die Erde bei Linthal im Kanton Glarus. Für die Schülerzeitung sollst du erklären, welche Herdtiefe du für dieses Beben angeben würdest. Du hast zwei Quellen des Schweizerischen Erdbebendienstes an der ETH Zürich (SED).
 
 - **Meldung am Abend des Bebens.** Der SED gibt die Herdtiefe mit 5 km an.
 - **Manuelle Auswertung vom 22. Januar 2018.** Der Katalog gibt eine Herdtiefe von 4 223,144531 m an. Im selben Eintrag steht für die Unsicherheit der Tiefe ein Wert von 552,7772575 m.
+
+**Wo liegt der Nullpunkt?** Beim [SED](https://www.seismo.ethz.ch/de/knowledge/faq/negative-depth/) liegt der Nullpunkt für die Herdtiefe auf Meereshöhe. Die Tiefe nimmt nach unten zu. Um den Abstand vom Erdbebenherd bis zur Erdoberfläche direkt darüber zu berechnen, bräuchtest du auch die Geländehöhe an dieser Stelle.
 
 ## Welche Zahlen vergleichst du?
 
@@ -38,7 +40,7 @@ Schreib zwei Sätze. Die Lesenden sollen erfahren, wann das Beben stattfand, aus
 <details>
 <summary>Eine mögliche Zeitungsmeldung lesen</summary>
 
-Für das Beben vom 6. März 2017 bei Linthal gibt der Schweizerische Erdbebendienst an der ETH Zürich eine Herdtiefe von rund 4,2 km an. Die manuelle Auswertung vom Januar 2018 nennt dafür eine Unsicherheit von rund 0,55 km.
+Laut dem Schweizerischen Erdbebendienst an der ETH Zürich lag der Herd des Bebens vom 6. März 2017 bei Linthal rund 4,2 km unter dem Meeresspiegel. Die manuelle Auswertung vom Januar 2018 nennt dafür eine Unsicherheit von rund 0,55 km.
 
 </details>
 
