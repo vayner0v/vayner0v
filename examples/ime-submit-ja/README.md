@@ -1,6 +1,6 @@
 # 「漢字」を確定したら、メッセージまで送られた？
 
-[Edward Amirain · Vaynerov Technologies](https://vaynerov.com/about#founder)
+[Edward Amirain · Vaynerov Technologies](https://vaynerov.com/about#founder) · [スタジオ紹介とほかの実習（日本語）](../../README.ja.md)
 
 日本語でチャットを使うとき、変換候補を選ぶために押した Enter で、書きかけの文章が相手に届いたら困ります。この実習では、架空のチャット欄で「変換を確定する」「確定した文を送る」を順に試します。試すのは、入力中の人が意図したタイミングでフォームの送信処理が動くかどうかです。
 
