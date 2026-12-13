@@ -1,5 +1,7 @@
 # Edward Amirain 与 Vaynerov Technologies
 
+[繁體中文 · 工作室與報名表改版練習](README.zh-Hant.md)
+
 我是 Edward Amirain，软件工程师。2024 年 1 月，我创办了 Vaynerov Technologies。我们为客户开发移动应用、网页平台和 AI 产品。软件以客户自己的品牌上线，云服务账号由客户持有。[工作室与创始人介绍（英文）](https://vaynerov.com/about#founder)
 
 ## 看一个实际项目
