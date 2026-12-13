@@ -81,6 +81,7 @@ Choose an exercise to open its instructions.
 
 ## Italiano
 
+- [Il vecchio link porta ancora al documento giusto?](vecchi-link-it/README.md) · quattro segnalibri da collaudare dopo il trasloco del sito di un’associazione
 - [Perché il numero postale finisce nel campo del numero civico?](qr-fattura-it/README.md) · confronto fra due esportazioni dello stesso indirizzo per la QR-fattura svizzera
 - [Due frecce, sedici posizioni: quali si possono raggiungere?](frecce-accoppiate-it/README.md) · simulatore in HTML
 - [Due curve, tre mosse?](../worksheets/starforge-de-it.md#italiano) · Ruota due gomiti di carta e trova il numero minimo di mosse con ciascuna delle due regole.
