@@ -26,3 +26,5 @@ Téléchargez le [vérificateur Python](verifier.py) avec **Download raw file**.
 Pour une vérification visuelle, collez le titre de la fiche dans « Original » et la version importée dans « Modifié » sur le [comparateur de texte du studio](https://vaynerov.com/fr/tools/text-diff). Avec la version arrêtée à « gén », le comparateur affiche les deux lignes. Avec le titre entier de chaque côté, le message « Les deux textes sont identiques. » apparaît.
 
 Le flux et la fiche sont publiés par Swiss Data Events, qui décrit ses [conditions de réutilisation](https://swissdataevents.ch/data/). Cet exercice a été préparé avec l’aide d’une IA.
+
+Pour tester aussi les rendez-vous qui se répètent, essayez [Quatre lundis entre Lausanne et New York](lundis.md). Deux séries coïncident au départ. Le quatrième lundi révèle laquelle respecte l’heure convenue à Lausanne.
