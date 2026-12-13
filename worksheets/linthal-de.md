@@ -64,6 +64,21 @@ Nimm das Epizentrum aus der Katalogauswertung vom Januar 2018. Miss einmal bis z
 
 Beide Strecken ergeben gerundet 6 km. Wir messen an der Erdoberfläche auf einer Kugel mit mittlerem Erdradius. Die Herdtiefe geht dabei nicht in die Rechnung ein. Der verwendete Bahnhofseintrag gilt seit April 2021. Welche Punkte oder welche Auswertung den Redaktionen im März 2017 vorlagen, geht aus den Meldungen nicht hervor. Der Unterschied zwischen 4 und 6 km bleibt offen.
 
+## Wie weit ist es vom Ortspunkt zum Bahnhof?
+
+![Drei Punkte bei Linthal. Vom Epizentrum führen zwei Linien nach Ostnordosten. Der Bahnhof liegt fast genau nördlich des Ortspunkts. Ein Massstabsbalken zeigt 1 km.](linthal-distanzen.png)
+
+Lege einen Papierstreifen an den Massstabsbalken und markiere seine Enden. Vergleiche die Länge mit der kurzen Seite des Dreiecks. Liegen Ortspunkt und Bahnhof eher 300 oder 700 Meter auseinander?
+
+<details>
+<summary>Schätzung prüfen</summary>
+
+Aus den Koordinaten ergeben sich rund **685 m** Luftlinie. Vom Epizentrum aus ist der Bahnhof rund **273 m** weiter entfernt als der Ortspunkt (5,893 km − 5,620 km). Die beiden Linien vom Epizentrum gehen in leicht unterschiedliche Richtungen. Um den Abstand der beiden Endpunkte zu messen, brauchst du die dritte Seite des Dreiecks.
+
+</details>
+
+Karte und Zusatzaufgabe vom KI-Assistenten von Edward Amirain für Vaynerov Technologies. Die Karte verwendet die unten genannten Quellen. Die Lage des Epizentrums stammt aus der Auswertung von 2018, die Bahnhofskoordinaten aus dem seit 2021 gültigen Eintrag.
+
 **Selbst nachmessen.** Lade [das Kartenprogramm](https://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/linthal-geojson.py) als `linthal-geojson.py` herunter. Führe im Downloadordner mit Python 3 und curl den Befehl `python3 linthal-geojson.py > linthal.geojson` aus. Das Programm fragt die drei Quellen neu ab. Öffne die Datei in einem Texteditor und suche nach `distance_km`, oder lade sie in QGIS und betrachte die drei Punkte und zwei Verbindungslinien.
 
 Kartenauswertung von Edward Amirain, Vaynerov Technologies. Epizentrum: Schweizerischer Erdbebendienst an der ETH Zürich. Ortsname: ©swisstopo. Bahnhof: Bundesamt für Verkehr / SBB Infrastruktur, [data.sbb.ch](https://data.sbb.ch), [opentransportdata.swiss](https://opentransportdata.swiss), ©swisstopo.

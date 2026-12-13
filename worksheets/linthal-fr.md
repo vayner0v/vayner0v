@@ -64,6 +64,21 @@ Prends l’épicentre de l’analyse de janvier 2018. Mesure la distance jusqu�
 
 Les deux distances s’arrondissent à 6 km. On mesure le trajet le plus court à la surface d’une sphère de rayon égal au rayon moyen de la Terre. La profondeur du foyer n’intervient pas. La fiche de la gare utilisée ici est valable depuis avril 2021. Les bulletins de mars 2017 ne précisent ni les points ni l’analyse utilisés à l’époque. L’écart entre 4 et 6 km reste inexpliqué.
 
+## Quelle distance sépare le point de localité de la gare ?
+
+![Trois points près de Linthal. Deux segments partent de l’épicentre vers l’est-nord-est. Pour aller du point de localité à la gare, on se dirige presque plein nord. La barre d’échelle représente 1 km.](linthal-distanzen.png)
+
+Sur une bande de papier, marque les deux extrémités de la barre d’échelle. Compare cette longueur au petit côté du triangle. La gare se trouve-t-elle à environ 300 ou 700 mètres du point qui représente la localité ?
+
+<details>
+<summary>Vérifier l’estimation</summary>
+
+Les coordonnées donnent environ **685 m** à vol d’oiseau entre les deux points. Depuis l’épicentre, la gare est environ **273 m** plus loin que le point de localité (5,893 km − 5,620 km). Les deux segments partent de l’épicentre dans des directions légèrement différentes. Pour mesurer la distance entre leurs extrémités, il faut prendre le troisième côté du triangle.
+
+</details>
+
+Carte et exercice complémentaire réalisés par l’assistant IA d’Edward Amirain pour Vaynerov Technologies, à partir des sources citées ci-dessous. La position de l’épicentre vient de l’analyse de 2018 et celle de la gare de la fiche valable depuis 2021.
+
 **À toi de mesurer.** Télécharge [le programme de cartographie](https://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/linthal-geojson.py) sous le nom `linthal-geojson.py`. Dans le dossier de téléchargement, avec Python 3 et curl, lance `python3 linthal-geojson.py > linthal.geojson`. Le programme interroge à nouveau les trois sources. Ouvre le fichier dans un éditeur de texte et cherche `distance_km`, ou charge-le dans QGIS pour voir les trois points et les deux segments.
 
 Calculs d’Edward Amirain, Vaynerov Technologies. Épicentre : Service Sismologique Suisse à l’ETH de Zurich. Nom de localité : ©swisstopo. Gare : Office fédéral des transports / CFF Infrastructure, [data.sbb.ch](https://data.sbb.ch), [opentransportdata.swiss](https://opentransportdata.swiss), ©swisstopo.
