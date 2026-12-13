@@ -68,6 +68,8 @@ To read the journal in a feed reader, add [the studio’s RSS feed](https://vayn
 
 [日本語の保存ボタン、名前は英語のまま？](https://vaynerov-button-name-ja.easy-luck-0377.chatgpt.site) lets you switch a button between English and Japanese and inspect the name it exposes to assistive technology.
 
+Does Enter confirm the selected kanji or send the message? Try it with the [Japanese keyboard exercise](examples/ime-submit-ja/README.md), which [窓の杜 included in its December 11 software roundup](https://forest.watch.impress.co.jp/docs/digest/2164160.html).
+
 [Who can ship the next version?](https://gist.github.com/vayner0v/6e6765cc144f87b2d9fbd35219bd2f13) gives software buyers a handover exercise they can run with their team. It is available in English, Simplified Chinese and French.
 
 [When does an online auction lot actually sell?](https://telegra.ph/When-does-an-online-auction-lot-actually-sell-11-27) follows a bid from its arrival to the auctioneer’s decision and explains which event the screens should trust.
