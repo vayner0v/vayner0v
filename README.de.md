@@ -21,6 +21,6 @@ Die Gemeindenummer lässt sich im amtlichen Verzeichnis nachschlagen. Für einen
 
 Wenn Sie ein ähnliches Projekt planen, interessiert uns, was Ihr Team nach einer Korrektur auf dem Bildschirm oder im Export sehen muss. [Kontakt zum Studio](https://vaynerov.com/de/kontakt)
 
-Mit KI-Unterstützung erstellt. [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md)
+Mit KI-Unterstützung erstellt. [English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [Italiano](README.it.md)
 
 </div>

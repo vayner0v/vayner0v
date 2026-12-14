@@ -15,11 +15,12 @@ Deux devis indiquent « gestion de la liste d’attente ». Demandez à chaque p
 
 Si l’un des devis prévoit que l’équipe appelle chaque personne et que l’autre inclut l’envoi automatique d’une offre qui expire, l’équipe d’accueil aura plus de travail avec la première solution. Demandez si le temps d’appel a été pris en compte dans la comparaison. Faites préciser dans le devis qui envoie l’offre, qui la clôt et comment l’accueil voit qu’une inscription est confirmée. Ces deux essais pourront servir à vérifier la livraison.
 
-## Deux outils pour les équipes de Suisse romande
+## Outils pour les équipes de Suisse romande
 
 - **Comparer les offres en francs.** Faites varier la durée du contrat et le prix du dernier export. Le classeur montre comment ces deux hypothèses peuvent changer le choix du prestataire. Les prix sont fictifs. [Exercice et classeur Excel](examples/offres-logiciel-fr-ch/README.md)
 - **Vérifier un export cartographique.** Deux fichiers affichent le même écart après arrondi. L’un respecte la tolérance de l’exercice, l’autre la dépasse. Le jeu d’essai utilise trois points de référence de swisstopo et des écarts ajoutés pour la démonstration. [Exercice en français et en allemand, avec script de vérification](examples/swiss-grid-checks/handover.md)
+- **Tester une livraison avant son ouverture au public.** Dans cet exemple, un projecteur rendu peut être réservé avant que la bénévole ait contrôlé le matériel. La fiche montre comment consigner cet écart et préparer le prochain essai. La seconde page est à remplir pour votre propre projet. [Télécharger la fiche Word modifiable](https://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/fiche-de-test-fr-ch.docx)
 
 Pour suivre le journal du studio en anglais, ajoutez [son flux RSS](https://vaynerov.com/articles/rss.xml) à votre lecteur. Les dix articles les plus récents y figurent en entier.
 
-Présentation préparée avec l’aide de l’IA. [English](README.md) · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+Présentation préparée avec l’aide de l’IA. [English](README.md) · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md) · [Italiano](README.it.md)
