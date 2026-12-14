@@ -21,6 +21,7 @@ Choose an exercise to open its instructions.
 
 ## 繁體中文
 
+- [2027 年最後一天可以預約嗎？](bangong-rili-zh-hant/README.md) · 用 Python 核對臺灣兩份政府辦公日曆，找出放假總數相同、日期卻錯一天的案例。
 - [兩場導覽各有一人報名，為什麼兩人都收錯了通知？](../README.zh-Hant.md) · 調整選單順序後，逐筆核對通知上的時間。
 - [香港流星觀測簿](https://vaynerov-meteor-log-hk.easy-luck-0377.chatgpt.site/) · 將觀測和休息時間分開，匯出附香港及 UTC 時間的紀錄，或下載空白離線版。
 - [同一件《翠玉白菜》，換一張圖，圖說要改哪裡？](jadeite-label-zh-hant/README.md) · 依故宮的下載版本、裁切方式及文字來源，[產生可複製的展品圖說](https://vaynerov-jadeite-label-tw.easy-luck-0377.chatgpt.site/)
