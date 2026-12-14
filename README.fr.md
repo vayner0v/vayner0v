@@ -17,6 +17,7 @@ Si l’un des devis prévoit que l’équipe appelle chaque personne et que l’
 
 ## Outils pour les équipes de Suisse romande
 
+- **Envoyer un lien vers la bonne réponse.** Ouvrez deux liens comme le ferait la personne qui reçoit votre message. Dans quelle version de la FAQ peut-elle lire le lieu et l’heure du retrait des dossards ? [Essai hors ligne pour les équipes d’assistance](examples/lien-reponse-faq/README.md)
 - **Comparer les offres en francs.** Faites varier la durée du contrat et le prix du dernier export. Le classeur montre comment ces deux hypothèses peuvent changer le choix du prestataire. Les prix sont fictifs. [Exercice et classeur Excel](examples/offres-logiciel-fr-ch/README.md)
 - **Vérifier un export cartographique.** Deux fichiers affichent le même écart après arrondi. L’un respecte la tolérance de l’exercice, l’autre la dépasse. Le jeu d’essai utilise trois points de référence de swisstopo et des écarts ajoutés pour la démonstration. [Exercice en français et en allemand, avec script de vérification](examples/swiss-grid-checks/handover.md)
 - **Tester une livraison avant son ouverture au public.** Dans cet exemple, un projecteur rendu peut être réservé avant que la bénévole ait contrôlé le matériel. La fiche montre comment consigner cet écart et préparer le prochain essai. La seconde page est à remplir pour votre propre projet. [Télécharger la fiche Word modifiable](https://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/fiche-de-test-fr-ch.docx)

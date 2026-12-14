@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le lien de la FAQ ouvre-t-il la bonne réponse ?</title>
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; background: #f4f3ec; color: #1b2927; font: 1.0625rem/1.6 system-ui, sans-serif; }
+    main { max-width: 41rem; margin: auto; padding: clamp(1rem, 5vw, 3rem); }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.15; text-wrap: balance; }
+    h1 { margin: 0 0 1.25rem; font-size: clamp(2.1rem, 6vw, 3.5rem); }
+    h2 { margin: 0; font-size: 1.4rem; }
+    nav ul { padding-inline-start: 1.4rem; }
+    nav li { margin-block: .55rem; }
+    a { color: #005a52; text-underline-offset: .16em; }
+    a:focus-visible { outline: 3px solid #005a52; outline-offset: 3px; }
+    .sample { background: #fff; border: 1px solid #afbdb7; padding: 1rem 1.25rem; margin-block: 1rem; }
+    .sample p { margin: .8rem 0 0; }
+    .sample p:target { border-inline-start: .3rem solid #005a52; padding-inline-start: .7rem; }
+    footer { margin-top: 2rem; font-size: .87rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Le lien de la FAQ ouvre-t-il la bonne réponse&nbsp;?</h1>
+    <p>Vous aidez à organiser une course à Lausanne. Une participante demande où retirer son dossard samedi. Deux versions de la FAQ contiennent la même consigne. La course et le lieu de retrait sont fictifs.</p>
+    <nav aria-label="Liens à tester">
+      <ul>
+        <li><a href="#retrait-a">Essayer le lien A vers la consigne de retrait</a></li>
+        <li><a href="#retrait-b">Essayer le lien B vers la consigne de retrait</a></li>
+      </ul>
+    </nav>
+    <p>Ouvrez chaque lien dans un nouvel onglet. Relevez la fin de l’adresse, puis cherchez le lieu et l’heure affichés dans la version correspondante.</p>
+    <section class="sample">
+      <h2>Version A · Où retirer mon dossard&nbsp;?</h2>
+      <div hidden>
+        <p id="retrait-a">Samedi, de 8&nbsp;h à 9&nbsp;h, au guichet bleu devant la salle de sport.</p>
+      </div>
+    </section>
+    <section class="sample">
+      <h2>Version B · Où retirer mon dossard&nbsp;?</h2>
+      <div hidden="until-found">
+        <p id="retrait-b">Samedi, de 8&nbsp;h à 9&nbsp;h, au guichet bleu devant la salle de sport.</p>
+      </div>
+    </section>
+    <footer>Exercice préparé par l’assistant IA d’Edward Amirain pour Vaynerov Technologies.</footer>
+  </main>
+</body>
+</html>
