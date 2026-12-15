@@ -26,6 +26,8 @@ White Knight Auction 的竞拍者可以从图录进入在线竞拍厅，在浏�
 
 ## 工作室实验室
 
+**游戏测试时，只记地图种子够吗？** 在[两张地图的重放练习](https://vaynerov-seed-replay-zh.easy-luck-0377.chatgpt.site)里先比较两个相同版本，再让对照版本多取一个随机数。用同一个种子重放，看看有多少地块变了。
+
 **浏览器打不开三维视图时，怎么验收交付？** 用[两张中文验收单](worksheets/webgl2-release-zh-CN.md)分别检查 Arc 的二维地图能否操作，以及 Backbone 的说明卡能否带访客返回首页。
 
 **Sleight 的记忆实验，换一种语言要换哪些词？** 在 [Sleight（英文）](https://vaynerov.com/sleight) 里选一个图案，写下理由，结束后可以对照当时的记录，回看自己写的那句话。实验里还有一组要记住的词。一个词会让人联想到什么，各种语言并不一样。我们为每种语言分别选词。[开发笔记（英文）](https://vaynerov.com/articles/sleight-is-live)解释了西班牙语、德语等版本的词表是怎么来的。
