@@ -15,6 +15,22 @@ Deux devis indiquent « gestion de la liste d’attente ». Demandez à chaque p
 
 Si l’un des devis prévoit que l’équipe appelle chaque personne et que l’autre inclut l’envoi automatique d’une offre qui expire, l’équipe d’accueil aura plus de travail avec la première solution. Demandez si le temps d’appel a été pris en compte dans la comparaison. Faites préciser dans le devis qui envoie l’offre, qui la clôt et comment l’accueil voit qu’une inscription est confirmée. Ces deux essais pourront servir à vérifier la livraison.
 
+## Qui pourra renouveler le nom de domaine en .ch ?
+
+Une association romande prépare la passation de son site. La présidente peut publier la date de la prochaine assemblée. Quand le trésorier cherche l’avis de renouvellement du nom de domaine, il découvre que l’ancienne agence le recevait. Par où commencer ?
+
+La recherche publique de Switch indique quel bureau d’enregistrement (registrar) gère un domaine en .ch. Elle affiche aussi des renseignements techniques. Les données personnelles du titulaire ne figurent plus dans cette recherche depuis 2021. [Recherche officielle de Switch](https://www.nic.ch/fr/whois/)
+
+| Question du comité | Où vérifier |
+| --- | --- |
+| Quel nom figure comme titulaire du domaine ? | Relire la confirmation d’enregistrement ou vérifier la rubrique « titulaire » dans le compte du registrar. |
+| Qui, dans l’association, peut gérer le domaine si l’agence quitte le projet ? | Demander à la personne désignée de retrouver le domaine dans son propre accès au compte du registrar. |
+| Qui recevra le prochain avis de renouvellement ? | Comparer le destinataire du dernier avis avec l’adresse de contact actuellement configurée. Vérifier qu’un membre du comité consulte cette boîte. |
+
+Si l’association est titulaire, que le comité a l’accès nécessaire et que les avis partent encore à l’ancienne agence, le point à régler est l’adresse de notification. Si le nom de l’agence figure comme titulaire, demander au registrar quelle démarche convient. Ces vérifications se font sans communiquer de mot de passe. [Fiche de démarrage de Vaynerov Technologies](https://vaynerov.com/fr/articles/accounts-to-open-before-kickoff) · [Aide de Switch sur les noms de domaine](https://www.nic.ch/fr/support/general/)
+
+Exemple rédigé par l’assistant IA d’Edward Amirain pour Vaynerov Technologies.
+
 ## Outils pour les équipes de Suisse romande
 
 - **Envoyer un lien vers la bonne réponse.** Ouvrez deux liens comme le ferait la personne qui reçoit votre message. Dans quelle version de la FAQ peut-elle lire le lieu et l’heure du retrait des dossards ? [Essai hors ligne pour les équipes d’assistance](examples/lien-reponse-faq/README.md)
