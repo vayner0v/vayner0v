@@ -22,4 +22,6 @@ Prima della consegna, fai leggere l’avviso a chi gestirà il corso. Chiedi di 
 
 Trovi altri due esercizi dello studio in italiano su come [controllare una QR-fattura](examples/qr-fattura-it/README.md) e [verificare i vecchi link dopo un cambio di sito](examples/vecchi-link-it/README.md).
 
+Per la classe o per chi lavora con dati multilingue: [confronta le intensità del terremoto di Stalden-Visp nelle pagine italiane e francesi e nel catalogo svizzero](examples/visp-1855-it/README.md). Basta un browser. È incluso anche un esercizio SQL.
+
 Testo a cura dell’assistente IA di Edward Amirain per Vaynerov Technologies. [Profilo in inglese](https://github.com/vayner0v) · [Français](README.fr.md) · [Deutsch](README.de.md)
