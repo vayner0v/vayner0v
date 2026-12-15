@@ -10,6 +10,7 @@ Choose an exercise to open its instructions.
 
 ## 简体中文
 
+- [同一种子，地图为什么变了？](https://vaynerov-seed-replay-zh.easy-luck-0377.chatgpt.site/) · 输入同一个种子，对照两个版本生成的地图，找出哪些格子的地形发生了变化。
 - [建站费少 £1,900，为什么两年后反而多花 £1,820？](website-quotes-zh-hans/README.md) · [打开在线比较器](https://vaynerov-website-quotes-zh.easy-luck-0377.chatgpt.site/)，核对托管费、技术支持和两年预算。支持离线使用。
 - [斐济附近的搜索框，为什么一排序就漏掉了地震？](fiji-bbox-zh-hans/README.md) · 用两次真实地震对比跨越 180° 经线的两种筛选范围
 - [客服改了退款说明，主管刚才的批准还算数吗？](refund-reply-zh-hans/README.md) · 用三次测试投递核对客服系统的退款回复审批规则
@@ -22,7 +23,7 @@ Choose an exercise to open its instructions.
 ## 繁體中文
 
 - [從 PDF 抄採購編號，怎樣知道有沒有抄錯行？](gld-pdf-zh-hant/README.md) · 對照香港物流署同一頁的兩份文字，再用 Python 找出刻意抄錯的編號。
-- [2027 年香港農曆年有四天公眾假期，為甚麼日曆檔只有三項？](https://gist.github.com/vayner0v/36dbebc3abc2df9ce1bb8f558b3ccc39) · 用 Python 讀取香港 1823 的日曆，查出 2 月 7 日為何列作假期，以及 2 月 10 日為何沒有列入。
+- [2027 年香港農曆年有四天公眾假期，為甚麼日曆檔只有三項？](https://gist.github.com/vayner0v/36dbebc3abc2df9ce1bb8f558b3ccc39) · 用 Python 讀取香港 1823 的日曆，查出 2 月 7 日為何列作假期，以及 2 月 10 日為何沒有列入。也可[在瀏覽器輸入日期，找出漏標或多標的假期](https://vaynerov-hk-calendar-check.easy-luck-0377.chatgpt.site/)。
 - [2027 年最後一天可以預約嗎？](bangong-rili-zh-hant/README.md) · 用 Python 核對臺灣兩份政府辦公日曆，找出放假總數相同、日期卻錯一天的案例。
 - [兩場導覽各有一人報名，為什麼兩人都收錯了通知？](../README.zh-Hant.md#兩場導覽各有一人報名為什麼兩人都收錯了通知) · 調整選單順序後，逐筆核對通知上的時間。
 - [香港流星觀測簿](https://vaynerov-meteor-log-hk.easy-luck-0377.chatgpt.site/) · 將觀測和休息時間分開，匯出附香港及 UTC 時間的紀錄，或下載空白離線版。
@@ -86,6 +87,7 @@ Choose an exercise to open its instructions.
 
 ## Italiano
 
+- [A Ginevra IV o VI? Segui la riga del catalogo](visp-1855-it/README.md) · Confronta le intensità riportate in italiano e in francese con le righe di Ginevra e Zurigo nel catalogo sismico svizzero.
 - [Un nome, più organizzazioni](https://vaynerov-trasporti-ch.easy-luck-0377.chatgpt.site/) · Apri il registro svizzero dei trasporti e controlla quali identificatori perderesti tenendo una sola riga per nome. Il file viene letto nel browser.
 - [Il vecchio link porta ancora al documento giusto?](vecchi-link-it/README.md) · quattro segnalibri da collaudare dopo il trasloco del sito di un’associazione
 - [Perché il numero postale finisce nel campo del numero civico?](qr-fattura-it/README.md) · confronto fra due esportazioni dello stesso indirizzo per la QR-fattura svizzera
@@ -111,7 +113,7 @@ Choose an exercise to open its instructions.
 
 ## Citing the exercises
 
-For one exercise, cite its title and the author credited on its page. Open the file on GitHub and press **Y** to get a link to the exact version you used. If you use a dataset, image or standard referenced in the exercise, follow its source credit as well.
+For one exercise, cite its title and the author credited on its page. On a repository file, press **Y**, then copy the URL pinned to that commit. On a Gist, open **Revisions** and select **View file** beside the revision you used. For example, this [version of the Hong Kong calendar exercise](https://gist.github.com/vayner0v/36dbebc3abc2df9ce1bb8f558b3ccc39/d07506f3b528f5f06332ff0449f094fc50a3af10) includes both the script and the browser tool link. For a live tool, record the date you used it. Credit the original source of any data, image or standard you reuse.
 
 For the whole collection, open **Cite this repository** on the [repository page](https://github.com/vayner0v/vayner0v) for APA or BibTeX, or use this credit.
 
