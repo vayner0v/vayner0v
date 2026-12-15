@@ -21,6 +21,7 @@ Choose an exercise to open its instructions.
 
 ## 繁體中文
 
+- [從 PDF 抄採購編號，怎樣知道有沒有抄錯行？](gld-pdf-zh-hant/README.md) · 對照香港物流署同一頁的兩份文字，再用 Python 找出刻意抄錯的編號。
 - [2027 年香港農曆年有四天公眾假期，為甚麼日曆檔只有三項？](https://gist.github.com/vayner0v/36dbebc3abc2df9ce1bb8f558b3ccc39) · 用 Python 讀取香港 1823 的日曆，查出 2 月 7 日為何列作假期，以及 2 月 10 日為何沒有列入。
 - [2027 年最後一天可以預約嗎？](bangong-rili-zh-hant/README.md) · 用 Python 核對臺灣兩份政府辦公日曆，找出放假總數相同、日期卻錯一天的案例。
 - [兩場導覽各有一人報名，為什麼兩人都收錯了通知？](../README.zh-Hant.md#兩場導覽各有一人報名為什麼兩人都收錯了通知) · 調整選單順序後，逐筆核對通知上的時間。
