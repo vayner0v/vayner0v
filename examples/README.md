@@ -85,6 +85,7 @@ Choose an exercise to open its instructions.
 
 ## Italiano
 
+- [Un nome, più organizzazioni](https://vaynerov-trasporti-ch.easy-luck-0377.chatgpt.site/) · Apri il registro svizzero dei trasporti e controlla quali identificatori perderesti tenendo una sola riga per nome. Il file viene letto nel browser.
 - [Il vecchio link porta ancora al documento giusto?](vecchi-link-it/README.md) · quattro segnalibri da collaudare dopo il trasloco del sito di un’associazione
 - [Perché il numero postale finisce nel campo del numero civico?](qr-fattura-it/README.md) · confronto fra due esportazioni dello stesso indirizzo per la QR-fattura svizzera
 - [Due frecce, sedici posizioni: quali si possono raggiungere?](frecce-accoppiate-it/README.md) · simulatore in HTML
