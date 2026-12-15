@@ -21,8 +21,9 @@ Choose an exercise to open its instructions.
 
 ## 繁體中文
 
+- [2027 年香港農曆年有四天公眾假期，為甚麼日曆檔只有三項？](https://gist.github.com/vayner0v/36dbebc3abc2df9ce1bb8f558b3ccc39) · 用 Python 讀取香港 1823 的日曆，查出 2 月 7 日為何列作假期，以及 2 月 10 日為何沒有列入。
 - [2027 年最後一天可以預約嗎？](bangong-rili-zh-hant/README.md) · 用 Python 核對臺灣兩份政府辦公日曆，找出放假總數相同、日期卻錯一天的案例。
-- [兩場導覽各有一人報名，為什麼兩人都收錯了通知？](../README.zh-Hant.md) · 調整選單順序後，逐筆核對通知上的時間。
+- [兩場導覽各有一人報名，為什麼兩人都收錯了通知？](../README.zh-Hant.md#兩場導覽各有一人報名為什麼兩人都收錯了通知) · 調整選單順序後，逐筆核對通知上的時間。
 - [香港流星觀測簿](https://vaynerov-meteor-log-hk.easy-luck-0377.chatgpt.site/) · 將觀測和休息時間分開，匯出附香港及 UTC 時間的紀錄，或下載空白離線版。
 - [同一件《翠玉白菜》，換一張圖，圖說要改哪裡？](jadeite-label-zh-hant/README.md) · 依故宮的下載版本、裁切方式及文字來源，[產生可複製的展品圖說](https://vaynerov-jadeite-label-tw.easy-luck-0377.chatgpt.site/)
 - [切回台中取貨，為什麼庫存又變了？](https://vaynerov-pickup-stock-zh.easy-luck-0377.chatgpt.site/) · 指定回覆順序，比較三種畫面更新規則。延伸練習：[檢查晚到的錯誤和提前消失的載入提示](late-stock-errors-zh-hant/README.md)
@@ -48,6 +49,7 @@ Choose an exercise to open its instructions.
 
 ## Français
 
+- [Le lien de la FAQ ouvre-t-il la bonne réponse ?](lien-reponse-faq/README.md) · Ouvrez deux liens dans des onglets neufs pour voir lequel affiche le lieu et l’heure du retrait d’un dossard.
 - [Mon inscription à l’atelier est-elle annulée ?](annulation-atelier-fr/README.md) · Quatre essais pour vérifier ce qu’un assistant de réservation peut annoncer au guichet.
 - [À Lalden, combien de ces trois trains vont à Brigue ?](lalden-re1/README.md#français) · vérifier la direction et la mention de l’arrêt sur demande dans les deux langues
 - [Pourquoi le voilier blanc disparaît-il de l’affiche du club ?](logo-blanc-fr/README.md) · Un logo à essayer sur deux fonds, avec les deux JPEG du convertisseur.
