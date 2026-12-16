@@ -10,6 +10,7 @@ Choose an exercise to open its instructions.
 
 ## 简体中文
 
+- [切换网页语言后，刚才输入的时间还在吗？](locale-switch-zh-hans/README.md) · 用一次有效输入和一次无效输入，检查切换语言后哪些内容还在。
 - [同一种子，地图为什么变了？](https://vaynerov-seed-replay-zh.easy-luck-0377.chatgpt.site/) · 输入同一个种子，对照两个版本生成的地图，找出哪些格子的地形发生了变化。
 - [建站费少 £1,900，为什么两年后反而多花 £1,820？](website-quotes-zh-hans/README.md) · [打开在线比较器](https://vaynerov-website-quotes-zh.easy-luck-0377.chatgpt.site/)，核对托管费、技术支持和两年预算。支持离线使用。
 - [斐济附近的搜索框，为什么一排序就漏掉了地震？](fiji-bbox-zh-hans/README.md) · 用两次真实地震对比跨越 180° 经线的两种筛选范围
