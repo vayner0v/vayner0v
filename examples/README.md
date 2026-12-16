@@ -51,6 +51,7 @@ Choose an exercise to open its instructions.
 
 ## Français
 
+- [La salle est ouverte. Puis-je rendre mon livre ?](retour-bibliotheque-fr/README.md) · Cinq situations à Yverdon pour distinguer les horaires du guichet, de la salle et de la boîte de retours.
 - [Le lien de la FAQ ouvre-t-il la bonne réponse ?](lien-reponse-faq/README.md) · Ouvrez deux liens dans des onglets neufs pour voir lequel affiche le lieu et l’heure du retrait d’un dossard.
 - [Mon inscription à l’atelier est-elle annulée ?](annulation-atelier-fr/README.md) · Quatre essais pour vérifier ce qu’un assistant de réservation peut annoncer au guichet.
 - [À Lalden, combien de ces trois trains vont à Brigue ?](lalden-re1/README.md#français) · vérifier la direction et la mention de l’arrêt sur demande dans les deux langues
