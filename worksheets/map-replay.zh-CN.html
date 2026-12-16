@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="用两张小地图测试同一个随机种子，观察一次额外的取数怎样改变地形，并留下可重放的测试记录。">
+<title>同一种子，地图为什么变了？（离线练习） · Vaynerov Technologies</title>
+<style>
+:root{color-scheme:light;--ink:#182e26;--muted:#415c52;--line:#a8b9a8;--paper:#f6f8f2;--white:#fff;--accent:#155d44;font-family:"Hedvig Letters Sans","PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:100%}
+*{box-sizing:border-box}body{margin:0}main{max-width:64rem;margin:0 auto;padding:2.5rem clamp(1rem,4vw,3rem)}header{border-top:5px solid var(--accent)}.byline{font-weight:700;font-size:.9rem;color:var(--accent);margin:1.1rem 0}
+h1{font-size:clamp(2.1rem,5vw,3.7rem);line-height:1.13;letter-spacing:-.035em;margin:.9rem 0}
+h2{font-size:1.24rem;line-height:1.4;margin:.2rem 0 .8rem}p{line-height:1.65;margin:.65rem 0}.intro{max-width:43rem;font-size:1.07rem}
+form,.comparison{display:flex;align-items:center;gap:.7rem 1rem;flex-wrap:wrap}
+form{margin:1.35rem 0;padding:1rem 1.15rem;border:1px solid var(--line);background:var(--white)}form label{font-weight:650}
+input,button{font:inherit;accent-color:var(--accent)}#seed{margin-left:.5rem;width:9rem;padding:.5rem .65rem;border:1px solid #6f8577;border-radius:.25rem}#range,.legend,.map+p{font-size:.88rem;color:var(--muted)}
+button{background:var(--accent);color:white;padding:.53rem 1rem;cursor:pointer;border:1px solid var(--accent);border-radius:.25rem}input:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #a94f09;outline-offset:3px}
+fieldset{padding:0;border:0;margin:0}legend{font-size:.9rem;font-weight:700;margin:0 0 .35rem}fieldset label,.diff{font-size:.95rem;cursor:pointer}fieldset label{display:inline-block;margin-right:.8rem}.diff{margin-left:auto}.comparison{margin-bottom:1rem}
+.maps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.maps section{min-width:0;border:1px solid var(--line);border-radius:.4rem;background:var(--white);padding:clamp(.6rem,2vw,1.25rem)}h2 span{font-size:.86rem;color:var(--muted);font-weight:500}
+.map table{border-collapse:separate;border-spacing:2px;table-layout:fixed;width:100%}.map td{height:clamp(1.3rem,2.9vw,2rem);padding:0;text-align:center;font-size:.85rem;font-weight:650;line-height:1.05}.water{background:#c0e2ec;color:#093c53}.sand{background:#f5dfaa;color:#604310}.wood{background:#bbd9b5;color:#174421}.mark{outline:2px solid #211f2a;outline-offset:-2px}.record{padding:1rem 1.2rem;border-left:4px solid var(--accent);background:#e6efe4;margin:1.35rem 0}.record h2{font-size:1.04rem;margin:0}.record p{margin:.4rem 0}#record{font-weight:700}#error{color:#821c1c}details{border-top:1px solid var(--line);padding:1rem 0}summary{cursor:pointer;font-weight:650}details p,footer p{max-width:48rem}footer{border-top:1px solid var(--line);padding-top:.6rem;color:var(--muted);font-size:.94rem}a{color:var(--accent);text-underline-offset:3px}
+@media(max-width:680px){main{padding-top:1.3rem}.maps{grid-template-columns:1fr}.map td{height:1.6rem}.diff{margin-left:0}.comparison{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<main>
+<header><p class="byline" lang="en">Vaynerov Technologies</p>
+<h1>同一种子，地图为什么变了？</h1>
+<p class="intro">假设你在测试一款方格游戏。两个版本都从同一个种子开始。先用 A 对照 A，再把对照地图切换到 B，看看第一格和整张地图发生了什么变化。</p></header>
+<form id="controls" novalidate>
+<label for="seed">地图种子 <input id="seed" type="text" value="42" inputmode="numeric" pattern="[0-9]{1,10}" required maxlength="10" aria-describedby="range"></label>
+<span id="range">整数 0 至 4294967295</span>
+<button type="submit">重放地图</button>
+</form>
+<p id="error" role="alert" hidden></p>
+<noscript>请启用 JavaScript 加载互动地图。用下面的英文原文也可以了解种子和存档的关系。</noscript>
+<div class="comparison"><fieldset><legend>对照地图使用哪个版本？</legend>
+<label><input type="radio" name="build" value="A" checked> A · 直接生成地形</label>
+<label><input type="radio" name="build" value="B"> B · 先为装饰取一个数</label></fieldset>
+<label class="diff"><input type="checkbox" id="diff"> 用边框标出不同地块</label></div>
+<div class="maps">
+<section><h2>基准地图 <span>版本 A</span></h2><div id="left" class="map"></div><p id="leftdraw"></p></section>
+<section><h2>对照地图 <span id="rightbuild">版本 A</span></h2><div id="right" class="map"></div><p id="rightdraw"></p></section>
+</div>
+<p class="legend">格子按行从左向右生成。水 = 水域，沙 = 沙地，林 = 树林。</p>
+<section class="record"><h2>这次测试的记录</h2>
+<p id="record" role="status" aria-live="polite" aria-atomic="true"></p>
+<p id="why"></p>
+<p><a id="download" hidden>保存本次测试记录（TXT）</a></p>
+</section>
+<details><summary>两个人怎样在离线电脑上复测？</summary>
+<p>把这份 HTML 文件和保存的 TXT 记录交给同事。同事只需用浏览器打开 HTML，输入记录中的种子，点“重放地图”，再选择相同的对照版本。先核对两张地图第一格读取的数，再核对不同地块的总数和第一个不同地块的位置。</p>
+<p>例如，种子为 42 时，A 和 B 的第一格都是水域。只看第一格容易漏掉后面的差异。勾选“用边框标出不同地块”，从左到右逐行核对。</p></details>
+<details><summary>怎样在自己的项目里复现这类问题？</summary>
+<p>在报告里记下种子、游戏版本、地图大小和操作顺序。交给同事时，说明你从哪一格开始看、预期是什么、实际是什么。先在相同版本重放，然后只改一个条件再对照。</p>
+<p>这里的 A 和 B 是虚构版本。两者都用同一种 32 位伪随机数算法，每个地块读取一个数。按从小到大的顺序，0 至 31 生成水域，32 至 59 生成沙地，60 至 99 生成树林。B 在第一格之前多取一次数，后续地块读到的序列就向前挪了一位。两个不同的数仍可能落在同一种地形的范围内。</p></details>
+<footer><p>Vaynerov 的游戏 Voxelheim 会根据种子和岛屿大小重建地形，再应用玩家保存的方块改动。工作室在工程笔记中解释了怎样让旧存档继续生成相同的岛屿。<a href="https://vaynerov.com/articles/same-seed-same-pixels" hreflang="en">阅读英文原文</a></p>
+<p>中文练习由 Edward Amirain 的 AI 助手为 Vaynerov Technologies 编写。</p></footer>
+</main>
+<script>
+'use strict';
+const width = 8, height = 5;
+const terrains = [
+  {short:'水', name:'水域', style:'water'},
+  {short:'沙', name:'沙地', style:'sand'},
+  {short:'林', name:'树林', style:'wood'}
+];
+function makeGrid(seed, build) {
+  let state = seed >>> 0;
+  function draw() {
+    state = (Math.imul(state, 1664525) + 1013904223) >>> 0;
+    return Math.floor(state / 4294967296 * 100);
+  }
+  if (build === 'B') draw();
+  return Array.from({length:width * height}, () => {
+    const value = draw();
+    const terrain = value < 32 ? 0 : value < 60 ? 1 : 2;
+    return {value,terrain};
+  });
+}
+function drawTable(grid, comparison, highlight, title) {
+  const table = document.createElement('table');
+  table.setAttribute('aria-label', title);
+  for (let y=0; y<height; y++) {
+    const row = table.insertRow();
+    for (let x=0; x<width; x++) {
+      const i = y*width + x;
+      const tile = terrains[grid[i].terrain];
+      const different = grid[i].terrain !== comparison[i].terrain;
+      const cell = row.insertCell();
+      cell.className = tile.style;
+      if (different && highlight) cell.classList.add('mark');
+      cell.textContent = tile.short;
+      cell.title = '第'+(y+1)+'行，第'+(x+1)+'列：'+tile.name+(different?'（地形不同）':'');
+    }
+  }
+  return table;
+}
+const byId = id => document.getElementById(id);
+let currentSeed = 42;
+function render() {
+  const build = document.querySelector('input[name="build"]:checked').value;
+  const reference = makeGrid(currentSeed,'A');
+  const candidate = makeGrid(currentSeed,build);
+  const different = reference.filter((cell,i) => cell.terrain !== candidate[i].terrain).length;
+  const highlight = byId('diff').checked;
+  byId('left').replaceChildren(drawTable(reference,candidate,highlight,'基准地图，版本 A'));
+  byId('right').replaceChildren(drawTable(candidate,reference,highlight,'对照地图，版本 '+build));
+  byId('rightbuild').textContent = '版本 '+build;
+  function firstCell(cell, drawIndex) {
+    return '第一格读取第 '+drawIndex+' 个数：'+cell.value+'，生成'+terrains[cell.terrain].name+'。';
+  }
+  byId('leftdraw').textContent = firstCell(reference[0],1);
+  byId('rightdraw').textContent = firstCell(candidate[0], build==='B' ? 2 : 1);
+  byId('record').textContent = '种子 '+currentSeed+' · 8 列 × 5 行 · A 对照 '+build+' · 地形不同的地块：'+different+' / '+reference.length;
+  const firstDifference = reference.findIndex((cell, i) => cell.terrain !== candidate[i].terrain);
+  let location = '无';
+  if (firstDifference >= 0) {
+    const row = Math.floor(firstDifference / width) + 1;
+    const col = firstDifference % width + 1;
+    location = '第 ' + row + ' 行，第 ' + col + ' 列（A：' +
+      terrains[reference[firstDifference].terrain].name + '，' + build + '：' +
+      terrains[candidate[firstDifference].terrain].name + '）';
+  }
+  const report = [
+    '同一种子，地图为什么变了？ | 离线练习 v1',
+    byId('record').textContent,
+    '基准 A：' + byId('leftdraw').textContent,
+    '对照 ' + build + '：' + byId('rightdraw').textContent,
+    '从左向右逐行检查，第一个不同地块：' + location,
+    '复测：打开配套 HTML，输入上述种子，点“重放地图”，再选择记录中的对照版本。',
+    '中文练习由 Edward Amirain 的 AI 助手为 Vaynerov Technologies 编写。',
+    '工程笔记（英文）：https://vaynerov.com/articles/same-seed-same-pixels'
+  ];
+  const download = byId('download');
+  download.href = 'data:text/plain;charset=utf-8,' + encodeURIComponent(report.join('\r\n') + '\r\n');
+  download.download = 'map-replay-v1-' + currentSeed + '-A-' + build + '.txt';
+  download.hidden = false;
+  byId('why').textContent = build==='A'
+    ? '两张地图从同一位置取数。切换到版本 B，看看装饰多用一个数后会怎样。'
+    : 'B 把第一个数用于装饰。它生成第一格时用的是 A 的第二个数。不同的数也可能生成同一种地形。';
+}
+byId('controls').addEventListener('submit',event=>{
+  event.preventDefault();
+  const field = byId('seed');
+  const seed = Number(field.value);
+  if (!/^[0-9]{1,10}$/.test(field.value) || !Number.isInteger(seed) || seed>4294967295) {
+    byId('error').textContent = '请输入 0 至 4294967295 之间的整数。地图保留上次重放的结果。';
+    byId('error').hidden = false;field.setAttribute('aria-invalid','true');field.focus();return;
+  }
+  currentSeed = seed;
+  field.value=String(seed);field.removeAttribute('aria-invalid');byId('error').hidden=true;
+  render();
+});
+for(const item of document.querySelectorAll('input[name="build"], #diff')) item.addEventListener('change', render);
+render();
+</script>
+</body></html>

@@ -26,7 +26,7 @@ White Knight Auction 的竞拍者可以从图录进入在线竞拍厅，在浏�
 
 ## 工作室实验室
 
-**游戏测试时，只记地图种子够吗？** 在[两张地图的重放练习](https://vaynerov-seed-replay-zh.easy-luck-0377.chatgpt.site)里先比较两个相同版本，再让对照版本多取一个随机数。用同一个种子重放，看看有多少地块变了。
+**游戏测试时，只记地图种子够吗？** 在[两张地图的重放练习](https://vaynerov-seed-replay-zh.easy-luck-0377.chatgpt.site)里先比较两个相同版本，再让对照版本多取一个随机数。用同一个种子重放，看看有多少地块变了。没有网络时也能复测：提前打开[单文件离线版](worksheets/map-replay.zh-CN.html)，点击文件页右上角的“Download raw file”下载。用浏览器打开保存的 HTML 文件，练习结束后可把测试记录保存为 TXT，交给同事复测。
 
 **浏览器打不开三维视图时，怎么验收交付？** 用[两张中文验收单](worksheets/webgl2-release-zh-CN.md)分别检查 Arc 的二维地图能否操作，以及 Backbone 的说明卡能否带访客返回首页。
 
