@@ -39,6 +39,7 @@ Choose an exercise to open its instructions.
 
 ## Deutsch
 
+- [Kopieren fehlgeschlagen. Wohin springt die Tabtaste?](kopieren-tastatur/README.md) · Zwei Kopiertasten offline prüfen und das nächste Tastaturziel vergleichen
 - [Drei Abfahrten in Lalden. Wie viele fahren nach Brig?](lalden-re1/README.md#deutsch) · Fahrtrichtung und zweisprachigen Hinweis auf einen Halt auf Verlangen prüfen
 - [Drei Linien oder 101 Nachbarn?](backbone-schweiz-de/README.md) · Am Beispiel des Schweizer Hochschulnetzes AS559 nachrechnen, welche Verbindungen eine Internetkarte zeichnet
 - [Der Treffpunkt steht auf dem Ausdruck. Und der Regenplan?](faq-drucken/README.md) · Zwei PDF-Fassungen einer Vereinsseite vergleichen und die Druckvorschau selbst testen

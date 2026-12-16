@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="de-CH">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopieren fehlgeschlagen. Wohin springt die Tabtaste?</title>
+<style>
+  :root { color-scheme: light; font: 100%/1.55 system-ui, sans-serif; color: #162d35; background: #f4f3eb; }
+  body { margin: 0 auto; max-width: 48rem; padding: 1.5rem clamp(1rem, 4vw, 3rem) 3rem; }
+  h1, h2 { font-family: Georgia, serif; line-height: 1.12; }
+  h1 { font-size: clamp(2rem, 5vw, 3.35rem); max-width: 20ch; margin: .6em 0 .35em; }
+  h2 { font-size: 1.5rem; margin: 0 0 .5em; }
+  a { color: #195567; text-underline-offset: .18em; }
+  kbd, code { font-family: ui-monospace, monospace; }
+  kbd { padding: .05em .35em; background: white; border: 1px solid #929993; border-bottom-width: 2px; border-radius: .25rem; }
+  section { margin: 1.4rem 0; padding: 1.2rem; background: #fff; border: 1px solid #a1aca6; border-radius: .45rem; }
+  section p { margin: .45em 0; }
+  .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .45rem; padding: .6rem 0; border-top: 1px solid #d0d8d3; }
+  button { padding: .5rem .75rem; font: inherit; font-weight: 600; color: white; background: #214f50; border: 1px solid #214f50; border-radius: .3rem; cursor: pointer; }
+  :focus-visible { outline: 3px solid #903417; outline-offset: .2rem; }
+  [role=status] { min-height: 1.6em; margin-top: .5rem; }
+  .helper { position: fixed; top: 0; left: -10000px; }
+  footer { border-top: 1px solid #a1aca6; padding-top: .75rem; font-size: .92rem; }
+</style>
+<a id="top-link" href="#auswertung">Zur Auswertung</a>
+<main>
+  <h1>Kopieren fehlgeschlagen. Wohin springt die Tabtaste?</h1>
+  <p>Sie wollen zwei Uhrzeiten in eine Nachricht übernehmen. Beim ersten Drücken einer Kopiertaste meldet die Übung Erfolg, beim zweiten einen Fehler. Beide Ergebnisse sind simuliert. Ihre Zwischenablage bleibt unberührt.</p>
+  <p>Gehen Sie mit <kbd>Tab</kbd> zu «Startzeit kopieren». Drücken Sie zweimal <kbd>Enter</kbd> und dann einmal <kbd>Tab</kbd>. Wo sehen Sie den Fokusrahmen? Wiederholen Sie den Versuch im zweiten Abschnitt.</p>
+  <noscript><p>Für die Tastaturversuche muss JavaScript aktiviert sein. Die Auswertung können Sie auch ohne JavaScript lesen.</p></noscript>
+  <section aria-labelledby="a">
+    <h2 id="a">Versuch A</h2>
+    <div class="row"><span>Startzeit <code>09:30</code></span><button type="button">Startzeit kopieren</button></div>
+    <div class="row"><span>Endzeit <code>11:15</code></span><button type="button">Endzeit kopieren</button></div>
+    <p role="status" aria-atomic="true"></p>
+  </section>
+  <section aria-labelledby="b" data-restore>
+    <h2 id="b">Versuch B</h2>
+    <div class="row"><span>Startzeit <code>09:30</code></span><button type="button">Startzeit kopieren</button></div>
+    <div class="row"><span>Endzeit <code>11:15</code></span><button type="button">Endzeit kopieren</button></div>
+    <p role="status" aria-atomic="true"></p>
+  </section>
+  <h2 id="auswertung" tabindex="-1">Auswertung</h2>
+  <p>Beide Versuche verwenden im Fehlerfall kurz ein Hilfsfeld. Versuch A entfernt es, während es den Fokus hat. In unserem Chrome-Test landete der nächste Tab beim Link «Zur Auswertung» ganz oben. Versuch B gibt den Fokus an «Startzeit kopieren» zurück. Mit dem nächsten Tab erreichen Sie «Endzeit kopieren».</p>
+  <p>Für die Abnahme zählen zwei Beobachtungen. Ersetzt die Fehlermeldung das frühere «Kopiert»? Und lässt sich die nächste Uhrzeit direkt mit der Tastatur erreichen? Nur die Meldung zu prüfen würde den Fehler in Versuch A übersehen.</p>
+</main>
+<footer>
+  Übung von Edward Amirains KI-Assistenten für Vaynerov Technologies.
+  <a href="https://vaynerov.com/de/tools/timestamp-converter">Zum Zeitstempel-Konverter des Studios</a>
+</footer>
+<script>
+  for (const button of document.querySelectorAll('button')) {
+    let attempts = 0;
+    button.addEventListener('click', () => {
+      const section = button.closest('section');
+      const status = section.querySelector('[role="status"]');
+      const value = button.parentElement.querySelector('code').textContent;
+      attempts++;
+      if (attempts % 2 === 1) {
+        status.textContent = value + ' – Kopiert (Simulation).';
+        return;
+      }
+      // Das temporäre Feld bildet den Fokuswechsel eines Kopier-Hilfsfelds nach.
+      const helper = document.createElement('textarea');
+      helper.className = 'helper';
+      helper.tabIndex = -1;
+      helper.setAttribute('aria-label', 'Temporäres Kopierfeld');
+      helper.value = value;
+      document.body.prepend(helper);
+      helper.focus({preventScroll: true});
+      helper.remove();
+      if (section.hasAttribute('data-restore')) button.focus({preventScroll: true});
+      status.textContent = value + ' – Kopieren fehlgeschlagen (Simulation).';
+    });
+  }
+</script>
+</html>
