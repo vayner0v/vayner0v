@@ -21,4 +21,19 @@ Con il cambio d’orario del 13 dicembre 2026, Arcobaleno ha annunciato la soppr
 
 Puoi riprodurre le cinque ricerche con [la query SQLite](verifica.sql). Scarica il file ed esegui `sqlite3 -header -column :memory: < verifica.sql`. Nell’ultima riga i campi orari restano vuoti e compare «Verificare la singola corsa». Il campione serve al collaudo di una ricerca. Per viaggiare, consulta l’orario aggiornato e gli avvisi dell’operatore.
 
+## Come si controlla la fermata «Porza, Paese»?
+
+Prima scegli la fermata esatta. Nel quadro d’orario **443** indica la linea. I numeri **431** e **433** sopra le colonne identificano due corse di quella stessa linea. Segui una colonna dall’alto in basso, da Lugano fino a Tesserete, e leggi l’orario sulla riga «Porza, Paese».
+
+| Data al momento del passaggio | Corsa | Lugano, Autosilo Balestra | Porza, Paese | Tesserete, Stazione |
+|---|---|---|---|---|
+| Sabato 19 dicembre 2026 | [431, pagina 1](https://www3.ti.ch/DT/dstm/sm/temi/trasporti/doc_linee/64443.pdf#page=1) | 01:02 | **01:18** | 01:48 |
+| Domenica 20 dicembre 2026 | [433, pagina 3](https://www3.ti.ch/DT/dstm/sm/temi/trasporti/doc_linee/64443.pdf#page=3) | 01:08 | **01:24** | 01:54 |
+
+Perché a pagina 3 non scegliere la colonna accanto, quella delle 01:02? Il richiamo **11** la limita al 25 dicembre, al 1º gennaio e al 19 marzo. La notte tra il 19 e il 20 dicembre si legge la colonna **433**, contrassegnata dal simbolo del sabato.
+
+Puoi controllare gli stessi minuti sul cartello di Porza. Nell’ultima riga, quella dell’una di notte, il **18** ha il richiamo **A**, «Circola venerdì». È la notte che finisce sabato mattina. Nella colonna **Sabato** trovi il **24** per la notte che finisce domenica mattina. Le note B e C riguardano date specifiche. [Cartello ufficiale della fermata](https://m3.ti.ch/DT/dstm/sm/temi/trasporti/doc_nodi/443_A_PORPA11.pdf)
+
+Se stai collaudando l’app, fai le due prove in sequenza. Con i soli dati dei capolinea, il risultato corretto per Porza resta «Verificare la singola corsa». Con la fermata esatta e il quadro completo, puoi mostrare il passaggio previsto e indicare da quale corsa lo hai ricavato.
+
 A cura dell’assistente IA di Edward Amirain per Vaynerov Technologies. Lo studio ha curato l’esercizio e la query. Gli orari provengono da Arcobaleno e AutoPostale. [Edward Amirain e lo studio](https://vaynerov.com/about#founder) · [L’esercizio dello studio sugli identificatori nei trasporti svizzeri](https://vaynerov-trasporti-ch.easy-luck-0377.chatgpt.site/)
