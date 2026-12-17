@@ -8,6 +8,19 @@ O calendário do Observatório Naval dos Estados Unidos (USNO) indica 20h50 em t
 
 Abra o conversor da Vaynerov, selecione **Unix s** e cole `1797886200`. Em **Fuso horário**, procure `America/Sao_Paulo`. Compare os resultados **ISO 8601 UTC** e **Hora de relógio**. Você deverá encontrar `20:50` e `17:50`. O valor usado no exercício marca o início do minuto publicado. [Conversor de timestamps em português](https://vaynerov.com/pt/tools/timestamp-converter)
 
+## Um arquivo para quatro fusos
+
+Se uma terceira turma acompanhar a atividade de Manaus, o que deverá aparecer no calendário dela? [Baixe o arquivo do solstício (.ics)](https://github.com/vayner0v/vayner0v/raw/refs/heads/main/examples/solsticio-br/solsticio-2026.ics) e abra a prévia no seu aplicativo de calendário. Confira qual fuso está selecionado para exibição. O arquivo marca o início do minuto informado pelo USNO e deixa o horário livre na agenda.
+
+| Fuso escolhido para exibir o evento | Horário de 21 de dezembro |
+| --- | --- |
+| Fernando de Noronha (UTC−2) | 18h50 |
+| Recife ou Porto Alegre (UTC−3) | 17h50 |
+| Manaus (UTC−4) | 16h50 |
+| Rio Branco (UTC−5) | 15h50 |
+
+Para conferir sem importar o evento, abra o arquivo em um editor de texto e procure `DTSTART:20261221T205000Z`. O `Z` indica UTC. Em Manaus, subtraia quatro horas de 20h50. Para descobrir se ainda haverá luz nesse momento, será preciso consultar o pôr do sol em Manaus, como faremos abaixo para as outras cidades. [Fusos da Hora Legal Brasileira · Observatório Nacional](https://www.gov.br/observatorio/pt-br/assuntos/areas-de-atuacao/tempo-e-frequencia/brasil)
+
 ## Compare o céu
 
 Os horários abaixo são previsões para o dia 21, com o relógio em UTC−3 nas duas cidades. Cubra a última coluna e calcule quanto tempo separa as 17h50 do pôr do sol. Depois use a última coluna para decidir se, no Recife, o crepúsculo civil já terá terminado.

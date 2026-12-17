@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vaynerov Technologies//Atividades de astronomia//PT-BR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:solsticio-dezembro-2026-2050@vaynerov.com
+DTSTAMP:20261217T201124Z
+DTSTART:20261221T205000Z
+SUMMARY;LANGUAGE=pt-BR:Solstício de dezembro de 2026
+DESCRIPTION;LANGUAGE=pt-BR:Minuto publicado pelo USNO.
+URL:https://github.com/vayner0v/vayner0v/blob/main/examples/solsticio-br/RE
+ ADME.md
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
