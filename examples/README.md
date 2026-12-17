@@ -10,6 +10,7 @@ Choose an exercise to open its instructions.
 
 ## 简体中文
 
+- [搜得到网址，为什么站点地图还是漏了这篇文章？](sitemap-entry-zh-hans/README.md) · 用两份条目数相同的 XML 文件，核对文章有没有自己的站点地图条目。
 - [收货单只换了列的位置，为什么实收数量从 8 变成了 13？](csv-headers-zh-hans/README.md) · 用两份 CSV 核对重名表头和实收数量。
 - [切换网页语言后，刚才输入的时间还在吗？](locale-switch-zh-hans/README.md) · 用一次有效输入和一次无效输入，检查切换语言后哪些内容还在。
 - [同一种子，地图为什么变了？](https://vaynerov-seed-replay-zh.easy-luck-0377.chatgpt.site/) · 输入同一个种子，对照两个版本生成的地图，找出哪些格子的地形发生了变化。
