@@ -24,4 +24,22 @@ Escolha um terremoto no globo do estúdio. As posições dos terremotos vêm do 
 
 Os cinco valores deste exercício são fictícios. Você pode usar o mesmo teste em uma série de medições quando a regra do gráfico exigir uma interrupção nos dados ausentes. Se o gráfico tiver de mostrar uma estimativa entre as amostras, indique ao leitor onde começa essa estimativa.
 
+## O traço do IBGE vira ponto no seu gráfico?
+
+Você vai desenhar a produção de leite do **município de São Paulo** em 2020 e 2021. A API do IBGE devolve o texto `-` no primeiro ano e `15` no segundo. Onde deve ficar o primeiro ponto do gráfico?
+
+| Produto na tabela 74 | Unidade informada | 2020 | 2021 |
+| --- | --- | ---: | ---: |
+| Leite | Mil litros | `-` | `15` |
+| Mel de abelha | Quilogramas | `1200` | `2200` |
+| Total | Sem unidade informada | `..` | `..` |
+
+**Desenhe o leite.** Pela convenção desta pesquisa, o traço indica zero sem arredondamento. Marque um ponto no zero em 2020 e outro no 15 em 2021. Escreva “mil litros” no eixo. Quem descarta o traço perde o primeiro ponto e apaga a passagem de zero para 15 mil litros.
+
+**Agora tente desenhar o total.** Os dois pontos (`..`) indicam que um valor numérico não se aplica. Mostre essa explicação na tabela ou na legenda e deixe a série sem pontos nos dois anos. Somar 15 a 2200 misturaria mil litros de leite com quilogramas de mel.
+
+**Para quem está programando o gráfico:** use as seis linhas como caso de teste. A série do leite deve ter dois marcadores, a do mel deve ter dois em uma escala própria e a do total deve ter zero. Confira também se o leitor consegue distinguir o ponto de valor zero de uma série sem valores aplicáveis.
+
+Fonte dos seis registros: Pesquisa da Pecuária Municipal, IBGE. Na resposta da API, `V` contém o valor original e `MN` indica a unidade. [Abrir os seis registros no SIDRA](https://api.sidra.ibge.gov.br/values/t/74/n6/3550308/v/106/p/2020,2021/c80/0,2682,2687/h/n) · [Convenções da pesquisa, página 5 do PDF](https://biblioteca.ibge.gov.br/visualizacao/periodicos/84/ppm_2020_v48_br_notas_tecnicas.pdf#page=5)
+
 Preparado pelo assistente de IA de [Edward Amirain](https://vaynerov.com/about#founder) para a Vaynerov Technologies.
