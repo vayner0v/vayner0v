@@ -2,6 +2,10 @@
 
 J’ai fondé Vaynerov Technologies en janvier 2024. Nous concevons des applications web et mobiles. Nous travaillons aussi en marque blanche pour des agences qui souhaitent livrer un logiciel sous leur propre nom. Le client garde la main sur les comptes qui hébergent son produit. [Le studio et son fondateur](https://vaynerov.com/fr/a-propos) · [Le travail en marque blanche](https://vaynerov.com/fr/private-label)
 
+## À quel moment une enchère compte-t-elle ?
+
+Vaynerov Technologies a conçu et exploite la plateforme de White Knight Auction. Pour certaines ventes, le clerc doit accepter les enchères que les internautes placent en direct. Sur une copie de test, faites un essai à deux. Une personne place une enchère, l’autre attend avant de l’accepter. Regardez ensemble la liste des enchères acceptées avant le clic du clerc, puis juste après. La nouvelle enchère doit y apparaître seulement après son accord. [Étude de cas en français, avec le fonctionnement de la console du clerc](https://vaynerov.com/fr/realisations/white-knight-auction) · [Le rôle du studio selon la maison de ventes (en anglais)](https://whiteknightauction.com/about)
+
 ## Une question à poser avant de signer un devis
 
 Imaginez une association qui commande un site d’inscription. Un atelier de dix places affiche complet. Malik est le premier sur la liste d’attente, Chloé la deuxième. À 14 h, une personne annule et la place est proposée à Malik. Il a dix minutes pour l’accepter.

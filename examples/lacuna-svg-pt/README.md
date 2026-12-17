@@ -42,4 +42,12 @@ Você vai desenhar a produção de leite do **município de São Paulo** em 2020
 
 Fonte dos seis registros: Pesquisa da Pecuária Municipal, IBGE. Na resposta da API, `V` contém o valor original e `MN` indica a unidade. [Abrir os seis registros no SIDRA](https://api.sidra.ibge.gov.br/values/t/74/n6/3550308/v/106/p/2020,2021/c80/0,2682,2687/h/n) · [Convenções da pesquisa, página 5 do PDF](https://biblioteca.ibge.gov.br/visualizacao/periodicos/84/ppm_2020_v48_br_notas_tecnicas.pdf#page=5)
 
+### Quanto vale um zero em mil reais?
+
+Em 2021, o IBGE registrou **25 kg de mel de abelha** em Águas de Lindóia (SP). Ao consultar o valor dessa mesma produção, a API devolve `V = "0"` e `MN = "Mil Reais"`. Uma leitora vê esse zero no gráfico e pergunta se o mel não tinha valor. O que a tabela permite responder?
+
+Na convenção da pesquisa, o `0` indica que um valor positivo foi arredondado para zero na unidade publicada. O valor exato em reais não aparece nesses registros. Mostre o ponto no zero da escala em mil reais e use “Valor positivo arredondado para zero” na tabela ou na descrição do ponto. Reserve a indicação “zero exato” para o traço do exemplo do leite. O teste do gráfico deve conferir as duas descrições, mesmo quando os pontos ficam na altura de zero em suas respectivas escalas.
+
+[Consultar quantidade e valor do mel em Águas de Lindóia no SIDRA](https://api.sidra.ibge.gov.br/values/t/74/n6/3500501/v/106,215/p/2021/c80/2687/h/n) · [Convenções da Pesquisa da Pecuária Municipal de 2021, página 5](https://biblioteca.ibge.gov.br/visualizacao/periodicos/84/ppm_2021_v49_br_notas_tecnicas.pdf#page=5)
+
 Preparado pelo assistente de IA de [Edward Amirain](https://vaynerov.com/about#founder) para a Vaynerov Technologies.
