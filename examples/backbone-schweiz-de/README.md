@@ -33,4 +33,22 @@ Die Tabelle gilt für den Datenstand **1. August 2026**, geprüft am 11. Dezembe
 
 **Was die Zahlen beschreiben:** Backbone wählt 160 000 Beziehungen aus einer grösseren Menge aus. Die zugrunde liegenden Beziehungen hat CAIDA aus Beobachtungen des Internet-Routings abgeleitet. Die Zahl 101 zählt verschiedene Nachbarn von AS559 in dieser Auswahl. Für eine Aussage über Glasfaserleitungen, aktuelle Erreichbarkeit oder den gesamten Kundenstamm von Switch bräuchte man andere Daten. Der separate Livestream von RIPE NCC fliesst in keine der vier Zählungen ein. [CAIDA AS Relationships](https://www.caida.org/catalog/datasets/as-relationships/) · [RIPE NCC RIS Live](https://ris-live.ripe.net/)
 
+## Gehört ein Netz im Kundenkegel auch zu den Nachbarn auf der Karte?
+
+Die ganze Kartendatei enthält 101 Nachbarn von AS559. Der **Kundenkegel** zählt etwas anderes. CAIDA beginnt bei AS559 und folgt den aus Routingdaten abgeleiteten Verbindungen vom Anbieter zum Kunden. Auch Kunden eines Kunden können so in den Kegel gelangen. Das Ausgangsnetz zählt einmal mit. [CAIDAs Definition](https://asrank.caida.org/about#customer-cone)
+
+**Aufgabe.** Im Datenstand vom 1. August 2026 umfasst der Kegel von AS559 zehn autonome Systeme. Wie viele davon sind andere Netze? Schätze, wie viele dieser anderen Netze auch unter den 101 Kartennachbarn auftauchen.
+
+**Auflösung.** Neun sind andere Netze. Sieben dieser neun stehen in CAIDAs Beziehungsdatei direkt als Kunden von AS559. Von den neun taucht **kein einziges** als Nachbar von AS559 in der Kartendatei auf. Die Karte enthält eine Auswahl von 160 000 Kanten. Wer nur dort nachschaut, übersieht in diesem Beispiel alle sieben direkten Kundenbeziehungen aus der Quelldatei.
+
+An **AS513** lässt sich der Unterschied nachverfolgen. CAIDA führt AS559 und AS513 direkt als Peers. Zusätzlich enthält die Datei den Weg **AS559 → AS25091 → AS513**. Auf diesem Weg führen beide Schritte vom Anbieter zum Kunden. So kann AS513 über einen Zwischenschritt zum Kundenkegel gehören und zugleich direkt als Peer eingetragen sein. [Dateiformat und Bedeutung der Beziehungscodes](https://publicdata.caida.org/datasets/as-relationships/serial-1/README.txt)
+
+Zum Prüfen die [Kegeldatei](https://publicdata.caida.org/datasets/as-relationships/serial-1/20260801.ppdc-ases.txt.bz2) und die [Beziehungsdatei](https://publicdata.caida.org/datasets/as-relationships/serial-1/20260801.as-rel.txt.bz2) neben das Programm und die Karte legen. Die Dateien können komprimiert bleiben.
+
+```sh
+python3 verbindungen.py graph-v1.bin.gz 559 --caida 20260801.ppdc-ases.txt.bz2 20260801.as-rel.txt.bz2
+```
+
+Datengrundlage für diesen Vergleich: The CAIDA AS Relationships Dataset, 1. August 2026 (UC San Diego, Serial‑1). [Datensatz](https://www.caida.org/catalog/datasets/as-relationships/) · [Katalogeintrag](https://catalog.caida.org/dataset/as_relationships_serial_1)
+
 Der KI-Assistent von Edward Amirain hat diese Übung für Vaynerov Technologies erstellt und die Zählungen ausgeführt. Den Graphen und den technischen Originalartikel hat das Studio veröffentlicht. [Project Backbone](https://vaynerov.com/de/backbone) · [The Internet in One File](https://vaynerov.com/articles/the-internet-in-one-file) · [Über Edward Amirain](https://vaynerov.com/about#founder)
