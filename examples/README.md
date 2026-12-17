@@ -113,6 +113,7 @@ Choose an exercise to open its instructions.
 
 ## Português
 
+- [Quando o verão começar, o Sol já terá se posto no Recife?](solsticio-br/README.md) · Compare o céu do Recife e o de Porto Alegre no mesmo minuto de 21 de dezembro de 2026.
 - [De onde veio essa reta?](lacuna-svg-pt/README.md) · altere uma amostra para ver quando uma linha em SVG deve parar
 - [Quem recebe a resposta à confirmação de reserva?](resposta-da-reserva-pt/README.md) · duas mensagens fictícias para testar o destino de uma resposta
 - [O ZIP mudou. A coleção também?](integridade-de-acervos-pt/README.md) · arquivo ZIP e verificação em Python
