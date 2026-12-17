@@ -18,6 +18,16 @@ Après avoir replacé la bille au départ, le joueur inverse les notes. La bille
 
 [Ouvrir le PNG en taille réelle](https://raw.githubusercontent.com/vayner0v/vayner0v/main/press/stillpoint/plaque-2-notes-3-1.png)
 
+## Essayer la plaque sans WebGL 2
+
+Pour préparer un atelier, ouvrez le [jeu en français](https://vaynerov.com/fr/games/stillpoint) sur l’ordinateur qui servira aux joueurs. Sous la plaque, cherchez le nom du mode d’affichage. Lors de notre essai dans Chrome 159 sur ordinateur, avec WebGL désactivé et le son coupé, le jeu indiquait « Canvas 2D ». Voici comment vérifier que les notes répondent aussi au clavier.
+
+1. Depuis la plaque 1, utilisez la flèche « Plaque suivante » pour ouvrir la plaque 2, « Passage de relais ».
+2. Appuyez sur **1**. Quand la bille s’est posée, appuyez sur **3**. L’historique doit afficher **320**, puis **1723**. La bille reste sur la plaque 2.
+3. Cliquez sur « Réinitialiser ». Appuyez sur **3**, laissez la bille se poser, puis appuyez sur **1**. Le message « Au but en 2 notes » confirme la réussite, puis le jeu passe à la plaque 3.
+
+Vous pouvez ainsi vérifier le résultat sur place en lisant l’historique et le message de réussite, même si la salle ne dispose pas de haut-parleurs.
+
 Jeu de Vaynerov Technologies. Partie enregistrée et captures préparées par l’assistant IA d’Edward Amirain pour le studio.
 
 [Jouer à Stillpoint](https://vaynerov.com/fr/games/stillpoint) · [Voir les deux essais en 16 secondes avec sous-titres français](https://vaynerov-stillpoint.easy-luck-0377.chatgpt.site/#replay-video) · [Fiche du jeu en anglais (PDF)](../stillpoint-fact-sheet.pdf)
