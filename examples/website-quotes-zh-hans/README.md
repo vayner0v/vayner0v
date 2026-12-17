@@ -29,11 +29,11 @@
 | 2027 年 5 月至 9 月，共 5 个月 | 网站已经开放。请供应商标出这段时间的托管和故障处理费用列在哪一项。 |
 | 2027 年 10 月至 2029 年 9 月，共 24 个月 | 从移交日起算，表中的 £19,480 已涵盖这段时间的托管和支持。 |
 
-如果前 5 个月也已包含在建站费里，就保留 £19,480 的总额。如果这 5 个月的托管和支持合计另收 £110/月，总额会变成 £19,480 + 5 × £110 = **£20,030**，比预算多 £30。报价没有写明时，把这 5 个月列为待确认项。比较器按 24 个月汇总费用，移交前的费用需要单列。
+如果前 5 个月也已包含在建站费里，就保留 £19,480 的总额。如果这 5 个月的托管和支持合计另收 £110/月，总额会变成 £19,480 + 5 × £110 = **£20,030**，比练习中的预算多 £30。报价没有写明时，把这 5 个月列为待确认项。比较器按 24 个月汇总费用，移交前的费用需要单列。
 
 ## 公开资料
 
-这个练习取材于英国洛斯托夫特镇议会的一份网站采购文件。该项目的 £20,000 税前预算涵盖交付后两年的托管和支持。表格里的 A、B 是为演算设计的独立示例。[议会公告](https://lowestofttowncouncil.gov.uk/town-hall-website-development/) · [完整采购文件（Word）](https://lowestofttowncouncil.gov.uk/wp-content/uploads/2026/12/Brief-for-website-design-and-development.docx)
+这个练习取材于英国洛斯托夫特镇议会的一份网站采购文件。原始采购文件要求最终移交后继续提供两年的托管和支持。议会在 2026 年 12 月 17 日发布的澄清文件第 7 项中说明，£20,000 预算包括首年的技术支持、订阅和托管费用，后续开发另计。该答复没有说明第二年的费用如何计入预算。本练习中的 £20,000 是虚构理事会给整个比较期设定的上限，不能用来判定真实投标是否超支。[议会澄清文件，第 7 项](https://lowestofttowncouncil.gov.uk/wp-content/uploads/2026/12/Lowestoft-Town-Hall-website-development-clarifications-v-1.0.pdf#page=2) [议会公告](https://lowestofttowncouncil.gov.uk/town-hall-website-development/) · [完整采购文件（Word）](https://lowestofttowncouncil.gov.uk/wp-content/uploads/2026/12/Brief-for-website-design-and-development.docx)
 
 关于开发估算，Vaynerov Technologies 的英文文章用三个假设项目说明功能范围、工期和价格如何变化。[What a Software Project Costs: Three Worked Examples](https://vaynerov.com/articles/what-a-software-project-costs)
 
