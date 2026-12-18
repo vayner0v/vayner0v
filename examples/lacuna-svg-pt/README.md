@@ -50,4 +50,19 @@ Na convenção da pesquisa, o `0` indica que um valor positivo foi arredondado p
 
 [Consultar quantidade e valor do mel em Águas de Lindóia no SIDRA](https://api.sidra.ibge.gov.br/values/t/74/n6/3500501/v/106,215/p/2021/c80/2687/h/n) · [Convenções da Pesquisa da Pecuária Municipal de 2021, página 5](https://biblioteca.ibge.gov.br/visualizacao/periodicos/84/ppm_2021_v49_br_notas_tecnicas.pdf#page=5)
 
+### Por que oito registros viram sete?
+
+[Baixe os oito registros do IBGE em JSON](https://raw.githubusercontent.com/vayner0v/vayner0v/main/examples/lacuna-svg-pt/amostras-sidra.json) para testar a importação sem conexão. O arquivo reúne as duas consultas da tabela 74 da Pesquisa da Pecuária Municipal citadas acima. Ele conserva os campos e os valores recebidos do SIDRA, inclusive os símbolos da coluna `V`.
+
+Imagine que sua planilha só aceite uma linha para cada combinação de município, ano e produto. Quais registros receberiam a mesma chave? Conte as combinações usando os códigos `D1C` (município), `D3C` (ano) e `D4C` (produto). Depois, repita a contagem incluindo `D2C` (variável).
+
+<details>
+<summary>Conferir a contagem e descobrir por que uma medida pode desaparecer</summary>
+
+Com três campos, há **sete combinações**. O mel de Águas de Lindóia em 2021 aparece duas vezes. Uma linha informa a quantidade produzida, **25 kg** (variável `106`). A outra informa o valor da produção, **0 mil reais após arredondamento** (variável `215`). Se a importação substituir uma linha pela outra, a reportagem perderá uma das medidas.
+
+Com o código da variável, os oito registros ficam distintos. Confira se as duas linhas do mel continuam presentes, cada uma com sua unidade. Mantenha o valor original de `V` como texto até aplicar as convenções do IBGE. O traço, os dois pontos (`..`) e o zero arredondado precisam continuar distinguíveis.
+
+</details>
+
 Preparado pelo assistente de IA de [Edward Amirain](https://vaynerov.com/about#founder) para a Vaynerov Technologies.
