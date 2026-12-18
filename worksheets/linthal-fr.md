@@ -44,6 +44,23 @@ Pour le séisme du 6 mars 2017 près de Linthal, le Service Sismologique Suisse 
 
 </details>
 
+## À quelle distance sous le sol se trouvait le foyer ?
+
+Trace une ligne verticale et place trois repères. Le niveau de la mer est à zéro. À l’épicentre indiqué par le catalogue, swisstopo situe le terrain à environ 1,59 km au-dessus du niveau de la mer. Le foyer se trouve à environ 4,22 km sous le niveau de la mer. Quelle distance sépare le sol du foyer ? Donne à ton résultat une légende que le journal de l’école pourrait reprendre.
+
+<details>
+<summary>Comparer les trois repères</summary>
+
+Du sol au niveau de la mer, on descend de 1,59 km. On descend encore de 4,22 km pour atteindre le foyer. Celui-ci se trouvait donc **à environ 5,8 km sous la surface du terrain, à la verticale de l’épicentre**.
+
+Le 18 décembre 2026, le service de swisstopo indiquait une altitude de 1 590,6 m au point du catalogue. Celui-ci donne une incertitude d’environ 236 m sur la position horizontale. Sur un versant, déplacer le point peut changer l’altitude du sol. L’incertitude d’environ 0,55 km donnée par le catalogue concerne uniquement la profondeur du foyer sous le niveau de la mer.
+
+[Convertir les coordonnées de l’épicentre en MN95 (swisstopo)](https://geodesy.geo.admin.ch/reframe/wgs84tolv95?easting=8.925293642&northing=46.90669014&format=json) · [Vérifier l’altitude du terrain à cet endroit (©swisstopo)](https://api3.geo.admin.ch/rest/services/height?easting=2713260.26078719&northing=1196137.2886755285&sr=2056)
+
+</details>
+
+Exercice complémentaire et calcul de l’assistant IA d’Edward Amirain pour Vaynerov Technologies.
+
 ## Une question pour la rédaction bilingue
 
 Ouvre les bulletins français et allemand ci-dessous. L’un indique environ 6 km à l’ouest de Linthal, l’autre environ 4 km. Que mesure cette distance ? Quelle profondeur les deux bulletins donnent-ils ?

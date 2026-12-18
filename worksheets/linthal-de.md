@@ -44,6 +44,23 @@ Laut dem Schweizerischen Erdbebendienst an der ETH Zürich lag der Herd des Bebe
 
 </details>
 
+## Wie weit unter dem Boden lag der Herd?
+
+Zeichne eine senkrechte Linie mit drei Markierungen. Der Meeresspiegel liegt bei null. Am Epizentrum der Katalogauswertung liegt das Gelände laut swisstopo rund 1,59 km über dem Meeresspiegel. Der Herd liegt rund 4,22 km unter dem Meeresspiegel. Wie lang ist die Strecke vom Gelände zum Herd? Gib deiner Zahl eine Beschriftung, damit die Schülerzeitung sie verwenden kann.
+
+<details>
+<summary>Die drei Markierungen vergleichen</summary>
+
+Von der Geländeoberfläche bis zum Meeresspiegel sind es 1,59 km, von dort bis zum Herd weitere 4,22 km. Zusammen sind das **rund 5,8 km senkrecht unter dem Gelände am Epizentrum**.
+
+Die Höhenabfrage vom 18. Dezember 2026 ergab 1 590,6 m am Katalogpunkt. Der Katalog gibt für die horizontale Lage eine Unsicherheit von rund 236 m an. An einem benachbarten Punkt am Hang kann das Gelände höher oder tiefer liegen. Die rund 0,55 km Unsicherheit aus dem Katalog beziehen sich allein auf die Herdtiefe unter dem Meeresspiegel.
+
+[Epizentrum in LV95 umrechnen (swisstopo)](https://geodesy.geo.admin.ch/reframe/wgs84tolv95?easting=8.925293642&northing=46.90669014&format=json) · [Geländehöhe an diesem Punkt (©swisstopo)](https://api3.geo.admin.ch/rest/services/height?easting=2713260.26078719&northing=1196137.2886755285&sr=2056)
+
+</details>
+
+Zusatzaufgabe und Rechnung vom KI-Assistenten von Edward Amirain für Vaynerov Technologies.
+
 ## Zusatzfrage für eine zweisprachige Redaktion
 
 Öffne die deutsche und die französische Meldung unten. Eine nennt rund 4 km westlich von Linthal, die andere rund 6 km. Was beschreibt diese Entfernung? Welche Angabe zur Tiefe findest du in beiden Meldungen?
