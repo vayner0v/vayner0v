@@ -28,6 +28,32 @@ Proposez le même essai aux deux prestataires : exporter un dossier avec deux pi
 
 Les tarifs, le volume et les offres sont fictifs. Le calcul additionne une mise en service, des mensualités fixes et un export au terme d’un nombre entier de mois. Il laisse de côté l’indexation, l’actualisation, la fiscalité et le travail interne de reprise. Pour une consultation réelle, chiffrez aussi les postes qui diffèrent entre les deux solutions.
 
+### Les deux rapports sont là. Sont-ils dans les bons dossiers ?
+
+La personne qui reprend votre logiciel reçoit deux dossiers d’intervention. Chacun contient une pièce jointe appelée `rapport.txt`. Deux exports d’essai livrent le même nombre de dossiers, les deux rapports et le même volume de pièces jointes. Lequel pouvez-vous accepter pour ces deux interventions ?
+
+[Télécharger les deux exports fictifs et le constat de départ (ZIP, 1,5 ko)](https://raw.githubusercontent.com/vayner0v/vayner0v/main/examples/offres-logiciel-fr-ch/essai-reprise.zip)
+
+1. Décompressez le ZIP et lisez `constat-avant-export.txt`. Il consigne ce que la responsable voyait en ouvrant chaque dossier dans l’ancien logiciel. Gardez ce constat pour vérifier les deux exports.
+2. Dans `export-1`, ouvrez `pieces.csv` avec un éditeur de texte ou un tableur. Partez du dossier `INT-104`, suivez le chemin indiqué et lisez le rapport. Faites la même chose pour `INT-208`.
+3. Recommencez dans `export-2`. Si vous ne contrôliez que la liste des fichiers livrés, quelle erreur vous échapperait ?
+
+<details>
+<summary>Vérifier les deux dossiers</summary>
+
+| Dossier | Constat avant export | Rapport ouvert via l’export 1 | Rapport ouvert via l’export 2 |
+| --- | --- | --- | --- |
+| INT-104 | Joint du robinet remplacé. | Poignée de porte resserrée. | Joint du robinet remplacé. |
+| INT-208 | Poignée de porte resserrée. | Joint du robinet remplacé. | Poignée de porte resserrée. |
+
+**L’export 2 passe cet essai.** Les deux rapports sont identiques d’un export à l’autre. C’est le chemin associé à chaque dossier dans `pieces.csv` qui change. Une comparaison des fichiers seuls laisserait passer l’inversion. Le constat pris avant l’export permet de la repérer même après la fermeture de l’ancien logiciel.
+
+</details>
+
+Pour votre propre reprise, choisissez avec la personne qui traite les interventions deux dossiers d’essai dont elle connaît le contenu. Joignez son constat au procès-verbal de recette et vérifiez que les pièces s’ouvrent depuis le bon dossier dans le logiciel de destination. L’essai ci-dessus porte uniquement sur les deux dossiers fictifs fournis.
+
+Ce complément a été conçu par l’assistant IA d’Edward Amirain pour Vaynerov Technologies. Le studio explique pourquoi une équipe qui reprend un logiciel doit identifier les règles à préserver et fournir des preuves que le client peut vérifier. [Article du studio sur la reprise d’une base de code](https://vaynerov.com/fr/articles/inheriting-a-codebase)
+
 ### Sources
 
 - La section 4.3 de la fiche suisse sur les coûts du cycle de vie distingue l’acquisition, l’utilisation et la fin de vie. Nous reprenons ces catégories pour une comparaison simplifiée entre deux offres privées. [Fiche de la Conférence des achats de la Confédération, p. 9](https://www.kbob.admin.ch/dam/fr/sd-web/UwBv0qQkvxnb/20221201_BKB_Faktenblatt-Lebenszykluskosten_FR.pdf#page=9)
