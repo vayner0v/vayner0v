@@ -45,6 +45,8 @@
 - [《翠玉白菜》的展品圖說](https://vaynerov-jadeite-label-tw.easy-luck-0377.chatgpt.site/)　用國立故宮博物院的藏品資料練習寫圖說。換了圖片版本或裁切範圍，哪些來源資訊要跟著改？
 - [香港流星觀測簿](https://vaynerov-meteor-log-hk.easy-luck-0377.chatgpt.site/)　分開記錄觀測和休息時間。想把手機收起來，可以先印一張 [A4 記錄表](https://vaynerov-meteor-log-hk.easy-luck-0377.chatgpt.site/meteor-field-sheet-zh-hk.pdf)。
 
+給帶班逛展的老師：[一冊花卉，為什麼有十二開、十個花名？](worksheets/chen-chun-album.zh-Hant.md) 從故宮的陳淳畫冊練習讀「開」和「幅」，也可以下載 A4 學習單。
+
 [更多繁體中文練習](examples/README.md#繁體中文) · [工作室如何管理六種語言的網址和翻譯（英文）](https://vaynerov.com/articles/six-languages-one-codebase)
 
 ## 想和工作室討論改版？
