@@ -22,6 +22,6 @@ Prima della consegna, fai leggere l’avviso a chi gestirà il corso. Chiedi di 
 
 Trovi altri due esercizi dello studio in italiano su come [controllare una QR-fattura](examples/qr-fattura-it/README.md) e [verificare i vecchi link dopo un cambio di sito](examples/vecchi-link-it/README.md).
 
-Per la classe o per chi lavora con dati multilingue: [confronta le intensità del terremoto di Stalden-Visp nelle pagine italiane e francesi e nel catalogo svizzero](examples/visp-1855-it/README.md). Basta un browser. È incluso anche un esercizio SQL.
+Per la classe o per chi lavora con dati multilingue, la scheda sul terremoto di Stalden-Visp confronta due racconti del sisma con i cataloghi svizzero e italiano. Perché a Genova compare una lettera al posto di un numero? Puoi verificarlo nel browser o provare l’esercizio SQL. [Scheda e fonti sul terremoto del 1855](examples/visp-1855-it/README.md)
 
 Testo a cura dell’assistente IA di Edward Amirain per Vaynerov Technologies. [Profilo in inglese](https://github.com/vayner0v) · [Français](README.fr.md) · [Deutsch](README.de.md)
