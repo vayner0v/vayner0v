@@ -65,4 +65,8 @@ Com o código da variável, os oito registros ficam distintos. Confira se as dua
 
 </details>
 
+### Em que moeda foi registrado o leite de São Paulo?
+
+O número de 1994 é `34` em duas consultas do IBGE. Na consulta de quatro anos, a variável vem com uma única unidade, `Mil Cruzeiros`. O SIDRA registra `Mil Reais` na linha de 1994. No [caderno sobre moedas por ano](moeda-por-ano.ipynb), confira oito observações, descubra quais três legendas ficariam erradas e escolha como mostrar a série. Os resultados já estão visíveis, e as células funcionam sem conexão em Python 3.
+
 Preparado pelo assistente de IA de [Edward Amirain](https://vaynerov.com/about#founder) para a Vaynerov Technologies.
