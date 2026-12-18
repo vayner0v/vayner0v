@@ -12,6 +12,7 @@ Para comprobar que el sistema muestra bien el pedido, ábrelo en ambas pantallas
 
 ## Trabajo que puedes explorar
 
+- **Antes de recibir un sistema de cotizaciones.** Compara tres versiones de la misma oferta. A mediodía dos de ellas coinciden. [La prueba del último segundo en Bogotá](worksheets/cotizacion-vigente-es.md) revela cuál respeta todo el plazo prometido al cliente.
 - **Una plataforma en uso.** Para White Knight Auction diseñamos, construimos y gestionamos el catálogo, la sala de pujas y las herramientas de la oficina. El [caso de la casa de subastas](https://vaynerov.com/es/trabajos/white-knight-auction) recorre el camino de un lote hasta la factura.
 - **Una prueba para ventas y soporte.** Dos formularios asignan el número 017 a solicitudes diferentes de una misma persona. Una de ellas llega dos veces. En el [ejercicio de integración con un CRM](examples/solicitudes-crm-es/README.md) puedes comprobar qué debería recibir cada equipo ejecutando un ejemplo en SQLite con datos ficticios.
 - **Geofísica en el aula.** ¿A qué profundidad comenzaron los sismos de Reyes e Iquique? Ambos tuvieron una magnitud de 8,2. La [hoja para imprimir en A4](worksheets/dos-sismos-profundidad-es.pdf) incluye una escala para dibujar los dos hipocentros y una clave docente en la segunda página. El [cuaderno en español](https://gist.github.com/vayner0v/55b16e4cda1d90a431dc6268756f32c9) permite repetir la comparación con Python.
