@@ -6,7 +6,7 @@
 
 ## 动手核对
 
-下载本目录中的两个 XML 文件和 [check.py](check.py)，放在同一目录。下面两次检查都在本地运行，无需安装依赖。
+把上面的 A、B 两份 XML 文件和 [check.py](check.py) 下载到同一目录。下面两次检查都在本地运行，无需安装依赖。
 
 ```sh
 python3 check.py alternate.xml https://example.org/zh/guide
@@ -14,6 +14,20 @@ python3 check.py entry.xml https://example.org/zh/guide
 ```
 
 第一条应显示 0 次，退出码为 1。第二条应显示 1 次，退出码为 0。这份练习约定目标网址在所查文件中恰好有一个条目。再试一次第二条命令，只在命令末尾的网址加上斜杠。即使文件没变，这次也会显示 0 次，因为检查按完整网址逐字匹配。
+
+## 两份文件各通过一次，合起来呢？
+
+假设一次迁移要把中文导览从旧清单移到新清单。团队约定：迁移完成后，目标网址只在新清单里保留一个条目。打开[示例索引](split-index.xml)，它列出了 [archive.xml](archive.xml) 和 [entry.xml](entry.xml)。把这两份文件保存到脚本所在的目录。
+
+```sh
+python3 check.py archive.xml https://example.org/zh/guide
+python3 check.py entry.xml https://example.org/zh/guide
+python3 check.py archive.xml https://example.org/zh/guide --also entry.xml
+```
+
+前两条命令各显示 1 次，退出码都是 0。第三条列出两个文件各自的计数，总计 2 次，退出码为 1。旧清单里还留着副本。现在只在本地的 `archive.xml` 中删除含有 `/zh/guide` 的那一行，保留 `/zh/archive`，再运行第三条命令。旧清单应为 0，新清单应为 1，总计 1 次。
+
+脚本只读取命令中列出的文件。实际发布时，逐项对照索引里的 `<sitemap><loc>`，确保要核对的子文件都已保存并传入。已传给脚本的子文件读不到时，退出码为 2，不输出总计。如果旧清单为 1、新清单为 0，总计也会通过，迁移却还没完成，所以要核对每个文件的计数。这里的“只留一条”是这个团队的迁移验收条件。[协议中的站点地图索引示例](https://www.sitemaps.org/protocol.html#index)
 
 ## 检查一次真实发布
 
