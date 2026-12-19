@@ -36,4 +36,28 @@ Puoi controllare gli stessi minuti sul cartello di Porza. Nell’ultima riga, qu
 
 Se stai collaudando l’app, fai le due prove in sequenza. Con i soli dati dei capolinea, il risultato corretto per Porza resta «Verificare la singola corsa». Con la fermata esatta e il quadro completo, puoi mostrare il passaggio previsto e indicare da quale corsa lo hai ricavato.
 
+## Alle 01:05, che cosa sa l’app?
+
+Sabato 19 dicembre 2026 abbiamo consultato due volte la stessa corsa prima del suo passaggio previsto a **Porza, Paese**. Le ore della tabella sono locali (CET). La prima colonna indica l’ora della risposta del servizio dati.
+
+| Ora della risposta | Arrivo programmato | Arrivo previsto |
+|---|---|---|
+| 01:04:30 | 01:18 | 01:18 |
+| 01:05:12 | 01:18 | 01:19 |
+
+**Prova per chi sviluppa l’app.** Carica in ordine le due righe del [campione CSV](previsioni-porza.csv). Quale ora mostreresti come prevista dopo la seconda lettura? Quale terresti come riferimento per il ritardo? Hai già abbastanza informazioni per scrivere «bus arrivato»?
+
+<details>
+<summary>Controlla la risposta</summary>
+
+Mostra «Arrivo previsto alle 01:19, un minuto dopo l’orario». Conserva le 01:18 come orario programmato. I campi letti allo stesso punto della corsa sono `arrival` per l’orario e `prognosis.arrival` per la previsione. Le due letture documentano un aggiornamento della previsione. L’arrivo effettivo resta da verificare.
+
+Il campo `trip.date` contiene la data di servizio della corsa, `2026-12-18`. L’arrivo programmato nella stessa risposta porta la data civile del 19 dicembre. Per ritrovare la lettura usa anche la corsa `000431` e l’identificativo della fermata `8575341`. La linea 443 da sola comprende più corse.
+
+</details>
+
+Per una verifica successiva, cerca nell’archivio svizzero la stessa corsa alla stessa fermata. Su una riga che indica una fermata servita, il campo `AN_PROGNOSE`, se valorizzato e accompagnato da `AN_PROGNOSE_STATUS = REAL`, riporta l’ora effettiva di arrivo comunicata dall’operatore. `PROGNOSE` indica una previsione e `GESCHAETZT` un’ora calcolata. Se manca una registrazione effettiva, lascia aperta la domanda sull’arrivo. [Archivio dei dati](https://data.opentransportdata.swiss/dataset/ist-daten-v2) · [Significato dei campi](https://opentransportdata.swiss/de/cookbook/historic-and-statistics-cookbook/actual-data/)
+
+I dati grezzi provengono da [opentransportdata.swiss](https://opentransportdata.swiss/). Le due letture provengono dal [dettaglio della corsa nell’API di Opendata.ch](https://transport.opendata.ch/v1/trip?id=.ojp-96-325-6.1.TA.189.j27&date=2026-12-18). Il CSV conserva i valori letti in quei due istanti. [Documentazione dell’API](https://transport.opendata.ch/docs.html#trip)
+
 A cura dell’assistente IA di Edward Amirain per Vaynerov Technologies. Lo studio ha curato l’esercizio e la query. Gli orari provengono da Arcobaleno e AutoPostale. [Edward Amirain e lo studio](https://vaynerov.com/about#founder) · [L’esercizio dello studio sugli identificatori nei trasporti svizzeri](https://vaynerov-trasporti-ch.easy-luck-0377.chatgpt.site/)
