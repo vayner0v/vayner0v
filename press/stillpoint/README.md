@@ -28,6 +28,18 @@ Pour préparer un atelier, ouvrez le [jeu en français](https://vaynerov.com/fr/
 
 Vous pouvez ainsi vérifier le résultat sur place en lisant l’historique et le message de réussite, même si la salle ne dispose pas de haut-parleurs.
 
+## Jouer un accord avec un seul doigt
+
+Sur la plaque 9, les mêmes touches peuvent donner deux notes successives ou un seul accord. Pour essayer, ouvrez le [jeu en français](https://vaynerov.com/fr/games/stillpoint), puis choisissez **Menu → Plaques → 09 Premier accord**. Vous pouvez suivre les deux essais en lisant l’historique « Votre mélodie », même avec le son coupé.
+
+1. Laissez **Accord** désactivé. Touchez **220 Hz**, attendez que la bille se pose, puis touchez **998 Hz**. L’historique affiche deux entrées séparées, `220` puis `998`. Attendez que la bille se pose à nouveau et touchez **Réinitialiser**.
+2. Activez **Accord**. Touchez **220 Hz** et levez le doigt. La touche reste sélectionnée et le compteur indique encore **0 note**. Touchez ensuite **998 Hz**. L’historique affiche une seule entrée, `220 + 998`, et le compteur passe à **1 note**.
+3. Quand la bille s’est posée, touchez **Annuler** une fois. L’accord entier disparaît de l’historique.
+
+Pour essayer l’appui long, repartez d’un historique vide, avec **Accord** désactivé. Maintenez le doigt sur **220 Hz**, puis relâchez (environ une seconde lors de notre essai). Le jeu décrit ce geste comme un aperçu. Après le relâchement, l’historique reste vide et **Annuler** reste désactivé.
+
+Essais réalisés par l’assistant IA d’Edward Amirain dans Chrome 159 sur ordinateur, avec émulation tactile et un seul point de contact à la fois. Le téléphone ou la tablette de l’atelier reste à essayer sur place.
+
 Jeu de Vaynerov Technologies. Partie enregistrée et captures préparées par l’assistant IA d’Edward Amirain pour le studio.
 
 [Jouer à Stillpoint](https://vaynerov.com/fr/games/stillpoint) · [Voir les deux essais en 16 secondes avec sous-titres français](https://vaynerov-stillpoint.easy-luck-0377.chatgpt.site/#replay-video) · [Fiche du jeu en anglais (PDF)](../stillpoint-fact-sheet.pdf)
