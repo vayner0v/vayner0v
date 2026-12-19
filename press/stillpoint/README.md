@@ -42,4 +42,4 @@ Essais réalisés par l’assistant IA d’Edward Amirain dans Chrome 159 sur or
 
 Jeu de Vaynerov Technologies. Partie enregistrée et captures préparées par l’assistant IA d’Edward Amirain pour le studio.
 
-[Jouer à Stillpoint](https://vaynerov.com/fr/games/stillpoint) · [Voir les deux essais en 16 secondes avec sous-titres français](https://vaynerov-stillpoint.easy-luck-0377.chatgpt.site/#replay-video) · [Fiche du jeu en anglais (PDF)](../stillpoint-fact-sheet.pdf)
+[Deutsch · Platte 9 mit der Tastatur spielen](README.de.md) · [Jouer à Stillpoint](https://vaynerov.com/fr/games/stillpoint) · [Voir les deux essais en 16 secondes avec sous-titres français](https://vaynerov-stillpoint.easy-luck-0377.chatgpt.site/#replay-video) · [Fiche du jeu en anglais (PDF)](../stillpoint-fact-sheet.pdf)
