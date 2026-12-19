@@ -50,7 +50,7 @@ Sabato 19 dicembre 2026 abbiamo consultato due volte la stessa corsa prima del s
 <details>
 <summary>Controlla la risposta</summary>
 
-Mostra «Arrivo previsto alle 01:19, un minuto dopo l’orario». Conserva le 01:18 come orario programmato. I campi letti allo stesso punto della corsa sono `arrival` per l’orario e `prognosis.arrival` per la previsione. Le due letture documentano un aggiornamento della previsione. L’arrivo effettivo resta da verificare.
+Mostra «Arrivo previsto alle 01:19, un minuto dopo l’orario». Conserva le 01:18 come orario programmato. I campi letti allo stesso punto della corsa sono `arrival` per l’orario e `prognosis.arrival` per la previsione. Alle 01:05 queste due letture documentavano un aggiornamento della previsione. Per conoscere l’arrivo effettivo serviva un’altra fonte.
 
 Il campo `trip.date` contiene la data di servizio della corsa, `2026-12-18`. L’arrivo programmato nella stessa risposta porta la data civile del 19 dicembre. Per ritrovare la lettura usa anche la corsa `000431` e l’identificativo della fermata `8575341`. La linea 443 da sola comprende più corse.
 
@@ -60,7 +60,7 @@ Il campo `trip.date` contiene la data di servizio della corsa, `2026-12-18`. L�
 
 Carica la terza riga del [CSV](previsioni-porza.csv). La risposta HTTP delle 04:02:40 del 19 dicembre (ora del Ticino) riportava ancora le 01:18 come arrivo programmato a **Porza, Paese**. I campi della previsione e del ritardo valevano entrambi `null`. Il CSV lascia vuota la cella della previsione.
 
-Che cosa vedrebbe chi riapre il riepilogo della corsa? Una dicitura possibile è «Arrivo programmato alle 01:18. Ora effettiva da verificare». Se l’app conserva anche lo storico, può aggiungere «Alle 01:05 la previsione era 01:19». Sostituire il ritardo mancante con zero farebbe apparire il bus in orario senza una misura che lo confermi.
+Che cosa vedrebbe chi riapre il riepilogo della corsa usando soltanto la risposta delle 04:02? Una dicitura possibile è «Arrivo programmato alle 01:18. Ora effettiva da verificare». Se l’app conserva anche lo storico, può aggiungere «Alle 01:05 la previsione era 01:19». Sostituire il ritardo mancante con zero farebbe apparire il bus in orario senza una misura che lo confermi.
 
 C’è un secondo controllo. Nella stessa risposta le due fermate erano consecutive.
 
@@ -71,8 +71,28 @@ C’è un secondo controllo. Nella stessa risposta le due fermate erano consecut
 
 Le 01:19 compaiono due volte nel caso di prova. A **Paese** erano la previsione letta alle 01:05. A **Tavesio** erano l’orario programmato. Chi collauda l’app può selezionare ciascuna fermata per identificativo e verificare che lo storico di Paese non finisca nella scheda di Tavesio.
 
-Per una verifica successiva, cerca nell’archivio svizzero la stessa corsa alla stessa fermata. Su una riga che indica una fermata servita, il campo `AN_PROGNOSE`, se valorizzato e accompagnato da `AN_PROGNOSE_STATUS = REAL`, riporta l’ora effettiva di arrivo comunicata dall’operatore. `PROGNOSE` indica una previsione e `GESCHAETZT` un’ora calcolata. Se manca una registrazione effettiva, lascia aperta la domanda sull’arrivo. [Archivio dei dati](https://data.opentransportdata.swiss/dataset/ist-daten-v2) · [Significato dei campi](https://opentransportdata.swiss/de/cookbook/historic-and-statistics-cookbook/actual-data/)
+## A che ora è arrivato il bus a Porza?
 
-I dati grezzi provengono da [opentransportdata.swiss](https://opentransportdata.swiss/). Le tre letture provengono dal [dettaglio della corsa nell’API di Opendata.ch](https://transport.opendata.ch/v1/trip?id=.ojp-96-325-6.1.TA.189.j27&date=2026-12-18). Il CSV conserva i valori letti in quei tre istanti. [Documentazione dell’API](https://transport.opendata.ch/docs.html#trip)
+Secondo il dato comunicato da AutoPostale, il bus è arrivato a **Porza, Paese alle 01:19:44** di sabato 19 dicembre. Per ritrovare la corsa dopo mezzanotte, apri l’archivio della giornata di servizio di **venerdì 18 dicembre**. Nel piccolo [estratto CSV](archivio-corsa-431.csv) trovi i due capolinea e le due fermate di Porza. Le righe hanno lo stesso identificativo di corsa nell’archivio, `85:801:00044300431`. Gli orari programmati ai capolinea corrispondono alla partenza da Lugano alle 01:02 e all’arrivo a Tesserete alle 01:48.
+
+| Fermata | Codice nell’archivio | Arrivo programmato | Arrivo registrato | Partenza registrata |
+|---|---|---|---|---|
+| Porza, Paese | `857534101` | 01:18 | **01:19:44** | 01:20:20 |
+| Porza, Tavesio | `857534201` | 01:19 | **01:21:06** | 01:21:16 |
+
+**Prova per chi collauda l’app.** A Paese il file contiene due ore con i secondi. Quale useresti per rispondere a «Quando è arrivato il bus?» E come collegheresti la riga alla fermata `8575341` dell’API?
+
+<details>
+<summary>Controlla la risposta</summary>
+
+Leggi `AN_PROGNOSE` insieme a `AN_PROGNOSE_STATUS`. Su entrambe le righe lo stato è `REAL`, cioè un arrivo effettivo comunicato dall’operatore. I campi per la soppressione e il transito senza fermata sono entrambi `false`. Le 01:20:20 di Paese appartengono invece al campo di partenza. In questi codici a nove cifre, le prime sette identificano la fermata e le ultime due precisano il punto di fermata.
+
+Rispetto alle 01:18:00 dell’orario usato nell’esercizio, l’arrivo registrato a Paese è successivo di 1 minuto e 44 secondi. La previsione letta alle 01:05 indicava le 01:19:00, ossia 44 secondi prima dell’arrivo registrato. La cella vuota nella risposta delle 04:02 descrive ciò che quell’API mostrava in quel momento. Il dato consuntivo viene dall’archivio.
+
+</details>
+
+L’estratto proviene dal [file nazionale del 18 dicembre 2026, piattaforma open data della mobilità svizzera](https://data.opentransportdata.swiss/dataset/ist-daten-v2/resource/d4adbbd0-4053-480c-9b94-8e365e809697). Le quattro righe indicano come operatore PostAuto AG (`PAG`). L’estratto conserva i nomi e i valori delle colonne selezionate. [Guida ai campi dell’archivio](https://opentransportdata.swiss/de/cookbook/historic-and-statistics-cookbook/actual-data/)
+
+I dati grezzi provengono da [opentransportdata.swiss](https://opentransportdata.swiss/). Le tre letture provengono dal [dettaglio della corsa nell’API di Opendata.ch](https://transport.opendata.ch/v1/trip?id=.ojp-96-325-6.1.TA.189.j27&date=2026-12-18). Il file delle previsioni conserva i valori letti in quei tre istanti. [Documentazione dell’API](https://transport.opendata.ch/docs.html#trip)
 
 A cura dell’assistente IA di Edward Amirain per Vaynerov Technologies. Lo studio ha curato l’esercizio e la query. Gli orari provengono da Arcobaleno e AutoPostale. [Edward Amirain e lo studio](https://vaynerov.com/about#founder) · [L’esercizio dello studio sugli identificatori nei trasporti svizzeri](https://vaynerov-trasporti-ch.easy-luck-0377.chatgpt.site/)
