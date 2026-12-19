@@ -54,6 +54,34 @@ Pour votre propre reprise, choisissez avec la personne qui traite les interventi
 
 Ce complément a été conçu par l’assistant IA d’Edward Amirain pour Vaynerov Technologies. Le studio explique pourquoi une équipe qui reprend un logiciel doit identifier les règles à préserver et fournir des preuves que le client peut vérifier. [Article du studio sur la reprise d’une base de code](https://vaynerov.com/fr/articles/inheriting-a-codebase)
 
+### Le lien de retour fonctionne-t-il dans la copie hors ligne ?
+
+Une association ferme son ancien site. La personne chargée de l’accueil doit pouvoir rouvrir le programme du samedi depuis une copie sur son ordinateur. Deux livraisons contiennent les mêmes renseignements. Dans les deux, on trouve l’horaire de l’atelier. Comment décider laquelle accepter ?
+
+[Télécharger les deux livraisons d’essai dans un seul ZIP](https://raw.githubusercontent.com/vayner0v/vayner0v/main/examples/offres-logiciel-fr-ch/essai-archive-hors-ligne.zip). Décompressez le ZIP avant d’ouvrir les pages. L’exercice se fait dans un navigateur, sans serveur ni connexion.
+
+1. Ouvrez `livraison-A/index.html`. Suivez « Consulter le programme du samedi ». À quelle heure commence la reliure, et dans quelle salle ?
+2. Sur la page du programme, suivez **son propre lien** « Revenir à l’accueil des ateliers ». Relevez le titre affiché dans la page et le nom du fichier dans la barre d’adresse. Un clic sur le bouton Précédent du navigateur testerait un autre chemin.
+3. Ouvrez `livraison-B/index.html` et faites le même aller-retour. Déplacez ensuite le dossier de cette livraison vers un autre emplacement, sans en modifier le contenu, et recommencez.
+
+<details>
+<summary>Comparer les deux retours</summary>
+
+Les deux programmes annoncent la reliure à **10 h 30, salle des Tilleuls**.
+
+| Après le clic sur « Revenir à l’accueil des ateliers » | Titre visible | Fin de l’adresse |
+| --- | --- | --- |
+| Livraison A | Programme du samedi | `programme/samedi.html#accueil` |
+| Livraison B | Accueil des ateliers | `index.html#accueil` |
+
+Dans A, `#accueil` cherche une cible dans le fichier du samedi. Cette cible se trouve sur la page d’accueil. Dans B, `../index.html#accueil` désigne à la fois le fichier du dossier parent et la cible dans ce fichier. La présence des deux fichiers et le changement de la barre d’adresse ne suffisent donc pas à valider le retour. [Les fragments d’adresse, expliqués par MDN](https://developer.mozilla.org/fr/docs/Web/URI/Reference/Fragment)
+
+</details>
+
+**À consigner lors de la remise :** choisissez un trajet que le personnel utilise réellement. Notez le point de départ, l’information à retrouver et le titre attendu au retour. Faites parcourir ce trajet dans la copie extraite et déplacée, puis joignez le résultat au procès-verbal. Cet essai vérifie la consultation des pages. La restauration du site et de sa base de données exige un essai distinct.
+
+L’association et son programme sont fictifs. Exercice conçu par l’assistant IA d’Edward Amirain pour Vaynerov Technologies, en complément de [l’article du studio sur la reprise d’une base de code](https://vaynerov.com/fr/articles/inheriting-a-codebase). Pour un exemple public de demande de copie consultable avant la fermeture d’un site, voir le [cahier des charges de Disability Support Europe, p. 2](https://www.disabilitysupport.eu/fileadmin/user_upload/Newsletters/Call_for_tender.pdf#page=2).
+
 ### Sources
 
 - La section 4.3 de la fiche suisse sur les coûts du cycle de vie distingue l’acquisition, l’utilisation et la fin de vie. Nous reprenons ces catégories pour une comparaison simplifiée entre deux offres privées. [Fiche de la Conférence des achats de la Confédération, p. 9](https://www.kbob.admin.ch/dam/fr/sd-web/UwBv0qQkvxnb/20221201_BKB_Faktenblatt-Lebenszykluskosten_FR.pdf#page=9)
