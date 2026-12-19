@@ -47,6 +47,8 @@
 
 給帶班逛展的老師：[一冊花卉，為什麼有十二開、十個花名？](worksheets/chen-chun-album.zh-Hant.md) 從故宮的陳淳畫冊練習讀「開」和「幅」，也可以下載 A4 學習單。
 
+給製作採購報表的人：[134 份協議、100 種名稱，為甚麼只有 99 家公司？](worksheets/hong-kong-contractor-count.zh-Hant.md) 用香港數字政策辦公室的雙語清單，分清楚表格行數、名稱寫法和公司數目。
+
 [更多繁體中文練習](examples/README.md#繁體中文) · [工作室如何管理六種語言的網址和翻譯（英文）](https://vaynerov.com/articles/six-languages-one-codebase)
 
 ## 想和工作室討論改版？
