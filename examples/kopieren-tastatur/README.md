@@ -4,6 +4,12 @@ Eine Kundin möchte zwei Uhrzeiten in eine Nachricht übernehmen. Beim ersten Ko
 
 **[Tastaturübung herunterladen (ZIP)](https://raw.githubusercontent.com/vayner0v/vayner0v/main/examples/kopieren-tastatur/kopiertest.zip)**. Entpacken Sie die Datei und öffnen Sie `kopiertest.html` im Browser. Die Übung funktioniert offline. Erfolg und Fehler sind vorgegeben, die Zwischenablage Ihres Geräts wird weder gelesen noch beschrieben. [HTML-Quelltext ansehen](kopiertest.html)
 
+## Wenn Tab am Mac eine Schaltfläche überspringt
+
+Probieren Sie vor dem Kopieren aus, wie Sie in Versuch C vom Auswahlfeld «Wohin gibt das Hilfsfeld den Fokus zurück?» zur Schaltfläche «Startzeit kopieren» gelangen. Drücken Sie im Auswahlfeld einmal Tab. Überspringt der Fokus die Schaltfläche, gehen Sie zurück zum Auswahlfeld und drücken Sie **Wahltaste (⌥) + Tab**. Sobald der Rahmen auf «Startzeit kopieren» steht, haben Sie die passende Tastenkombination. Verwenden Sie diese Kombination immer dann, wenn Sie in der Übung zum nächsten Element wechseln sollen.
+
+Falls in Safari beide Varianten die Schaltflächen überspringen, prüfen Sie die **Tastaturnavigation** in den Tastatureinstellungen von macOS. In den erweiterten Einstellungen von Safari lässt sich die Funktion von Tab und ⌥ + Tab vertauschen. [Tastaturkurzbefehle im Safari-Handbuch von Apple Schweiz](https://support.apple.com/de-ch/guide/safari/cpsh003/mac)
+
 ## Der Test
 
 1. Gehen Sie in **Versuch A** mit Tab zu «Startzeit kopieren». Drücken Sie zweimal die Eingabetaste. Welche Meldung steht jetzt unter den Uhrzeiten?
@@ -33,6 +39,6 @@ Sie haben die Startzeit zum Kopieren ausgewählt und sind schon bei der Endzeit.
 
 **Abnahmekriterium:** Der Fehler nennt den angeforderten Wert 09:30. Wer während der Wartezeit zur Endzeit 11:15 gewechselt ist, kann dort weiterarbeiten. Prüfen Sie beide Beobachtungen getrennt. Der nächste Tab macht sichtbar, ob ein unnötiger Tastendruck hinzugekommen ist.
 
-Die Übung entstand aus der Prüfung der Kopiertasten im [Zeitstempel-Konverter von Vaynerov Technologies](https://vaynerov.com/de/tools/timestamp-converter). Die Tabelle gibt das Verhalten dieser Übungsdatei in Chrome 159 wieder. Die [Clipboard-Dokumentation von MDN](https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/writeText) erklärt, wann ein Schreibversuch abgelehnt werden kann. Die [Tastaturhinweise des W3C](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/#discernibleandpredictablekeyboardfocus) erläutern, warum der Fokus beim Entfernen eines Elements verloren gehen kann.
+Die Übung entstand aus der Prüfung der Kopiertasten im [Zeitstempel-Konverter von Vaynerov Technologies](https://vaynerov.com/de/tools/timestamp-converter). Die beiden Fokusfolgen in Versuch C wurden unter macOS 26.6.2 mit Chrome 159 und Firefox 153 (Tab) sowie mit Playwright WebKit 26.5 (⌥ + Tab) geprüft. Die [Clipboard-Dokumentation von MDN](https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/writeText) erklärt, wann ein Schreibversuch abgelehnt werden kann. Die [Tastaturhinweise des W3C](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/#discernibleandpredictablekeyboardfocus) erläutern, warum der Fokus beim Entfernen eines Elements verloren gehen kann.
 
 Erstellt und im Browser geprüft von Edward Amirains KI-Assistenten für Vaynerov Technologies. [Über das Studio und seinen Gründer](https://vaynerov.com/about#founder)
