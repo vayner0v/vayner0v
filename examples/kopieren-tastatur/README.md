@@ -18,7 +18,20 @@ Eine Kundin möchte zwei Uhrzeiten in eine Nachricht übernehmen. Beim ersten Ko
 
 ## Was gehört ins Abnahmeprotokoll?
 
-«Fehlermeldung erscheint» würde beiden Varianten genügen. Schreiben Sie auch auf, welche Taste als Nächstes erreichbar sein soll. In beiden Versuchen erhält kurz ein Hilfsfeld den Fokus. A entfernt das Feld wieder. B gibt den Fokus danach an die auslösende Kopiertaste zurück. Ein weiterer Tab führt dort direkt zur Endzeit.
+«Fehlermeldung erscheint» würde beiden Varianten genügen. Schreiben Sie auch auf, welche Taste als Nächstes erreichbar sein soll. Beim fehlgeschlagenen Kopierversuch erhält in beiden Varianten kurz ein Hilfsfeld den Fokus. A entfernt das Feld wieder. B gibt den Fokus danach an die auslösende Kopiertaste zurück. Ein weiterer Tab führt dort direkt zur Endzeit.
+
+## Wenn die Antwort erst nach dem nächsten Tab kommt
+
+Sie haben die Startzeit zum Kopieren ausgewählt und sind schon bei der Endzeit. Jetzt meldet der erste Versuch einen Fehler. Die Fehlermeldung gehört weiterhin zur Startzeit. Soll auch der Fokus dorthin zurückspringen?
+
+Öffnen Sie **Versuch C** in der [Offline-Übung (ZIP)](https://raw.githubusercontent.com/vayner0v/vayner0v/main/examples/kopieren-tastatur/kopiertest.zip). Wählen Sie «Zur auslösenden Taste». Drücken Sie Tab zur Startzeit und dann Enter. Die Meldung lautet «09:30 – Antwort steht aus (Simulation).» Sie haben beliebig viel Zeit. Erst beim Tab zur Endzeit löst die Übung den Fehler aus. Beobachten Sie den Fokusrahmen und drücken Sie noch einmal Tab. Wiederholen Sie den Ablauf mit «Zum zuletzt fokussierten Element».
+
+| Einstellung | Fokus nach «09:30 – Kopieren fehlgeschlagen» | Nächster Tab |
+| --- | --- | --- |
+| Zur auslösenden Taste | Startzeit kopieren | Endzeit kopieren |
+| Zum zuletzt fokussierten Element | Endzeit kopieren | Zum Ergebnis |
+
+**Abnahmekriterium:** Der Fehler nennt den angeforderten Wert 09:30. Wer während der Wartezeit zur Endzeit 11:15 gewechselt ist, kann dort weiterarbeiten. Prüfen Sie beide Beobachtungen getrennt. Der nächste Tab macht sichtbar, ob ein unnötiger Tastendruck hinzugekommen ist.
 
 Die Übung entstand aus der Prüfung der Kopiertasten im [Zeitstempel-Konverter von Vaynerov Technologies](https://vaynerov.com/de/tools/timestamp-converter). Die Tabelle gibt das Verhalten dieser Übungsdatei in Chrome 159 wieder. Die [Clipboard-Dokumentation von MDN](https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/writeText) erklärt, wann ein Schreibversuch abgelehnt werden kann. Die [Tastaturhinweise des W3C](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/#discernibleandpredictablekeyboardfocus) erläutern, warum der Fokus beim Entfernen eines Elements verloren gehen kann.
 
