@@ -25,6 +25,7 @@ Choose an exercise to open its instructions.
 
 ## 繁體中文
 
+- [點了下午場，為什麼勾選的是上午場？](session-labels-zh-hant/README.md) · 用雙語報名表比較點標籤、點方格和用鍵盤選取時的場次資料。
 - [從 PDF 抄採購編號，怎樣知道有沒有抄錯行？](gld-pdf-zh-hant/README.md) · 對照香港物流署同一頁的兩份文字，再用 Python 找出刻意抄錯的編號。
 - [2027 年香港農曆年有四天公眾假期，為甚麼日曆檔只有三項？](https://gist.github.com/vayner0v/36dbebc3abc2df9ce1bb8f558b3ccc39) · 用 Python 讀取香港 1823 的日曆，查出 2 月 7 日為何列作假期，以及 2 月 10 日為何沒有列入。也可[在瀏覽器輸入日期，找出漏標或多標的假期](https://vaynerov-hk-calendar-check.easy-luck-0377.chatgpt.site/)。
 - [2027 年最後一天可以預約嗎？](bangong-rili-zh-hant/README.md) · 用 Python 核對臺灣兩份政府辦公日曆，找出放假總數相同、日期卻錯一天的案例。

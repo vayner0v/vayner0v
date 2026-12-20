@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>點了下午場，哪一格被勾選？</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0 auto; max-width: 42rem; padding: 2rem 1rem; font: 1.05rem/1.65 system-ui, sans-serif; color: #192e45; background: #f8fafc; }
+  h1 { font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.3; }
+  fieldset { background: white; border: 1px solid #8596a8; padding: 1rem; margin: 1.5rem 0; }
+  legend, .heading { font-weight: 650; }
+  .choice { display: flex; align-items: center; gap: .65rem; }
+  .choice label { padding: .5rem 0; cursor: pointer; }
+  input[type=checkbox] { width: 1.3rem; height: 1.3rem; }
+  select, button { font: inherit; padding: .25rem .5rem; }
+  :focus-visible { outline: 3px solid #254f9c; outline-offset: 3px; }
+  output { display: block; padding: .5rem .75rem; font-family: ui-monospace, monospace; background: #e5edf7; }
+  footer { margin-top: 2rem; font-size: .9rem; }
+</style>
+<main>
+  <h1>點了下午場，哪一格被勾選？</h1>
+  <p>試試看：先選「重複編號」，再點「下午場」的文字。記下哪一格被勾選，以及下方出現的值。換成「獨立編號」後再試一次。</p>
+  <label class="heading" for="mode">標籤版本</label>
+  <select id="mode" aria-describedby="mode-help">
+    <option value="unique">獨立編號</option>
+    <option value="duplicate">重複編號（故意設錯）</option>
+  </select>
+  <small id="mode-help">切換版本會清除選擇。</small>
+  <form id="registration" autocomplete="off">
+    <fieldset>
+      <legend>想參加哪一場工作坊？（可複選）</legend>
+      <div class="choice">
+        <input type="checkbox" name="session" value="am" id="session-am">
+        <label for="session-am">上午場 <span lang="en">Morning</span></label>
+      </div>
+      <div class="choice">
+        <input type="checkbox" name="session" value="pm" id="session-pm">
+        <label for="session-pm">下午場 <span lang="en">Afternoon</span></label>
+      </div>
+    </fieldset>
+    <button type="button" id="clear">清除選擇</button>
+  </form>
+  <p class="heading" id="values-title">表單目前選取的值</p>
+  <output id="values" aria-labelledby="values-title" aria-live="polite">[]</output>
+  <p><code>am</code> 是上午場，<code>pm</code> 是下午場。空的方括號表示兩格都沒選。這份練習只在本機讀取表單。</p>
+  <noscript>請開啟 JavaScript 以切換版本並顯示表單的值。</noscript>
+</main>
+<footer>Edward Amirain 的 AI 助手為 Vaynerov Technologies 製作。</footer>
+<script>
+  const form = document.querySelector("#registration");
+  const mode = document.querySelector("#mode");
+  const afternoon = form.querySelector('input[value="pm"]');
+  const afternoonLabel = afternoon.nextElementSibling;
+  const output = document.querySelector("#values");
+
+  function showValues() {
+    output.value = JSON.stringify(new FormData(form).getAll("session"));
+  }
+
+  function clearChoices() {
+    form.reset();
+    showValues();
+  }
+
+  function setLabelVersion() {
+    afternoon.id = mode.value === "duplicate" ? "session-am" : "session-pm";
+    afternoonLabel.htmlFor = afternoon.id;
+    clearChoices();
+  }
+
+  mode.addEventListener("change", setLabelVersion);
+  form.addEventListener("change", showValues);
+  document.querySelector("#clear").addEventListener("click", clearChoices);
+  setLabelVersion();
+</script>
+</html>
