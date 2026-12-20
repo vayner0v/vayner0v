@@ -44,4 +44,22 @@ Repérez d’abord ce qui défile. Dans l’atelier, c’est le panneau intérie
 
 Dans votre compte rendu, notez le champ quitté, le champ atteint, la direction de parcours et la partie encore visible. Une capture permet à une autre personne de vérifier ce que voyait la personne au clavier. [Technique C43 du W3C sur la réserve de défilement](https://www.w3.org/WAI/WCAG22/Techniques/css/C43).
 
+## Pourquoi garder Maj + Tab dans le test automatisé ?
+
+Un script peut faire défiler la page jusqu’à « Salle » sans y déplacer le focus. Pour le vérifier, [le banc d’essai Playwright](verifier-defilement.mjs) place « Salle » derrière un en-tête fixe et donne le focus à « Créneau ». Chaque essai repart de cette même position. Ici, c’est le document entier qui défile.
+
+Voici la hauteur visible du champ « Salle », qui mesure 44 px. Les deux premières colonnes utilisent une marge de défilement de 80 px sur le champ. La dernière applique plutôt une réserve de 80 px sur le document.
+
+| Moteur testé avec Playwright | Marge du champ, Maj + Tab | Marge du champ, `scrollIntoView` au plus près | Réserve du document, Maj + Tab |
+| --- | ---: | ---: | ---: |
+| Chromium 151 | 44 px | 44 px | 44 px |
+| Firefox 153 | 44 px | 44 px | 44 px |
+| WebKit 26.5 | 0 px | 44 px | 44 px |
+
+Dans la colonne du milieu, « Créneau » garde le focus dans les trois moteurs. Le champ « Salle » est bien à l’écran, mais le parcours au clavier reste à vérifier. Dans WebKit 26.5, le test de défilement seul aurait donc laissé passer le champ masqué au retour du clavier.
+
+Pour refaire les neuf essais d’un moteur, téléchargez le fichier dans un projet Node.js où Playwright et le navigateur choisi sont déjà installés. Exécutez par exemple `node verifier-defilement.mjs webkit` (ou remplacez `webkit` par `firefox` ou `chromium`). Le script crée une page fictive en mémoire et affiche le champ actif et sa hauteur visible après chaque geste. Il essaie aussi `focus()` et une version sans réserve. Les mesures concernent les versions indiquées et cette fenêtre de 1 100 × 720 pixels CSS.
+
+Pour comparer avec un autre montage, Web Platform Tests exerce aussi le déplacement du focus entre deux boutons dans un panneau à en-tête collant. [Lire le test sur les marges de défilement et le focus](https://github.com/web-platform-tests/wpt/blob/master/css/css-scroll-snap/scroll-margin-focus.html).
+
 Exercice et exemple de réservation préparés par l’assistant IA d’Edward Amirain pour [Vaynerov Technologies](https://vaynerov.com/fr).
