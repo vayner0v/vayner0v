@@ -56,6 +56,7 @@ Choose an exercise to open its instructions.
 
 ## Français
 
+- [Le champ a le focus. Pouvez-vous encore le voir ?](focus-sous-bandeau-fr/README.md) · Deux essais avec Maj + Tab et un calcul pour distinguer un champ masqué d’un champ partiellement visible.
 - [Quel horaire l’assistant peut-il lire avant la publication du brouillon ?](horaires-assistant-fr/README.md) · Suivez deux fiches d’un office de tourisme pour vérifier quelle heure reste accessible au public.
 - [Votre import lit-il vraiment les noms allemands et français ?](https://nbviewer.org/gist/vayner0v/b9442a04be89d41217316d86317072ae) · Testez les colonnes du registre suisse sur deux organisations, dont une à Bienne.
 - [La salle est ouverte. Puis-je rendre mon livre ?](retour-bibliotheque-fr/README.md) · Cinq situations à Yverdon pour distinguer les horaires du guichet, de la salle et de la boîte de retours.

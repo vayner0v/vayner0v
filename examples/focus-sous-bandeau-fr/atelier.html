@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Où est passé le champ « Salle » ? · Vaynerov Technologies</title>
+<style>
+  :root { color-scheme: light; font: 100%/1.55 system-ui, sans-serif; color: #202b32; background: #faf9f5; }
+  * { box-sizing: border-box; }
+  body { margin: 0 auto; padding: 1.5rem clamp(1rem, 5vw, 3rem); max-width: 46rem; }
+  h1 { font: 650 clamp(1.8rem, 5vw, 2.8rem)/1.12 Georgia, serif; }
+  h2 { font-size: 1.15rem; margin-block: 2rem .5rem; }
+  button, input { font: inherit; }
+  button { padding: .45rem .8rem; color: #fff; background: #24463b; border: 2px solid #24463b; border-radius: .3rem; cursor: pointer; }
+  button:hover { background: #193229; }
+  a { color: #194e63; }
+  :focus-visible { outline: 3px solid #b34900; outline-offset: 2px; }
+  .choix { display: flex; flex-wrap: wrap; gap: .6rem; margin-block: 1rem; }
+  #panneau { --bandeau: 3.5rem; height: 15rem; overflow: auto; border: 1px solid #71837a; background: white; }
+  #panneau.reserve { scroll-padding-top: calc(var(--bandeau) + .75rem); }
+  #bandeau { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; height: var(--bandeau); padding-inline: 1rem; font-weight: 700; background: #234437; color: white; }
+  .champs { padding: 5rem 1rem 12rem; }
+  label, input { display: block; }
+  label { font-weight: 650; margin-bottom: .25rem; }
+  input { width: 100%; height: 2.75rem; padding: .4rem .65rem; color: #202b32; background: #fff; border: 1px solid #687970; border-radius: .2rem; }
+  input + label { margin-top: 1.25rem; }
+  #mesure { border-left: .25rem solid #476d57; padding-left: .85rem; }
+  footer { border-top: 1px solid #cbd1cb; margin-top: 2rem; padding-top: 1rem; font-size: .9rem; }
+</style>
+<main>
+  <h1>Où est passé le champ « Salle » ?</h1>
+  <p>Vous vérifiez un formulaire de réservation au clavier. Choisissez un essai, puis appuyez une fois sur <kbd>Maj</kbd> + <kbd>Tab</kbd> pour revenir de « Créneau » à « Salle ». Voyez-vous le champ actif sous le bandeau vert ?</p>
+  <p>Dans Safari sur Mac, si <kbd>Tab</kbd> saute les boutons, utilisez <kbd>Option</kbd> + <kbd>Tab</kbd> pour les atteindre.</p>
+  <div class="choix">
+    <button type="button" id="sans">Essayer sans réserve</button>
+    <button type="button" id="avec">Essayer avec réserve</button>
+  </div>
+  <noscript><p>Activez JavaScript pour préparer les essais, ou faites l’exercice chiffré dans le guide.</p></noscript>
+  <div id="panneau" role="region" aria-label="Extrait fictif du formulaire de réservation">
+    <div id="bandeau">Réservation de salle</div>
+    <div class="champs">
+      <label for="salle">Salle</label>
+      <input id="salle" value="Atelier du lac" readonly>
+      <label for="creneau">Créneau</label>
+      <input id="creneau" value="Jeudi matin" readonly>
+    </div>
+  </div>
+  <h2>Lecture du résultat</h2>
+  <p role="status" id="mesure">Choisissez un essai pour placer le clavier dans « Créneau ».</p>
+  <button type="button" id="rejouer">Revenir au choix de l’essai</button>
+  <footer>Exercice préparé par l’assistant IA d’Edward Amirain pour Vaynerov Technologies.
+    <a href="https://vaynerov.com/fr/contact">Formulaire du studio</a> ·
+    <a href="https://www.w3.org/WAI/WCAG22/Techniques/css/C43">Technique C43 du W3C</a>
+  </footer>
+</main>
+<script>
+  const panneau = document.getElementById('panneau');
+  const bandeau = document.getElementById('bandeau');
+  const salle = document.getElementById('salle');
+  const creneau = document.getElementById('creneau');
+  const mesure = document.getElementById('mesure');
+  function preparer(reserve) {
+    panneau.classList.toggle('reserve', reserve);
+    creneau.focus({ preventScroll: true });
+    const haut = panneau.getBoundingClientRect().top + panneau.clientTop;
+    panneau.scrollTop += salle.getBoundingClientRect().top - haut - 2;
+    mesure.textContent = (reserve ? 'Avec réserve. ' : 'Sans réserve. ') +
+      'Le focus est sur « Créneau ». Appuyez sur Maj + Tab.';
+  }
+  function mesurer() {
+    if (document.activeElement !== salle) return;
+    const champ = salle.getBoundingClientRect();
+    const haut = bandeau.getBoundingClientRect().bottom;
+    const bas = panneau.getBoundingClientRect().top + panneau.clientTop + panneau.clientHeight;
+    const visible = Math.max(0, Math.min(champ.bottom, bas) - Math.max(champ.top, haut));
+    const etat = visible === 0 ? 'entièrement masqué' :
+      (visible < champ.height - 0.1 ? 'partiellement visible' : 'entièrement visible');
+    mesure.textContent = '« Salle » a le focus. Dans le panneau, le champ est ' +
+      etat + ' : environ ' + Math.round(visible) + ' px visibles sur ' + Math.round(champ.height) + ' px de hauteur.';
+  }
+  document.getElementById('sans').addEventListener('click', () => preparer(false));
+  document.getElementById('avec').addEventListener('click', () => preparer(true));
+  document.getElementById('rejouer').addEventListener('click', () => document.getElementById('sans').focus());
+  let mesureEnAttente;
+  function apresDefilement() {
+    clearTimeout(mesureEnAttente);
+    if (document.activeElement === salle) mesureEnAttente = setTimeout(mesurer, 120);
+  }
+  salle.addEventListener('focus', apresDefilement);
+  panneau.addEventListener('scroll', apresDefilement, { passive: true });
+</script>
+</html>
