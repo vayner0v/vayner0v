@@ -4,7 +4,9 @@
 
 日本語でチャットを使うとき、変換候補を選ぶために押した Enter で、書きかけの文章が相手に届いたら困ります。この実習では、架空のチャット欄で「変換を確定する」「確定した文を送る」を順に試します。試すのは、入力中の人が意図したタイミングでフォームの送信処理が動くかどうかです。
 
-**[実習ファイルをダウンロード（ZIP）](https://raw.githubusercontent.com/vayner0v/vayner0v/main/examples/ime-submit-ja/ime-form-18da270.zip)**。ZIP を展開し、中の `ime-form.html` をブラウザーで開いてください。入力欄と「フォームの送信回数」が表示されたら、準備完了です。インストールは不要です。入力内容が外部に送信されることはありません。
+**[ブラウザーで実習を試す](https://vaynerov-button-name-ja.easy-luck-0377.chatgpt.site/ime/)**。普段使っている日本語入力で試してください。入力欄の下に「フォームの送信回数」が表示されます。
+
+オフラインで試すには、[実習ファイルをダウンロード（ZIP）](https://raw.githubusercontent.com/vayner0v/vayner0v/main/examples/ime-submit-ja/ime-form-18da270.zip)して展開し、中の `ime-form.html` をブラウザーで開いてください。インストールは不要です。入力内容が外部に送信されることはありません。
 
 ZIP には初公開版（`18da270`）の HTML ファイルが 1 つ入っています。[HTML のソースを見る](https://github.com/vayner0v/vayner0v/blob/main/examples/ime-submit-ja/ime-form.html)
 
