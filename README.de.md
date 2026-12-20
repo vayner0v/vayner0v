@@ -10,6 +10,27 @@ Auf Platte 9 im Browserspiel Stillpoint können Sie Akkorde mit einzelnen Tasten
 
 [Übungen auf Deutsch](examples/README.md#deutsch)
 
+## Was kann die Agentur in der Offerte belegen?
+
+Eine Agentur beauftragt das Studio im eigenen Namen mit einer App für einen Kunden. In der Projektakte liegen bisher der Kontobeleg der Agentur und die öffentliche Modellbeschreibung des Studios. Die Projektleiterin soll diese Passage in der Offerte freigeben.
+
+> Die Cloud-Konten laufen auf unsere Agentur. Sobald das Studio uns das Repository überträgt, hat unser Kunde sämtliche Rechte am Quellcode.
+
+Streichen Sie die Schlussfolgerung, für die ein Beleg fehlt. Schreiben Sie dann zwei Fassungen für die Projektakte, eine für «Private Label» und eine für «Partnership Build». Die Angaben zu beiden Modellen finden Sie in der Tabelle [«Wem was gehört»](https://vaynerov.com/de/private-label#pl-ledger-title).
+
+<details>
+<summary>Zwei mögliche Korrekturen</summary>
+
+**Private Label.** «Die Cloud-Konten laufen auf unsere Agentur. Laut Modellbeschreibung stehen Code und geistiges Eigentum unserer Agentur als Auftraggeberin zu.»
+
+**Partnership Build.** «Die Cloud-Konten laufen auf unsere Agentur. Für die Rechte am Code ist der Partnerschaftsvertrag massgebend. Die betreffende Klausel fehlt in unserer Projektakte.»
+
+Welche Rechte die Agentur ihrem Kunden einräumt, bleibt in beiden Fassungen offen. Selbst wenn das Studio beim [Ausstieg](https://vaynerov.com/de/private-label#exit) ein ausnahmsweise von ihm eröffnetes Repository an die Agentur überträgt, belegt das zunächst nur die Übergabe an die Agentur. Für die Zusage an den Kunden braucht es die projektspezifischen Vereinbarungen.
+
+</details>
+
+Fiktives Beispiel von Edward Amirains KI-Assistenten für Vaynerov Technologies. Mehr dazu im Studioartikel [«Was kann Ihnen eine Website nicht zeigen?»](https://vaynerov.com/de/artikel/check-a-builders-own-website#what-a-website-cant-show).
+
 ## Eine Adresse ändert sich. In welcher Woche zählt die Sendung?
 
 Stellen Sie sich vor, Sie nehmen die neue Versandsoftware eines Depots in Zürich ab. Der Wochenbericht zählt jede Sendung einmal, und zwar in der Woche ihrer ersten Buchung. Mit einem einzigen erfundenen Auftrag können Disposition und Buchhaltung gemeinsam prüfen, ob das auch nach einer Korrektur stimmt.
