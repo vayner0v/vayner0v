@@ -55,6 +55,7 @@ Choose an exercise to open its instructions.
 
 ## Français
 
+- [Quel horaire l’assistant peut-il lire avant la publication du brouillon ?](horaires-assistant-fr/README.md) · Suivez deux fiches d’un office de tourisme pour vérifier quelle heure reste accessible au public.
 - [Votre import lit-il vraiment les noms allemands et français ?](https://nbviewer.org/gist/vayner0v/b9442a04be89d41217316d86317072ae) · Testez les colonnes du registre suisse sur deux organisations, dont une à Bienne.
 - [La salle est ouverte. Puis-je rendre mon livre ?](retour-bibliotheque-fr/README.md) · Cinq situations à Yverdon pour distinguer les horaires du guichet, de la salle et de la boîte de retours.
 - [Le lien de la FAQ ouvre-t-il la bonne réponse ?](lien-reponse-faq/README.md) · Ouvrez deux liens dans des onglets neufs pour voir lequel affiche le lieu et l’heure du retrait d’un dossard.
