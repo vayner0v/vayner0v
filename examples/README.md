@@ -95,6 +95,7 @@ Choose an exercise to open its instructions.
 
 ## Italiano
 
+- [L’autobus torna in piazza. Quale passaggio ha 150 secondi di ritardo?](due-passaggi-gtfs-it/README.md) · Applica un aggiornamento GTFS a una corsa circolare, prima su carta e poi con SQLite.
 - [Su quali scacchiere può atterrare il cavallo?](cavallo-4d-it/README.md) · Disegna le 25 scacchiere di Tesseract e prova a prevedere dove finisce un salto dal centro.
 - [La NE1 è scomparsa. Quale corsa cerco per Tesserete?](corse-notturne-lugano-it/README.md) · Prova due notti e due destinazioni per verificare i vecchi preferiti dopo il cambio d’orario di Lugano.
 - [A Ginevra IV o VI? Segui la riga del catalogo](visp-1855-it/README.md) · Confronta le intensità riportate in italiano e in francese con le righe di Ginevra e Zurigo nel catalogo sismico svizzero.
