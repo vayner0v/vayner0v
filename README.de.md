@@ -8,6 +8,8 @@ Für das Auktionshaus White Knight Auction haben wir eine Auktionsplattform entw
 
 Auf Platte 9 im Browserspiel Stillpoint können Sie Akkorde mit einzelnen Tastendrücken spielen. [Platte 9 mit der Tastatur ausprobieren](press/stillpoint/README.de.md)
 
+[Übungen auf Deutsch](examples/README.md#deutsch)
+
 ## Eine Adresse ändert sich. In welcher Woche zählt die Sendung?
 
 Stellen Sie sich vor, Sie nehmen die neue Versandsoftware eines Depots in Zürich ab. Der Wochenbericht zählt jede Sendung einmal, und zwar in der Woche ihrer ersten Buchung. Mit einem einzigen erfundenen Auftrag können Disposition und Buchhaltung gemeinsam prüfen, ob das auch nach einer Korrektur stimmt.

@@ -2,6 +2,8 @@
 
 Edward Amirain ha fondato Vaynerov Technologies nel gennaio 2024. Lo studio progetta app e piattaforme web che i clienti pubblicano con il proprio marchio e gestiscono da account di loro proprietà. White Knight Auction, per esempio, usa il lavoro dello studio dal catalogo delle opere fino alla console con cui il banditore conduce la vendita. [Il fondatore e lo studio](https://vaynerov.com/about#founder) · [Il racconto della casa d’aste](https://whiteknightauction.com/about)
 
+[Esercizi in italiano](examples/README.md#italiano)
+
 ## Si libera un posto. Chi riceve l’avviso?
 
 Se gestisci le iscrizioni per un’associazione, prova a fare questa domanda a chi prepara il sito e a chi risponde al telefono. Per una persona in lista d’attesa fa una bella differenza sapere se il posto è riservato a lei o se lo stesso avviso è arrivato a tutti.

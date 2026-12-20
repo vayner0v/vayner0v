@@ -4,6 +4,8 @@
 
 Soy Edward Amirain, ingeniero de software. Fundé Vaynerov Technologies en enero de 2024. Desarrollamos aplicaciones web y móviles y herramientas de IA aplicada. Si tu agencia se encarga del diseño y el cliente necesita conectar su web con los sistemas que ya usa, la [guía para agencias](https://vaynerov.com/es/servicios/engineering-partners) explica qué conviene acordar antes de empezar. [Sobre el estudio y su fundador](https://vaynerov.com/es/sobre-nosotros#founder)
 
+[Ejercicios en español](examples/README.md#español)
+
 ## Una pregunta antes de pedir presupuesto
 
 Imagina que una tienda envía un pedido en dos paquetes. El primero llega al cliente y el segundo vuelve al almacén. ¿Qué debe aparecer en la cuenta del comprador cuando abre ese pedido? ¿Qué necesita ver la persona que atiende su llamada?

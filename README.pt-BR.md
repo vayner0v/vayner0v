@@ -4,6 +4,8 @@ Fundei a [Vaynerov Technologies](https://vaynerov.com/pt/sobre-nos) em janeiro d
 
 [Conheça um projeto do estúdio](https://vaynerov.com/pt/projetos/white-knight-auction) · [Converse com a gente sobre seu projeto](https://vaynerov.com/pt/contato)
 
+[Exercícios em português](examples/README.md#português)
+
 ## Três pedidos, três CNPJs. Dá para aprovar a migração?
 
 Você está conferindo a troca do sistema de compras. A importação terminou sem erros. Os três pedidos chegaram, os três CNPJs também, e os dígitos verificadores conferem. O sistema novo mostra os pedidos em outra ordem.

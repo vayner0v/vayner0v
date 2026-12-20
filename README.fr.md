@@ -2,6 +2,8 @@
 
 J’ai fondé Vaynerov Technologies en janvier 2024. Nous concevons des applications web et mobiles. Nous travaillons aussi en marque blanche pour des agences qui souhaitent livrer un logiciel sous leur propre nom. Le client garde la main sur les comptes qui hébergent son produit. [Le studio et son fondateur](https://vaynerov.com/fr/a-propos) · [Le travail en marque blanche](https://vaynerov.com/fr/private-label)
 
+[Catalogue des exercices en français](examples/README.md#français)
+
 ## À quel moment une enchère compte-t-elle ?
 
 Vaynerov Technologies a conçu et exploite la plateforme de White Knight Auction. Pour certaines ventes, le clerc doit accepter les enchères que les internautes placent en direct. Sur une copie de test, faites un essai à deux. Une personne place une enchère, l’autre attend avant de l’accepter. Regardez ensemble la liste des enchères acceptées avant le clic du clerc, puis juste après. La nouvelle enchère doit y apparaître seulement après son accord. [Étude de cas en français, avec le fonctionnement de la console du clerc](https://vaynerov.com/fr/realisations/white-knight-auction) · [Le rôle du studio selon la maison de ventes (en anglais)](https://whiteknightauction.com/about)
@@ -39,7 +41,7 @@ Exemple rédigé par l’assistant IA d’Edward Amirain pour Vaynerov Technolog
 
 - **Envoyer un lien vers la bonne réponse.** Ouvrez deux liens comme le ferait la personne qui reçoit votre message. Dans quelle version de la FAQ peut-elle lire le lieu et l’heure du retrait des dossards ? [Essai hors ligne pour les équipes d’assistance](examples/lien-reponse-faq/README.md)
 - **Comparer les offres en francs.** Faites varier la durée du contrat et le prix du dernier export. Le classeur montre comment ces deux hypothèses peuvent changer le choix du prestataire. Les prix sont fictifs. [Exercice et classeur Excel](examples/offres-logiciel-fr-ch/README.md)
-- **Vérifier un export cartographique.** Deux fichiers affichent le même écart après arrondi. L’un respecte la tolérance de l’exercice, l’autre la dépasse. Le jeu d’essai utilise trois points de référence de swisstopo et des écarts ajoutés pour la démonstration. [Exercice en français et en allemand, avec script de vérification](examples/swiss-grid-checks/handover.md)
+- **Vérifier un export cartographique.** Deux fichiers affichent le même écart après arrondi. L’un respecte la tolérance de l’exercice, l’autre la dépasse. Le jeu d’essai utilise trois points de référence de swisstopo et des écarts ajoutés pour la démonstration. [Exercice en français et en allemand, avec script de vérification](examples/swiss-grid-checks/handover.md#français)
 - **Tester une livraison avant son ouverture au public.** Dans cet exemple, un projecteur rendu peut être réservé avant que la bénévole ait contrôlé le matériel. La fiche montre comment consigner cet écart et préparer le prochain essai. La seconde page est à remplir pour votre propre projet. [Télécharger la fiche Word modifiable](https://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/fiche-de-test-fr-ch.docx)
 
 Pour suivre le journal du studio en anglais, ajoutez [son flux RSS](https://vaynerov.com/articles/rss.xml) à votre lecteur. Les dix articles les plus récents y figurent en entier.

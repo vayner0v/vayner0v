@@ -4,6 +4,8 @@
 
 我是 Edward Amirain，软件工程师。2024 年 1 月，我创办了 Vaynerov Technologies。我们为客户开发移动应用、网页平台和 AI 产品。软件以客户自己的品牌上线，云服务账号由客户持有。[工作室与创始人介绍（英文）](https://vaynerov.com/about#founder)
 
+[简体中文练习目录](examples/README.md#简体中文)
+
 ## 看一个实际项目
 
 White Knight Auction 的竞拍者可以从图录进入在线竞拍厅，在浏览器里出价。拍卖师和记录员看到的是同一场拍卖的数据。我们为这家拍卖行设计、开发并运营这套平台。[项目案例（英文）](https://vaynerov.com/work/white-knight-auction) · [拍卖行对开发团队的介绍（英文）](https://whiteknightauction.com/about)
