@@ -12,6 +12,25 @@ Imagina que una tienda envía un pedido en dos paquetes. El primero llega al cli
 
 Para comprobar que el sistema muestra bien el pedido, ábrelo en ambas pantallas. El comprador debería distinguir qué artículo llegó y cuál sigue pendiente. Atención al cliente debería ver además qué paquete volvió al almacén para poder localizarlo. Si vas a pedir presupuesto para algo parecido, lleva un pedido ficticio y anota lo que cada persona debe poder comprobar. Puedes [contarnos ese caso en español](https://vaynerov.com/es/contacto).
 
+## ¿Se puede acortar el título de la pestaña sin cambiar el titular?
+
+Abre el anuncio de lanzamiento de Vaynerov en español. La pestaña del navegador empieza por «Ya en línea». El titular de la página empieza por «El sitio ya está en línea». ¿Qué versión ofrece la página a las redes sociales? [Anuncio en español](https://vaynerov.com/es/articulos/the-site-is-live) · [El mismo anuncio en inglés](https://vaynerov.com/articles/the-site-is-live)
+
+Si el enlace en inglés vuelve a mostrar el texto en español, abre el selector «ES» de la cabecera y elige «English».
+
+En el código fuente de cada página, busca `<title>` para la pestaña, `<h1` para el titular y `property="og:title"` para el título que el sitio propone al compartir el enlace. El 21 de diciembre de 2026 contamos los puntos de código Unicode de cada texto, incluidos los espacios.
+
+| Versión | Pestaña (`title`) | Titular (`h1`) | Al compartir (`og:title`) |
+| --- | ---: | ---: | ---: |
+| Español | 59 | 73 | 73 |
+| Inglés | 64 | 64 | 64 |
+
+En español, el titular y el título para compartir coinciden palabra por palabra. En inglés coinciden los tres. La página de resultados de Google puede mostrar otro título. [Cómo elige Google los títulos de sus resultados](https://developers.google.com/search/docs/appearance/title-link?hl=es)
+
+**Prueba para una demostración del gestor de contenidos.** En una copia de prueba, anota los seis textos y pide que cambien el título de la pestaña española a «Precios del estudio». Guarda y vuelve a abrir ambas páginas. La prueba pasa si la pestaña española muestra el nuevo texto y los otros cinco conservan exactamente sus palabras.
+
+Comprobación y ejercicio del asistente de IA de Edward Amirain para Vaynerov Technologies. El estudio explica por qué separó estos campos en seis idiomas. [Artículo de ingeniería de Vaynerov](https://vaynerov.com/es/articulos/seventy-characters-six-languages)
+
 ## Trabajo que puedes explorar
 
 - **Antes de recibir un sistema de cotizaciones.** Compara tres versiones de la misma oferta. A mediodía dos de ellas coinciden. [La prueba del último segundo en Bogotá](worksheets/cotizacion-vigente-es.md) revela cuál respeta todo el plazo prometido al cliente.
