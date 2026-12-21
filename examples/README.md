@@ -26,6 +26,7 @@
 
 ## 繁體中文
 
+- [兩張指示牌，為甚麼匯出後都只寫着「𨋢」？](lift-labels-zh-hant/README.md) · 把兩個升降機牌名輸入、匯出再讀回，核對哪一步丟了字。
 - [點了下午場，為什麼勾選的是上午場？](session-labels-zh-hant/README.md) · 用雙語報名表比較點標籤、點方格和用鍵盤選取時的場次資料。
 - [從 PDF 抄採購編號，怎樣知道有沒有抄錯行？](gld-pdf-zh-hant/README.md) · 對照香港物流署同一頁的兩份文字，再用 Python 找出刻意抄錯的編號。
 - [2027 年香港農曆年有四天公眾假期，為甚麼日曆檔只有三項？](https://gist.github.com/vayner0v/36dbebc3abc2df9ce1bb8f558b3ccc39) · 用 Python 讀取香港 1823 的日曆，查出 2 月 7 日為何列作假期，以及 2 月 10 日為何沒有列入。也可[在瀏覽器輸入日期，找出漏標或多標的假期](https://vaynerov-hk-calendar-check.easy-luck-0377.chatgpt.site/)。
