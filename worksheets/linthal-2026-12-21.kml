@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Linthal · 3 Punkte / 3 points</name>
+    <description>Edward Amirain, Vaynerov Technologies · Swiss Seismological Service at ETH Zurich (SED) · Federal Office of Transport / SBB Infrastructure · data.sbb.ch · opentransportdata.swiss · ©swisstopo · 2026-12-21T12:03:20.049326+00:00</description>
+    <Style id="locality-line">
+      <LineStyle>
+        <color>ff0065ad</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="station-line">
+      <LineStyle>
+        <color>ff97376c</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Placemark id="epicentre">
+      <name>Epizentrum / Épicentre</name>
+      <description>Auswertung / Révision 2018-01-22
+Swiss Seismological Service at ETH Zurich (SED)
+https://eida.ethz.ch/fdsnws/event/1/query?eventid=smi%3Ach.ethz.sed%2Fsc3a%2F2017epaqsp&amp;format=xml</description>
+      <ExtendedData>
+        <Data name="source">
+          <value>https://eida.ethz.ch/fdsnws/event/1/query?eventid=smi%3Ach.ethz.sed%2Fsc3a%2F2017epaqsp&amp;format=xml</value>
+        </Data>
+        <Data name="credit">
+          <value>Swiss Seismological Service at ETH Zurich (SED)</value>
+        </Data>
+        <Data name="origin_id">
+          <value>smi:ch.ethz.sed/sc3a/origin/NLL.20180122172800.718443.96132</value>
+        </Data>
+        <Data name="origin_created">
+          <value>2018-01-22T17:29:02.102335Z</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>8.925293642,46.90669014</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="locality">
+      <name>Ortsname / Nom de localité</name>
+      <description>©swisstopo
+https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&amp;searchText=Linthal&amp;origins=gazetteer&amp;limit=3&amp;lang=de&amp;sr=4326</description>
+      <ExtendedData>
+        <Data name="source">
+          <value>https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&amp;searchText=Linthal&amp;origins=gazetteer&amp;limit=3&amp;lang=de&amp;sr=4326</value>
+        </Data>
+        <Data name="credit">
+          <value>©swisstopo</value>
+        </Data>
+        <Data name="record_id">
+          <value>303652</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>8.9968900680542,46.919437408447266</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="station">
+      <name>Bahnhof / Gare</name>
+      <description>Gültig ab / Valable dès 2021-04-01
+Federal Office of Transport / SBB Infrastructure · data.sbb.ch · opentransportdata.swiss · ©swisstopo
+https://data.sbb.ch/api/explore/v2.1/catalog/datasets/dienststellen-gemass-opentransportdataswiss/records?where=number%3D8503239&amp;select=number%2Cdesignationofficial%2Cmeansoftransport%2Cgeopos%2Cvalidfrom&amp;limit=2</description>
+      <ExtendedData>
+        <Data name="source">
+          <value>https://data.sbb.ch/api/explore/v2.1/catalog/datasets/dienststellen-gemass-opentransportdataswiss/records?where=number%3D8503239&amp;select=number%2Cdesignationofficial%2Cmeansoftransport%2Cgeopos%2Cvalidfrom&amp;limit=2</value>
+        </Data>
+        <Data name="credit">
+          <value>Federal Office of Transport / SBB Infrastructure · data.sbb.ch · opentransportdata.swiss · ©swisstopo</value>
+        </Data>
+        <Data name="record_id">
+          <value>8503239</value>
+        </Data>
+        <Data name="valid_from">
+          <value>2021-04-01</value>
+        </Data>
+      </ExtendedData>
+      <Point>
+        <coordinates>8.99779486958079,46.92556359068011</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark id="to-locality">
+      <name>Epizentrum / Épicentre → Ortsname / Nom de localité</name>
+      <description>5.620 km · Luftlinie / distance à vol d’oiseau
+Swiss Seismological Service at ETH Zurich (SED) · ©swisstopo</description>
+      <styleUrl>#locality-line</styleUrl>
+      <ExtendedData>
+        <Data name="distance_km">
+          <value>5.62</value>
+        </Data>
+        <Data name="method">
+          <value>Great-circle distance on a sphere</value>
+        </Data>
+        <Data name="radius_km">
+          <value>6371.0088</value>
+        </Data>
+        <Data name="author">
+          <value>Edward Amirain, Vaynerov Technologies</value>
+        </Data>
+        <Data name="credit">
+          <value>Swiss Seismological Service at ETH Zurich (SED) · ©swisstopo</value>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <coordinates>8.925293642,46.90669014 8.9968900680542,46.919437408447266</coordinates>
+      </LineString>
+    </Placemark>
+    <Placemark id="to-station">
+      <name>Epizentrum / Épicentre → Bahnhof / Gare</name>
+      <description>5.893 km · Luftlinie / distance à vol d’oiseau
+Swiss Seismological Service at ETH Zurich (SED) · Federal Office of Transport / SBB Infrastructure · data.sbb.ch · opentransportdata.swiss · ©swisstopo</description>
+      <styleUrl>#station-line</styleUrl>
+      <ExtendedData>
+        <Data name="distance_km">
+          <value>5.893</value>
+        </Data>
+        <Data name="method">
+          <value>Great-circle distance on a sphere</value>
+        </Data>
+        <Data name="radius_km">
+          <value>6371.0088</value>
+        </Data>
+        <Data name="author">
+          <value>Edward Amirain, Vaynerov Technologies</value>
+        </Data>
+        <Data name="credit">
+          <value>Swiss Seismological Service at ETH Zurich (SED) · Federal Office of Transport / SBB Infrastructure · data.sbb.ch · opentransportdata.swiss · ©swisstopo</value>
+        </Data>
+      </ExtendedData>
+      <LineString>
+        <coordinates>8.925293642,46.90669014 8.99779486958079,46.92556359068011</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>
