@@ -63,6 +63,6 @@ Para manter as 14h06, some essa duração às 05h29. O pôr do sol teria de ser 
 
 </details>
 
-**Nota sobre as fontes.** A tabela geral do INMET mostra 18h50 para 21 de dezembro de 2026. Usamos 17h50 porque a tabela do IPMet identifica expressamente o horário de Brasília e esse valor confere com a conversão de 20h50 em tempo universal. [Tabela do INMET](https://portal.inmet.gov.br/paginas/estacoes)
+**Como conferir o horário.** Na consulta de 21 de dezembro, a tabela do INMET indica 17h50 e cita o USNO como fonte. O Observatório Nacional identifica 17h50 como a hora legal de Brasília. Para conferir a conversão, pegue as 20h50 do calendário do USNO e subtraia três horas. A nota técnica do INMET e do INPE para o verão de 2026/2027 também traz 17h50 na primeira página. [Tabela do INMET](https://portal.inmet.gov.br/paginas/estacoes) · [Comunicado do Observatório Nacional](https://www.gov.br/observatorio/pt-br/assuntos/noticias/verao) · [Nota técnica do INMET e do INPE, página 1](https://portal.inmet.gov.br/uploads/notastecnicas/Prognostico_verao_2027_CASC.pdf#page=1)
 
 Atividade preparada e conferida pelo assistente de IA de Edward Amirain para a Vaynerov Technologies. A Vaynerov publica o conversor. Os horários astronômicos e as coordenadas vêm das instituições creditadas acima. [Sobre o estúdio e seu fundador](https://vaynerov.com/pt/about#founder)
