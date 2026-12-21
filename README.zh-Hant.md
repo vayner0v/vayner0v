@@ -39,6 +39,32 @@
 
 不能。對方可能在改版前就用手機打開了舊表單。可以給每場導覽一個固定的場次編號，讓新版表單直接送出這個編號。至於只記下選項順序的答案，得先確認對方用的是哪一版，再查那一版的第一項是哪一場。資料不足時，先把這筆報名列為待確認，核對過再寄通知。
 
+## 開始打字前，訪客怎麼知道是 AI 在回覆？
+
+假設你要替公司驗收網站客服。廠商交來一張截圖，輸入框下方寫著「由 AI 回覆。對話會儲存。」你可以從截圖確認提示的位置。要知道直接跳到輸入框的訪客能取得哪些資訊，還得再查一項。
+
+可以用工作室的英文定價頁練習。打開「Ask the studio」，讓輸入框保持空白。2026 年 12 月 21 日測試時，在寬 390 和 1280 CSS 像素的 Chrome 視窗中，輸入框和提示都完整出現在畫面上。提示說明回覆由 AI 生成，並會儲存對話，方便下次接續。[工作室定價頁](https://vaynerov.com/pricing) · [工作室的五項網站檢查（英文）](https://vaynerov.com/articles/check-a-builders-own-website)
+
+接著在 Chrome 開發人員工具的「Accessibility」面板選取輸入框，查看「Name」和「Description」。當天測到的名稱是「Ask about the studio…」，描述欄沒有值。提示文字在無障礙樹中另成一項。這次測試記錄的是瀏覽器提供的資訊。實際朗讀的內容仍要用讀屏軟體操作確認。
+
+<details>
+<summary>給開發者的小實驗，把提示連到輸入框</summary>
+
+把下方程式碼以 UTF-8 存成 `chat.html`，用瀏覽器開啟。在「Accessibility」面板中，輸入框的名稱應是「你的問題」，描述應是「由 AI 回覆。對話會儲存。」刪除 `aria-describedby="notice"` 後重新載入，再比較一次畫面和描述欄。畫面上仍有同一句提示，描述欄會變空。這個例子可以離線操作。[W3C 的欄位描述範例](https://www.w3.org/WAI/WCAG22/Techniques/aria/ARIA1)
+
+```html
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<title>客服輸入框測試</title>
+<label for="question">你的問題</label>
+<input id="question" aria-describedby="notice">
+<p id="notice">由 AI 回覆。對話會儲存。</p>
+</html>
+```
+
+</details>
+
 ## 試試工作室的繁體中文工具
 
 - [取貨門市的庫存](https://vaynerov-pickup-stock-zh.easy-luck-0377.chatgpt.site/)　從台中切到台北，再切回台中。讓第一筆查詢最後才回覆，看看畫面顯示的是哪一次的庫存。
