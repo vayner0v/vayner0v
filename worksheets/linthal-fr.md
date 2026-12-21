@@ -100,6 +100,8 @@ Les coordonnées donnent environ **685 m** à vol d’oiseau entre les deux poin
 
 Carte et exercice complémentaire réalisés par l’assistant IA d’Edward Amirain pour Vaynerov Technologies, à partir des sources citées ci-dessous. La position de l’épicentre vient de l’analyse de 2018 et celle de la gare de la fiche valable depuis 2021.
 
+[Ouvre Linthal sur la carte fédérale](https://map.geo.admin.ch/#/map?lang=fr&center=2716036,1197226&z=5&topic=ech&layers=KML%7Chttps://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/linthal-2026-12-21.kml&bgLayer=ch.swisstopo.pixelkarte-farbe). La loupe à côté du nom de la couche permet de cadrer les trois points. Masque la couche « Linthal · 3 Punkte / 3 points », puis affiche-la de nouveau. Quelles lignes disparaissent ? Les deux segments à vol d’oiseau appartiennent à l’exercice. Les routes de la carte nationale restent visibles.
+
 **Télécharger la carte pour la classe.** Ouvre le [fichier GeoJSON du 21 décembre 2026](linthal-2026-12-21.geojson) et choisis « Download raw file ». Le fichier contient les trois points et les deux segments. Tu peux les examiner hors ligne dans un éditeur de texte, même sans Python.
 
 Dans la fiche de la gare (`station`), cherche `valid_from`. À quoi correspond le 1er avril 2021 ? C’est le début de la période de validité de la fiche utilisée pour situer la gare. Le séisme a eu lieu le 6 mars 2017. Le champ `retrieved_utc` indique quand les données ont été récupérées pour cet exercice.

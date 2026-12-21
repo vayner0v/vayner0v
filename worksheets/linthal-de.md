@@ -100,6 +100,8 @@ Aus den Koordinaten ergeben sich rund **685 m** Luftlinie. Vom Epizentrum aus is
 
 Karte und Zusatzaufgabe vom KI-Assistenten von Edward Amirain für Vaynerov Technologies. Die Karte verwendet die unten genannten Quellen. Die Lage des Epizentrums stammt aus der Auswertung von 2018, die Bahnhofskoordinaten aus dem seit 2021 gültigen Eintrag.
 
+[Linthal im Kartenviewer des Bundes öffnen](https://map.geo.admin.ch/#/map?lang=de&center=2716036,1197226&z=5&topic=ech&layers=KML%7Chttps://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/linthal-2026-12-21.kml&bgLayer=ch.swisstopo.pixelkarte-farbe). Mit der Lupe neben dem Ebenennamen kannst du den Kartenausschnitt an die drei Punkte anpassen. Blende die Ebene «Linthal · 3 Punkte / 3 points» aus und wieder ein. Welche Linien verschwinden? Die beiden Luftlinien gehören zur Aufgabe. Die Strassen auf der Landeskarte bleiben sichtbar.
+
 **Karte für den Unterricht herunterladen.** Öffne die [GeoJSON-Datei vom 21. Dezember 2026](linthal-2026-12-21.geojson) und wähle «Download raw file». Die drei Punkte und die zwei Verbindungslinien sind bereits in der Datei. Du kannst sie offline in einem Texteditor untersuchen, auch ohne Python.
 
 Suche beim Bahnhof (`station`) nach `valid_from`. Wofür steht der 1. April 2021? An diesem Tag beginnt die Gültigkeit des verwendeten Bahnhofseintrags. Das Beben war am 6. März 2017; `retrieved_utc` gibt an, wann die Daten für diese Unterrichtsdatei abgerufen wurden.
