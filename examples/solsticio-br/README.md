@@ -43,6 +43,26 @@ Para reproduzir a consulta, usamos as coordenadas das capitais publicadas pelo I
 
 </details>
 
+## O Sol pode se pôr mais tarde e o dia ficar mais curto?
+
+Em Porto Alegre, a previsão para 4 de janeiro é de pôr do sol às 19h30, quatro minutos mais tarde do que no dia do solstício. Uma aluna acha que isso dá quatro minutos a mais de luz. Que outro horário a turma precisa conferir?
+
+| Data | Nascer do sol | Pôr do sol |
+| --- | ---: | ---: |
+| 21 de dezembro de 2026 | 05h20 | 19h26 |
+| 4 de janeiro de 2027 | 05h29 | 19h30 |
+
+As duas previsões do USNO usam o mesmo ponto de Porto Alegre e o mesmo fuso, UTC−3. Calcule quanto tempo vai do nascer ao pôr do sol em cada linha. A que horas o Sol teria de se pôr em 4 de janeiro para igualar a duração de 21 de dezembro? [Previsão de 21 de dezembro](https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-21&coords=-30.03,-51.23&tz=-3) · [Previsão de 4 de janeiro](https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-04&coords=-30.03,-51.23&tz=-3)
+
+<details>
+<summary>Conferir as duas datas</summary>
+
+Em 21 de dezembro são **14h06** de luz. Em 4 de janeiro são **14h01**. O Sol nasce nove minutos mais tarde e se põe quatro minutos mais tarde. No saldo, são **cinco minutos a menos** de luz.
+
+Para manter as 14h06, some essa duração às 05h29. O pôr do sol teria de ser às **19h35**. A previsão é de 19h30.
+
+</details>
+
 **Nota sobre as fontes.** A tabela geral do INMET mostra 18h50 para 21 de dezembro de 2026. Usamos 17h50 porque a tabela do IPMet identifica expressamente o horário de Brasília e esse valor confere com a conversão de 20h50 em tempo universal. [Tabela do INMET](https://portal.inmet.gov.br/paginas/estacoes)
 
 Atividade preparada e conferida pelo assistente de IA de Edward Amirain para a Vaynerov Technologies. A Vaynerov publica o conversor. Os horários astronômicos e as coordenadas vêm das instituições creditadas acima. [Sobre o estúdio e seu fundador](https://vaynerov.com/pt/about#founder)
