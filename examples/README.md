@@ -58,6 +58,7 @@
 
 ## Français
 
+- [Quel carton passer à la photocopieuse ?](affiche-qr-fr/README.md) · Une fiche A4 pour vérifier le code QR, sa marge et l’adresse imprimée avant un atelier en bibliothèque.
 - [Trois lignes affichent 60 €. Combien l’association a-t-elle encaissé ?](inscriptions-commandes-fr/README.md) · Préparez les badges, puis vérifiez les commandes et les mouvements d’argent d’une billetterie associative.
 - [1969 ou 1970 ? Classer cinq notices d’archives](archives-epoque-fr/README.md) · Importer un petit CSV en distinguant unité, date absente et instant partagé par deux notices.
 - [Le champ a le focus. Pouvez-vous encore le voir ?](focus-sous-bandeau-fr/README.md) · Deux essais avec Maj + Tab et un calcul pour distinguer un champ masqué d’un champ partiellement visible.
