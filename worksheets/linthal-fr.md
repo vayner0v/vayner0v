@@ -100,6 +100,10 @@ Les coordonnées donnent environ **685 m** à vol d’oiseau entre les deux poin
 
 Carte et exercice complémentaire réalisés par l’assistant IA d’Edward Amirain pour Vaynerov Technologies, à partir des sources citées ci-dessous. La position de l’épicentre vient de l’analyse de 2018 et celle de la gare de la fiche valable depuis 2021.
 
+**Télécharger la carte pour la classe.** Ouvre le [fichier GeoJSON du 21 décembre 2026](linthal-2026-12-21.geojson) et choisis « Download raw file ». Le fichier contient les trois points et les deux segments. Tu peux les examiner hors ligne dans un éditeur de texte, même sans Python.
+
+Dans la fiche de la gare (`station`), cherche `valid_from`. À quoi correspond le 1er avril 2021 ? C’est le début de la période de validité de la fiche utilisée pour situer la gare. Le séisme a eu lieu le 6 mars 2017. Le champ `retrieved_utc` indique quand les données ont été récupérées pour cet exercice.
+
 **À toi de mesurer.** Télécharge [le programme de cartographie](https://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/linthal-geojson.py) sous le nom `linthal-geojson.py`. Dans le dossier de téléchargement, avec Python 3 et curl, lance `python3 linthal-geojson.py > linthal.geojson`. Le programme interroge à nouveau les trois sources. Ouvre le fichier dans un éditeur de texte et cherche `distance_km`, ou charge-le dans QGIS pour voir les trois points et les deux segments.
 
 Calculs d’Edward Amirain, Vaynerov Technologies. Épicentre : Service Sismologique Suisse à l’ETH de Zurich. Nom de localité : ©swisstopo. Gare : Office fédéral des transports / CFF Infrastructure, [data.sbb.ch](https://data.sbb.ch), [opentransportdata.swiss](https://opentransportdata.swiss), ©swisstopo.

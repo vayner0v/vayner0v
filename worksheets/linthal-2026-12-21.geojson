@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "epicentre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.925293642,
+          46.90669014
+        ]
+      },
+      "properties": {
+        "name": "Epizentrum / Épicentre",
+        "source": "https://eida.ethz.ch/fdsnws/event/1/query?eventid=smi%3Ach.ethz.sed%2Fsc3a%2F2017epaqsp&format=xml",
+        "credit": "Swiss Seismological Service at ETH Zurich (SED)",
+        "origin_id": "smi:ch.ethz.sed/sc3a/origin/NLL.20180122172800.718443.96132",
+        "origin_created": "2018-01-22T17:29:02.102335Z"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "locality",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.9968900680542,
+          46.919437408447266
+        ]
+      },
+      "properties": {
+        "name": "Ortsname / Nom de localité",
+        "source": "https://api3.geo.admin.ch/rest/services/api/SearchServer?type=locations&searchText=Linthal&origins=gazetteer&limit=3&lang=de&sr=4326",
+        "credit": "©swisstopo",
+        "record_id": 303652
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "station",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.99779486958079,
+          46.92556359068011
+        ]
+      },
+      "properties": {
+        "name": "Bahnhof / Gare",
+        "source": "https://data.sbb.ch/api/explore/v2.1/catalog/datasets/dienststellen-gemass-opentransportdataswiss/records?where=number%3D8503239&select=number%2Cdesignationofficial%2Cmeansoftransport%2Cgeopos%2Cvalidfrom&limit=2",
+        "credit": "Federal Office of Transport / SBB Infrastructure · data.sbb.ch · opentransportdata.swiss · ©swisstopo",
+        "record_id": 8503239,
+        "valid_from": "2021-04-01"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "to-locality",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.925293642,
+            46.90669014
+          ],
+          [
+            8.9968900680542,
+            46.919437408447266
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Epizentrum / Épicentre → Ortsname / Nom de localité",
+        "distance_km": 5.62,
+        "method": "Great-circle distance on a sphere",
+        "radius_km": 6371.0088,
+        "author": "Edward Amirain, Vaynerov Technologies",
+        "credit": "Swiss Seismological Service at ETH Zurich (SED) · ©swisstopo"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "to-station",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.925293642,
+            46.90669014
+          ],
+          [
+            8.99779486958079,
+            46.92556359068011
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Epizentrum / Épicentre → Bahnhof / Gare",
+        "distance_km": 5.893,
+        "method": "Great-circle distance on a sphere",
+        "radius_km": 6371.0088,
+        "author": "Edward Amirain, Vaynerov Technologies",
+        "credit": "Swiss Seismological Service at ETH Zurich (SED) · Federal Office of Transport / SBB Infrastructure · data.sbb.ch · opentransportdata.swiss · ©swisstopo"
+      }
+    }
+  ],
+  "author": "Edward Amirain, Vaynerov Technologies",
+  "credit": "Swiss Seismological Service at ETH Zurich (SED) · Federal Office of Transport / SBB Infrastructure · data.sbb.ch · opentransportdata.swiss · ©swisstopo",
+  "retrieved_utc": "2026-12-21T12:03:20.049326+00:00"
+}

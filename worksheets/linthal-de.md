@@ -100,6 +100,10 @@ Aus den Koordinaten ergeben sich rund **685 m** Luftlinie. Vom Epizentrum aus is
 
 Karte und Zusatzaufgabe vom KI-Assistenten von Edward Amirain für Vaynerov Technologies. Die Karte verwendet die unten genannten Quellen. Die Lage des Epizentrums stammt aus der Auswertung von 2018, die Bahnhofskoordinaten aus dem seit 2021 gültigen Eintrag.
 
+**Karte für den Unterricht herunterladen.** Öffne die [GeoJSON-Datei vom 21. Dezember 2026](linthal-2026-12-21.geojson) und wähle «Download raw file». Die drei Punkte und die zwei Verbindungslinien sind bereits in der Datei. Du kannst sie offline in einem Texteditor untersuchen, auch ohne Python.
+
+Suche beim Bahnhof (`station`) nach `valid_from`. Wofür steht der 1. April 2021? An diesem Tag beginnt die Gültigkeit des verwendeten Bahnhofseintrags. Das Beben war am 6. März 2017; `retrieved_utc` gibt an, wann die Daten für diese Unterrichtsdatei abgerufen wurden.
+
 **Selbst nachmessen.** Lade [das Kartenprogramm](https://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/linthal-geojson.py) als `linthal-geojson.py` herunter. Führe im Downloadordner mit Python 3 und curl den Befehl `python3 linthal-geojson.py > linthal.geojson` aus. Das Programm fragt die drei Quellen neu ab. Öffne die Datei in einem Texteditor und suche nach `distance_km`, oder lade sie in QGIS und betrachte die drei Punkte und zwei Verbindungslinien.
 
 Kartenauswertung von Edward Amirain, Vaynerov Technologies. Epizentrum: Schweizerischer Erdbebendienst an der ETH Zürich. Ortsname: ©swisstopo. Bahnhof: Bundesamt für Verkehr / SBB Infrastruktur, [data.sbb.ch](https://data.sbb.ch), [opentransportdata.swiss](https://opentransportdata.swiss), ©swisstopo.
