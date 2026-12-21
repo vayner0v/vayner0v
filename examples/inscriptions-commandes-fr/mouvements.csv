@@ -1,0 +1,4 @@
+mouvement,libelle,variation_centimes
+M01,Paiement,6000
+M02,Acompte,3000
+M03,Remboursement,-1000

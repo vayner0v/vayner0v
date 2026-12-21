@@ -57,6 +57,7 @@
 
 ## Français
 
+- [Trois lignes affichent 60 €. Combien l’association a-t-elle encaissé ?](inscriptions-commandes-fr/README.md) · Préparez les badges, puis vérifiez les commandes et les mouvements d’argent d’une billetterie associative.
 - [1969 ou 1970 ? Classer cinq notices d’archives](archives-epoque-fr/README.md) · Importer un petit CSV en distinguant unité, date absente et instant partagé par deux notices.
 - [Le champ a le focus. Pouvez-vous encore le voir ?](focus-sous-bandeau-fr/README.md) · Deux essais avec Maj + Tab et un calcul pour distinguer un champ masqué d’un champ partiellement visible.
 - [Quel horaire l’assistant peut-il lire avant la publication du brouillon ?](horaires-assistant-fr/README.md) · Suivez deux fiches d’un office de tourisme pour vérifier quelle heure reste accessible au public.
