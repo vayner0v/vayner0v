@@ -2,7 +2,7 @@
 
 [Edward Amirain · Vaynerov Technologies](https://vaynerov.com/about#founder)
 
-Choose an exercise to open its instructions.
+[Bahasa Indonesia](#bahasa-indonesia) · [简体中文](#简体中文) · [繁體中文](#繁體中文) · [Deutsch](#deutsch) · [Français](#français) · [العربية](#العربية) · [English](#english) · [Español](#español) · [Italiano](#italiano) · [日本語](#日本語) · [Polski](#polski) · [Português](#português)
 
 ## Bahasa Indonesia
 
