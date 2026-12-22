@@ -102,6 +102,7 @@
 
 ## Italiano
 
+- [Due fotografie con la segnatura 017. Chi le ha scattate?](segnature-fotografiche-it/README.md) · Confronta tre cartellini con le schede d’archivio e ritrova due crediti fotografici scambiati.
 - [L’autobus torna in piazza. Quale passaggio ha 150 secondi di ritardo?](due-passaggi-gtfs-it/README.md) · Applica un aggiornamento GTFS a una corsa circolare, prima su carta e poi con SQLite.
 - [Su quali scacchiere può atterrare il cavallo?](cavallo-4d-it/README.md) · Disegna le 25 scacchiere di Tesseract e prova a prevedere dove finisce un salto dal centro.
 - [La NE1 è scomparsa. Quale corsa cerco per Tesserete?](corse-notturne-lugano-it/README.md) · Prova due notti e due destinazioni per verificare i vecchi preferiti dopo il cambio d’orario di Lugano.
