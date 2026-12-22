@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>取件日的語言</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.65; }
+    body { max-width: 36rem; margin: 2rem auto; padding: 0 1.25rem; }
+    h1 { font-size: 1.75rem; }
+    .controls { display: grid; gap: 1rem; }
+    label, select { display: block; }
+    select { margin-top: .3rem; padding: .35rem; font: inherit; max-width: 100%; }
+    .pickup { margin: 1.5rem 0; padding: .8rem 1rem; border: 1px solid; border-radius: .4rem; }
+    .pickup h2 { margin: 0; font-size: 1rem; font-weight: 500; }
+    .pickup p { margin: 0; font-weight: 650; font-size: 2rem; }
+    dt { margin-top: .5rem; }
+    dd { margin-left: 0; font-family: ui-monospace, monospace; }
+    footer { margin-top: 2rem; font-size: .875rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="title">取件日的語言</h1>
+    <p id="intro">同一筆取件資料，切換頁面語言和日期格式設定，看看星期幾怎麼寫。</p>
+    <div class="controls">
+      <label><span id="language-label">頁面語言</span>
+        <select id="language">
+          <option value="zh-TW" lang="zh-TW">繁體中文（臺灣）</option>
+          <option value="en-US" lang="en-US">English (US)</option>
+        </select>
+      </label>
+      <label><span id="mode-label">日期格式設定</span>
+        <select id="mode">
+          <option value="browser" id="browser-option">採用瀏覽器預設語言</option>
+          <option value="page" id="page-option">傳入頁面選用的語言</option>
+        </select>
+      </label>
+    </div>
+    <div class="pickup" aria-live="polite" aria-atomic="true">
+      <h2 id="pickup-label">取件日</h2>
+      <p id="weekday"></p>
+    </div>
+    <dl>
+      <dt id="instant-label">固定的測試時間</dt><dd>2026-12-22T12:00:00Z</dd>
+      <dt id="page-lang-label">網頁的 lang</dt><dd id="document-language"></dd>
+      <dt id="format-lang-label">日期格式器實際使用的語言</dt><dd id="formatter-language"></dd>
+    </dl>
+    <noscript><p>請啟用 JavaScript 以執行這個離線實驗。</p></noscript>
+  </main>
+  <footer id="credit">範例製作：Edward Amirain 的 AI 助理，代表 Vaynerov Technologies。</footer>
+  <script>
+    const english = {
+      title: 'Which language is the pickup day in?',
+      intro: 'Keep the pickup time fixed. Change the page language and the date formatting setting to see how the weekday is written.',
+      'language-label': 'Page language',
+      'mode-label': 'Date formatting',
+      'browser-option': 'Use the browser default',
+      'page-option': 'Pass the selected page language',
+      'pickup-label': 'Pickup day',
+      'instant-label': 'Fixed test instant',
+      'page-lang-label': 'Document lang',
+      'format-lang-label': 'Language used by the date formatter',
+      credit: 'Example by Edward Amirain’s AI assistant for Vaynerov Technologies.'
+    };
+    const chinese = Object.fromEntries(
+      Object.keys(english).map(id => [id, document.getElementById(id).textContent])
+    );
+    const messages = { 'zh-TW': chinese, 'en-US': english };
+    const pickupTime = new Date('2026-12-22T12:00:00Z');
+    const language = document.getElementById('language');
+    const mode = document.getElementById('mode');
+    const weekday = document.getElementById('weekday');
+
+    function render() {
+      const pageLanguage = language.value;
+      document.documentElement.lang = pageLanguage;
+      for (const [id, text] of Object.entries(messages[pageLanguage])) {
+        document.getElementById(id).textContent = text;
+      }
+      document.title = messages[pageLanguage].title;
+
+      const requestedLanguage = mode.value === 'page' ? pageLanguage : undefined;
+      const formatter = new Intl.DateTimeFormat(requestedLanguage, {
+        weekday: 'long',
+        timeZone: 'UTC'
+      });
+      const actualLanguage = formatter.resolvedOptions().locale;
+      weekday.lang = actualLanguage;
+      weekday.textContent = formatter.format(pickupTime);
+      document.getElementById('document-language').textContent = document.documentElement.lang;
+      document.getElementById('formatter-language').textContent = actualLanguage;
+    }
+
+    language.addEventListener('change', render);
+    mode.addEventListener('change', render);
+    render();
+  </script>
+</body>
+</html>
