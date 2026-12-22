@@ -129,6 +129,7 @@
 
 ## Português
 
+- [Qual desafio diário muda às 21h em São Paulo?](virada-dos-jogos-pt/README.md) · Experimente o mesmo instante em dois fusos nos jogos Starforge e Stillpoint.
 - [Quando o verão começar, o Sol já terá se posto no Recife?](solsticio-br/README.md) · Compare o céu do Recife e o de Porto Alegre no mesmo minuto de 21 de dezembro de 2026.
 - [De onde veio essa reta?](lacuna-svg-pt/README.md) · altere uma amostra para ver quando uma linha em SVG deve parar
 - [Quem recebe a resposta à confirmação de reserva?](resposta-da-reserva-pt/README.md) · duas mensagens fictícias para testar o destino de uma resposta
