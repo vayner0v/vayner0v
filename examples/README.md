@@ -61,6 +61,7 @@
 
 ## Français
 
+- [Piste 16 en français, piste 16 en anglais](../worksheets/audioguide-piste-langue.fr.md) · Vérifier à l’écoute qu’un arrêt d’audioguide conserve le bon sujet quand le visiteur change de langue.
 - [Quel carton passer à la photocopieuse ?](affiche-qr-fr/README.md) · Une fiche A4 pour vérifier le code QR, sa marge et l’adresse imprimée avant un atelier en bibliothèque.
 - [Trois lignes affichent 60 €. Combien l’association a-t-elle encaissé ?](inscriptions-commandes-fr/README.md) · Préparez les badges, puis vérifiez les commandes et les mouvements d’argent d’une billetterie associative.
 - [1969 ou 1970 ? Classer cinq notices d’archives](archives-epoque-fr/README.md) · Importer un petit CSV en distinguant unité, date absente et instant partagé par deux notices.
