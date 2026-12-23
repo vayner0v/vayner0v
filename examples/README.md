@@ -27,6 +27,7 @@
 
 ## 繁體中文
 
+- [Stillpoint 第 9 關：怎麼用一個切換驗收和弦操作？](stillpoint-switch-zh-hant/README.md) · 用桌面鍵盤建立對照，再逐步記錄 iPhone 自動掃描能否選取兩個音鍵並復原和弦。
 - [捐款報表有兩欄都叫「編號」，哪一欄是捐款人的？](donation-columns-zh-hant/README.md) · 用同一批捐款的兩種報表，找出總金額相同、聯絡人與交易編號卻對調的情況。
 - [網頁切成繁體中文，為什麼取件日還是 Tuesday？](weekday-language-zh-hant/README.md) · 用離線取件頁分開檢查欄位翻譯和星期名稱。
 - [一冊花卉，為什麼有十二開、十個花名？](../worksheets/chen-chun-album.zh-Hant.md) · 跟著故宮的館藏紀錄讀陳淳的畫冊，再用[兩頁 A4 學習單](https://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/chen-chun-album.zh-Hant.pdf)讓學生練習寫展品圖說。
