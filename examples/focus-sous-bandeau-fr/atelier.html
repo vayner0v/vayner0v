@@ -18,6 +18,9 @@
   #panneau { --bandeau: 3.5rem; height: 15rem; overflow: auto; border: 1px solid #71837a; background: white; }
   #panneau.reserve { scroll-padding-top: calc(var(--bandeau) + .75rem); }
   #bandeau { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; height: var(--bandeau); padding-inline: 1rem; font-weight: 700; background: #234437; color: white; }
+  @media (forced-colors: active) {
+    #bandeau { border-block-end: 1px solid CanvasText; }
+  }
   .champs { padding: 5rem 1rem 12rem; }
   label, input { display: block; }
   label { font-weight: 650; margin-bottom: .25rem; }
@@ -28,7 +31,7 @@
 </style>
 <main>
   <h1>Où est passé le champ « Salle » ?</h1>
-  <p>Vous vérifiez un formulaire de réservation au clavier. Choisissez un essai, puis appuyez une fois sur <kbd>Maj</kbd> + <kbd>Tab</kbd> pour revenir de « Créneau » à « Salle ». Voyez-vous le champ actif sous le bandeau vert ?</p>
+  <p>Vous vérifiez un formulaire de réservation au clavier. Choisissez un essai, puis appuyez une fois sur <kbd>Maj</kbd> + <kbd>Tab</kbd> pour revenir de « Créneau » à « Salle ». Quelle partie du champ « Salle » reste visible sous le bandeau « Réservation de salle » ?</p>
   <p>Dans Safari sur Mac, si <kbd>Tab</kbd> saute les boutons, utilisez <kbd>Option</kbd> + <kbd>Tab</kbd> pour les atteindre.</p>
   <div class="choix">
     <button type="button" id="sans">Essayer sans réserve</button>
