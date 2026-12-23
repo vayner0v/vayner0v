@@ -63,6 +63,7 @@
 
 ## Français
 
+- [3012 ou 3001 Berne ? Une visite et une enveloppe aux Archives](adresses-archives-berne-fr/README.md) · Inverser deux lignes d’un annuaire et vérifier le code postal sur chaque document.
 - [Piste 16 en français, piste 16 en anglais](../worksheets/audioguide-piste-langue.fr.md) · Vérifier à l’écoute qu’un arrêt d’audioguide conserve le bon sujet quand le visiteur change de langue.
 - [Quel carton passer à la photocopieuse ?](affiche-qr-fr/README.md) · Une fiche A4 pour vérifier le code QR, sa marge et l’adresse imprimée avant un atelier en bibliothèque.
 - [Trois lignes affichent 60 €. Combien l’association a-t-elle encaissé ?](inscriptions-commandes-fr/README.md) · Préparez les badges, puis vérifiez les commandes et les mouvements d’argent d’une billetterie associative.
