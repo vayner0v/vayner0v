@@ -27,6 +27,7 @@
 
 ## 繁體中文
 
+- [捐款報表有兩欄都叫「編號」，哪一欄是捐款人的？](donation-columns-zh-hant/README.md) · 用同一批捐款的兩種報表，找出總金額相同、聯絡人與交易編號卻對調的情況。
 - [網頁切成繁體中文，為什麼取件日還是 Tuesday？](weekday-language-zh-hant/README.md) · 用離線取件頁分開檢查欄位翻譯和星期名稱。
 - [一冊花卉，為什麼有十二開、十個花名？](../worksheets/chen-chun-album.zh-Hant.md) · 跟著故宮的館藏紀錄讀陳淳的畫冊，再用[兩頁 A4 學習單](https://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/chen-chun-album.zh-Hant.pdf)讓學生練習寫展品圖說。
 - [134 份協議、100 種名稱，為甚麼只有 99 家公司？](../worksheets/hong-kong-contractor-count.zh-Hant.md) · 對照香港數字政策辦公室的中英文名單，找出同一家公司的兩種寫法。
