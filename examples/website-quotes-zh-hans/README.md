@@ -31,6 +31,8 @@
 
 如果前 5 个月也已包含在建站费里，就保留 £19,480 的总额。如果这 5 个月的托管和支持合计另收 £110/月，总额会变成 £19,480 + 5 × £110 = **£20,030**，比练习中的预算多 £30。报价没有写明时，把这 5 个月列为待确认项。比较器按 24 个月汇总费用，移交前的费用需要单列。
 
+要比较两家供应商各自包含多少页旧内容，可以使用[内容迁移页数与三年费用比较表（繁体中文）](migration-zh-hant/README.md)。
+
 ## 公开资料
 
 这个练习取材于英国洛斯托夫特镇议会的一份网站采购文件。原始采购文件要求最终移交后继续提供两年的托管和支持。议会在 2026 年 12 月 17 日发布的澄清文件第 7 项中说明，£20,000 预算包括首年的技术支持、订阅和托管费用，后续开发另计。该答复没有说明第二年的费用如何计入预算。本练习中的 £20,000 是虚构理事会给整个比较期设定的上限，不能用来判定真实投标是否超支。[议会澄清文件，第 7 项](https://lowestofttowncouncil.gov.uk/wp-content/uploads/2026/12/Lowestoft-Town-Hall-website-development-clarifications-v-1.0.pdf#page=2) [议会公告](https://lowestofttowncouncil.gov.uk/town-hall-website-development/) · [完整采购文件（Word）](https://lowestofttowncouncil.gov.uk/wp-content/uploads/2026/12/Brief-for-website-design-and-development.docx)

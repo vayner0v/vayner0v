@@ -27,6 +27,7 @@
 
 ## 繁體中文
 
+- [舊網站有 150 頁要搬，哪份報價比較省？](website-quotes-zh-hans/migration-zh-hant/README.md) · 用同一份內容清單，在試算表比較兩家廠商的搬移費和三年營運費。
 - [Stillpoint 第 9 關：怎麼用一個切換驗收和弦操作？](stillpoint-switch-zh-hant/README.md) · 用桌面鍵盤建立對照，再逐步記錄 iPhone 自動掃描能否選取兩個音鍵並復原和弦。
 - [捐款報表有兩欄都叫「編號」，哪一欄是捐款人的？](donation-columns-zh-hant/README.md) · 用同一批捐款的兩種報表，找出總金額相同、聯絡人與交易編號卻對調的情況。
 - [網頁切成繁體中文，為什麼取件日還是 Tuesday？](weekday-language-zh-hant/README.md) · 用離線取件頁分開檢查欄位翻譯和星期名稱。
