@@ -2,7 +2,7 @@
 
 [Edward Amirain · Vaynerov Technologies](https://vaynerov.com/about#founder)
 
-[Bahasa Indonesia](#bahasa-indonesia) · [简体中文](#简体中文) · [繁體中文](#繁體中文) · [Deutsch](#deutsch) · [Français](#français) · [العربية](#العربية) · [English](#english) · [Español](#español) · [Italiano](#italiano) · [日本語](#日本語) · [Polski](#polski) · [Português](#português)
+[Bahasa Indonesia](#bahasa-indonesia) · [简体中文](#简体中文) · [繁體中文](#繁體中文) · [Deutsch](#deutsch) · [Français](#français) · [العربية](#العربية) · [English](#english) · [Español](#español) · [Italiano](#italiano) · [日本語](#日本語) · [Polski](#polski) · [Português](#português) · [Türkçe](#türkçe)
 
 ## Bahasa Indonesia
 
@@ -146,6 +146,10 @@
 - [De onde veio essa reta?](lacuna-svg-pt/README.md) · altere uma amostra para ver quando uma linha em SVG deve parar
 - [Quem recebe a resposta à confirmação de reserva?](resposta-da-reserva-pt/README.md) · duas mensagens fictícias para testar o destino de uma resposta
 - [O ZIP mudou. A coleção também?](integridade-de-acervos-pt/README.md) · arquivo ZIP e verificação em Python
+
+## Türkçe
+
+- [Aynı kayıt İstanbul’da ve Londra’da nasıl görünür?](tarih-etiketi-tr/README.md) · İki saat diliminde aynı kaydın tarih etiketini karşılaştırın.
 
 ## Citing the exercises
 
