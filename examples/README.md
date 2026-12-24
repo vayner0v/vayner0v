@@ -52,6 +52,7 @@
 
 ## Deutsch
 
+- [Bulle, 2125: Zu welcher Gemeinde gehört die Archivkarte?](bulle-2125/README.md#deutsch) · Drei historische Belege mit dem Freiburger Gemeindeverzeichnis in SQLite abgleichen.
 - [Kopieren fehlgeschlagen. Wohin springt die Tabtaste?](kopieren-tastatur/README.md) · Zwei Kopiertasten offline prüfen und das nächste Tastaturziel vergleichen
 - [Drei Abfahrten in Lalden. Wie viele fahren nach Brig?](lalden-re1/README.md#deutsch) · Fahrtrichtung und zweisprachigen Hinweis auf einen Halt auf Verlangen prüfen
 - [Drei Linien oder 101 Nachbarn?](backbone-schweiz-de/README.md) · Am Beispiel des Schweizer Hochschulnetzes AS559 nachrechnen, welche Verbindungen eine Internetkarte zeichnet
@@ -66,6 +67,7 @@
 
 ## Français
 
+- [Bulle, 2125 : quelle commune à la date de la fiche ?](bulle-2125/README.md) · Reproduire en SQL les cinq correspondances obtenues pour trois fiches d’archives fribourgeoises.
 - [3012 ou 3001 Berne ? Une visite et une enveloppe aux Archives](adresses-archives-berne-fr/README.md) · Inverser deux lignes d’un annuaire et vérifier le code postal sur chaque document.
 - [Piste 16 en français, piste 16 en anglais](../worksheets/audioguide-piste-langue.fr.md) · Vérifier à l’écoute qu’un arrêt d’audioguide conserve le bon sujet quand le visiteur change de langue.
 - [Quel carton passer à la photocopieuse ?](affiche-qr-fr/README.md) · Une fiche A4 pour vérifier le code QR, sa marge et l’adresse imprimée avant un atelier en bibliothèque.
