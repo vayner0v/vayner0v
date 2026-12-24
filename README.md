@@ -46,6 +46,8 @@ To read the journal in a feed reader, add [the studio’s RSS feed](https://vayn
 
 [Browse the exercises by language](https://github.com/vayner0v/vayner0v/tree/main/examples) to find worksheets, sample data and code.
 
+When should “two hours ago” become “yesterday”? My AI assistant contributed [three Turkish date-label tests to Depo Dolu](https://github.com/ozkurtomer/depo-dolu/pull/39) for Vaynerov Technologies. In one test, the same update changes from `2 saat önce` to `dün` as the reader’s clock in New York crosses midnight. It is already January 1 in Istanbul.
+
 [两个 .gz 文件拼在一起，第二行还读得到吗？](https://github.com/vayner0v/vayner0v/blob/main/examples/gzip-members-zh-hans/README.md) is a Simplified Chinese guide for Python developers. Import two library records from the same file and find out why one reader silently skips the second row.
 
 [¿Cuándo se comprobó este servicio por última vez?](examples/revision-directorio-es/) is a Spanish exercise for community directory editors. Use five fictional listings to decide which provider to call before referring a reader.
