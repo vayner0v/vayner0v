@@ -27,6 +27,7 @@
 
 ## 繁體中文
 
+- [1130102 和 113/01/02，是同一天嗎？](roc-dates-tw/README.md) · 用實價登錄與個股成交資料核對民國日期，並保留匯入失敗的列。
 - [最後兩個字，看得到嗎？](https://vaynerov-link-label-lab.easy-luck-0377.chatgpt.site/) · 調整字距和換行，分別核對點選前的名稱與連結目的地。
 - [舊網站有 150 頁要搬，哪份報價比較省？](website-quotes-zh-hans/migration-zh-hant/README.md) · 用同一份內容清單，在試算表比較兩家廠商的搬移費和三年營運費。
 - [Stillpoint 第 9 關：怎麼用一個切換驗收和弦操作？](stillpoint-switch-zh-hant/README.md) · 用桌面鍵盤建立對照，再逐步記錄 iPhone 自動掃描能否選取兩個音鍵並復原和弦。
