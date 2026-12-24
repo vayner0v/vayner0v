@@ -28,3 +28,5 @@ Pour une vérification visuelle, collez le titre de la fiche dans « Original »
 Le flux et la fiche sont publiés par Swiss Data Events, qui décrit ses [conditions de réutilisation](https://swissdataevents.ch/data/). Cet exercice a été préparé avec l’aide d’une IA.
 
 Pour tester aussi les rendez-vous qui se répètent, essayez [Quatre lundis entre Lausanne et New York](lundis.md). Deux séries coïncident au départ. Le quatrième lundi révèle laquelle respecte l’heure convenue à Lausanne.
+
+Pour vérifier un report de séance, comparez [deux agendas de permanences à Lausanne](permanence-deplacee.md). Tous deux affichent le mardi convenu. Un seul libère le lundi précédent.
