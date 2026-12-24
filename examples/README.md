@@ -110,6 +110,7 @@
 
 ## Italiano
 
+- [Due file si chiamano `programma.txt`. Quale va inviato ai soci?](versioni-programma-it/README.md) · Apri due piccoli ZIP e ritrova l’orario approvato per l’assemblea.
 - [Tre schede, due terremoti. Quali schede abbineresti?](schede-sismiche-it/README.md) · Ricostruisci due eventi del Servizio Sismico Svizzero e scopri perché contare le pagine non basta.
 - [Due fotografie con la segnatura 017. Chi le ha scattate?](segnature-fotografiche-it/README.md) · Confronta tre cartellini con le schede d’archivio e ritrova due crediti fotografici scambiati.
 - [L’autobus torna in piazza. Quale passaggio ha 150 secondi di ritardo?](due-passaggi-gtfs-it/README.md) · Applica un aggiornamento GTFS a una corsa circolare, prima su carta e poi con SQLite.
