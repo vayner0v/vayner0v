@@ -28,6 +28,29 @@ Proposez le même essai aux deux prestataires : exporter un dossier avec deux pi
 
 Les tarifs, le volume et les offres sont fictifs. Le calcul additionne une mise en service, des mensualités fixes et un export au terme d’un nombre entier de mois. Il laisse de côté l’indexation, l’actualisation, la fiscalité et le travail interne de reprise. Pour une consultation réelle, chiffrez aussi les postes qui diffèrent entre les deux solutions.
 
+### Qui reçoit les demandes après le déménagement du portail ?
+
+Ajoutons un guichet au logiciel de suivi. Les clients de la PME y demandent une intervention. Au bout de 24 mois, elle veut déplacer ce portail chez un nouvel hébergeur, garder son adresse en **.ch** et continuer à recevoir les demandes dans sa boîte habituelle. Dans ce cas fictif, les frais récurrents du domaine et de la messagerie sont identiques dans les deux offres. On les laisse hors du calcul.
+
+A facture **900 CHF pour l’export**. Son devis n’indique pas qui remettra le formulaire en service. B inclut l’export, la remise en service et le contrôle de réception. Quelle somme la PME peut-elle encore payer à A pour cette dernière prestation avant que B devienne moins chère ?
+
+| Réponse de A sur la remise en service | Frais de sortie à saisir en B17 | A sur 24 mois | B sur 24 mois |
+| --- | ---: | ---: | ---: |
+| Prix à confirmer | Laisser vide | À chiffrer | 17 600 CHF |
+| Incluse dans les 900 CHF | 900 CHF | 17 300 CHF | 17 600 CHF |
+| Supplément de 300 CHF | 1 200 CHF | 17 600 CHF | 17 600 CHF |
+| Supplément de 450 CHF | 1 350 CHF | 17 750 CHF | 17 600 CHF |
+
+Dans le classeur, gardez **24 en B4** et **0 en C17**. Les frais de sortie de A atteignent l’égalité à 1 200 CHF au total. L’export en absorbe déjà 900. Il reste donc **300 CHF pour la remise en service**. Si A demande 450 CHF, B coûte 150 CHF de moins à prestations égales.
+
+**Ce que la PME peut vérifier au moment de la remise**
+
+1. **Le nom de domaine.** Faites confirmer par le bureau d’enregistrement le nom du titulaire et la personne habilitée à gérer le renouvellement pour la PME. Dans cet exemple le bureau reste le même. Switch distingue le changement d’hébergement du transfert à un autre bureau d’enregistrement, qui exige un code de transfert. [Questions fréquentes de Switch sur les domaines .ch](https://www.nic.ch/fr/support/general/index.html)
+2. **La boîte de réception.** Depuis une adresse extérieure, envoyez un message d’essai identifié à l’adresse publique de la PME. Demandez à la personne de permanence d’en confirmer la réception.
+3. **Le formulaire du portail.** Ouvrez l’adresse publique habituelle et déposez une demande fictive avec un repère différent, sans données de client. Vérifiez que le message reçu dans la boîte prévue contient ce second repère. Si seul le premier message arrive, consignez le courrier direct comme vérifié et laissez la réception des demandes du portail ouverte, même si la page affiche « Merci ».
+
+Le bon de remise peut ainsi nommer la personne qui fera chaque essai, la preuve attendue et le prix de la prestation. Complément préparé par l’assistant IA d’Edward Amirain pour Vaynerov Technologies, à partir de [l’article du studio sur la maîtrise des comptes par le client](https://vaynerov.com/fr/articles/private-label-is-about-the-keys).
+
 ### Les deux rapports sont là. Sont-ils dans les bons dossiers ?
 
 La personne qui reprend votre logiciel reçoit deux dossiers d’intervention. Chacun contient une pièce jointe appelée `rapport.txt`. Deux exports d’essai livrent le même nombre de dossiers, les deux rapports et le même volume de pièces jointes. Lequel pouvez-vous accepter pour ces deux interventions ?
