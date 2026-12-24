@@ -25,6 +25,21 @@ Cherchez d’abord le mardi 19. Puis ouvrez le lundi 18, même si le mardi vous 
 
 </details>
 
+## J’ai importé A, puis B. Pourquoi le lundi 18 figure-t-il encore dans mon agenda ?
+
+Les fichiers représentent deux solutions indépendantes. Leurs séries portent des identifiants différents. Quand vous ajoutez B à un calendrier qui contient déjà A, le logiciel peut donc conserver les rendez-vous des deux fichiers.
+
+Nous avons fait l’essai avec **khal 0.14.1**. Chaque ligne du tableau part d’un calendrier local vide, réglé sur Zurich. L’import conserve les identifiants du fichier et met à jour les entrées dont il reconnaît l’identifiant.
+
+| Fichiers importés dans le même calendrier | Permanences affichées du 11 au 25 janvier |
+| --- | --- |
+| A, puis B | **7**. Deux le 11, une le 18, deux le 19 et deux le 25. |
+| B, puis B une seconde fois | **3**. Une le 11, une le 19 et une le 25. |
+
+Si vous voyez sept permanences pendant l’exercice, créez un calendrier d’essai vide, importez uniquement B et masquez les autres calendriers. Vérifiez ensuite que le lundi 18 est libre avant de transmettre le planning.
+
+[Documentation de l’import dans khal](https://khal.readthedocs.io/en/latest/usage.html#import)
+
 ## Si vous préparez l’export
 
 Chaque fichier contient deux blocs `VEVENT`. Dans A, la série des trois lundis garde son identifiant et le mardi reçoit un autre `UID`. Le lecteur de calendrier a donc deux rendez-vous à afficher cette semaine-là.
