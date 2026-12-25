@@ -8,6 +8,29 @@ Auf zwei Versandetiketten steht «Zürich», auf drei steht «Buchs». Wie viele
 
 Gruppieren Sie die Sendungen zuerst nur nach dem Feld `ort`. Welche Zeilen würde ein exakter Textvergleich trennen, obwohl sie dieselbe Gemeinde meinen? Bei welcher Sendung fehlt eine Angabe, die Sie für die Zuordnung brauchen?
 
+## Drei Gruppen. Ist der Import damit richtig?
+
+**Aufgabe für Zweiergruppen.** Nehmen Sie zunächst nur P01 bis P04. Programm A gruppiert die Sendungen nach dem Ortsnamen, Zeichen für Zeichen. Programm B gruppiert sie nach der BFS-Gemeindenummer. Beide melden drei Gruppen. Bei beiden enthält eine Gruppe zwei Sendungen, die anderen enthalten je eine. Reicht das, um Programm A für den Versand freizugeben?
+
+Eine Person sucht zwei Sendungen, die **zusammengehören**. Die andere sucht zwei, die **getrennt bleiben müssen**. Schreiben Sie für jedes Paar auf, was A und B tatsächlich tun. Entscheiden Sie erst danach, ob die beiden Programme dieselben Gruppen bilden.
+
+<details>
+<summary>Versandlisten vergleichen und die Vermutung prüfen</summary>
+
+| Gruppierung | Anzahl Gruppen | P01 und P02 (Zürich) zusammen? | P03 und P04 (Buchs) getrennt? |
+| --- | ---: | --- | --- |
+| A · Ortsname wie eingegeben | 3 | nein | nein |
+| Ortsname nach NFC-Normalisierung | 2 | ja | nein |
+| B · BFS-Gemeindenummer | 3 | ja | ja |
+
+Bei A enthält die Zweiergruppe P03 und P04, bei B enthält sie P01 und P02. Wer nur die Gruppen zählt oder ihre Grössen vergleicht, übersieht beide Fehlzuordnungen. Die Zeile mit NFC zeigt, welcher der beiden Fehler durch vereinheitlichte Schreibweise verschwindet.
+
+Laden Sie [paarprobe.py](paarprobe.py) und [sendungen.csv](sendungen.csv) in denselben Ordner und führen Sie `python3 paarprobe.py` aus. Das Skript braucht keine Zusatzpakete und gibt die drei Tabellenzeilen aus. Nehmen Sie zum Schluss P05 wieder dazu. Welche zusätzliche Angabe müssten Sie erfragen, um die Zielgemeinde von P05 eindeutig zu bestimmen?
+
+</details>
+
+Unterrichtsidee und Prüfskript von Edward Amirains KI-Assistenten für Vaynerov Technologies. Die Ergebnisse wurden mit den vier Beispielsendungen geprüft.
+
 ## Auflösung
 
 | BFS-Gemeindenummer | Gemeinde | Sendungen |
