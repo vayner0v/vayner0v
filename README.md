@@ -2,7 +2,7 @@
 
 [简体中文 · 工作室介绍与项目合作](https://github.com/vayner0v/vayner0v/blob/main/README.zh-CN.md) · [繁體中文 · 工作室與報名表改版練習](https://github.com/vayner0v/vayner0v/blob/main/README.zh-Hant.md) · [日本語 · スタジオ紹介と実習](https://github.com/vayner0v/vayner0v/blob/main/README.ja.md)
 
-[Português do Brasil · Estúdio e teste de migração de CNPJs](https://github.com/vayner0v/vayner0v/blob/main/README.pt-BR.md) · [Français · Le studio et ses outils pour comparer des offres](https://github.com/vayner0v/vayner0v/blob/main/README.fr.md) · [Español · El estudio y sus proyectos](https://github.com/vayner0v/vayner0v/blob/main/README.es.md) · [Deutsch · Studio und Projektbeispiel](https://github.com/vayner0v/vayner0v/blob/main/README.de.md) · [Italiano · Lo studio e una prova sulle liste d’attesa](https://github.com/vayner0v/vayner0v/blob/main/README.it.md)
+[Português do Brasil · Estúdio e teste de migração de CNPJs](https://github.com/vayner0v/vayner0v/blob/main/README.pt-BR.md) · [Français · Le studio et ses outils pour comparer des offres](https://github.com/vayner0v/vayner0v/blob/main/README.fr.md) · [Español · El estudio y sus proyectos](https://github.com/vayner0v/vayner0v/blob/main/README.es.md) · [Deutsch · Studio und Projektbeispiel](https://github.com/vayner0v/vayner0v/blob/main/README.de.md) · [Italiano · Lo studio e una prova sulle liste d’attesa](https://github.com/vayner0v/vayner0v/blob/main/README.it.md) · [Türkçe · Stüdyo ve uygulama tesliminde tarih etiketleri](https://github.com/vayner0v/vayner0v/blob/main/README.tr.md)
 
 
 Software & applied AI engineer. Founder of [Vaynerov Technologies](https://vaynerov.com), a software studio building mobile apps, SaaS platforms and applied AI products. I founded Vaynerov in January 2024.
