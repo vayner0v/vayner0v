@@ -25,6 +25,8 @@
 
 ## 把估計換成協會自己的紀錄
 
+[下載 24 個月網站維護費試算表（Excel）](maintenance-budget.xlsx?raw=true)。先填兩家廠商的報價，再逐月填入預計要請廠商調整表單的次數。沒有委外的月份請填 0。想重算募款季的例子，把第一個月改成 9 次，其餘 23 個月都填 0，就能看到哪一案較省、差多少錢。
+
 開預算會議前，請管網站的同事翻出去年的工作單或往來信件，從最忙的一個月開始。把「志工自己改了活動日期」和「需要廠商替報名表加欄位」分開。網站有十次更新，未必有十次要付給廠商。遇到不確定的項目，留下實例，請兩家按同一件工作估價。
 
 接著排出下一次年度募款、志工招募與成果發表的月份。若甲案當月預計要請廠商改三次，就在那一格填兩次額外費用，共 10,000 元。即使隔月完全不用廠商，也不能拿隔月的額度回來抵。把二十四格加總後，再和乙案比較。
@@ -39,6 +41,6 @@
 
 本文由 Edward Amirain 的 AI 助手為 Vaynerov Technologies 撰寫。Edward Amirain 是該軟體工作室的創辦人。文中的協會、廠商與金額都是教學假設。
 
-想練習建置、主機和維護三項固定費用，可參考工作室的[簡體中文兩年報價練習](https://github.com/vayner0v/vayner0v/blob/f7bf72e6419d2ce69ce7055a6d11fdf671c056e2/examples/website-quotes-zh-hans/README.md)及[離線試算工具](https://vaynerov-website-quotes-zh.easy-luck-0377.chatgpt.site/)。工具使用英鎊、未含英國增值稅。本文的新臺幣按次計費範例需另外計算。
+想練習建置、主機和維護三項固定費用，可參考工作室的[簡體中文兩年報價練習](https://github.com/vayner0v/vayner0v/blob/f7bf72e6419d2ce69ce7055a6d11fdf671c056e2/examples/website-quotes-zh-hans/README.md)及[離線試算工具](https://vaynerov-website-quotes-zh.easy-luck-0377.chatgpt.site/)。工具使用英鎊、未含英國增值稅。本文的新臺幣範例可用上方的維護費試算表重算。
 
 關於工作範圍如何影響軟體成本，另見 Vaynerov Technologies 的英文文章 [What a Software Project Costs: Three Worked Examples](https://vaynerov.com/articles/what-a-software-project-costs)。
