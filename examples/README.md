@@ -68,6 +68,7 @@
 
 ## Français
 
+- [Xenoglyph : que remettre dans les cases 3 et 4 ?](xenoglyph-signal-fr/README.md) · Une manche à lire à deux, avec la réponse et une capture du jeu en français.
 - [Bulle, 2125 : quelle commune à la date de la fiche ?](bulle-2125/README.md) · Reproduire en SQL les cinq correspondances obtenues pour trois fiches d’archives fribourgeoises.
 - [3012 ou 3001 Berne ? Une visite et une enveloppe aux Archives](adresses-archives-berne-fr/README.md) · Inverser deux lignes d’un annuaire et vérifier le code postal sur chaque document.
 - [Piste 16 en français, piste 16 en anglais](../worksheets/audioguide-piste-langue.fr.md) · Vérifier à l’écoute qu’un arrêt d’audioguide conserve le bon sujet quand le visiteur change de langue.
