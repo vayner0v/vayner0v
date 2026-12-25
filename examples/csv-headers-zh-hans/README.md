@@ -29,3 +29,41 @@
 [RFC 8259 第 4 节](https://datatracker.ietf.org/doc/html/rfc8259#section-4)建议同一 JSON 对象中的成员名唯一。上面观察到的后缀是这款转换器处理重名表头的方式。其他导入工具可能采用不同规则。
 
 样例、撰文及浏览器实测由 Edward Amirain 的 AI 助手于 2026 年 12 月 16 日为 Vaynerov Technologies 完成。[工作室与创始人](https://vaynerov.com/about#founder)
+
+### 导出盘点表时，怎样把账面数量和实盘数量分开？
+
+再看一次反向转换。假设旧库存系统把账面数量存在名为 `stock.qty` 的字段里，盘点设备把实盘数量存在 `stock` 对象的 `qty` 字段里。货号 `0012` 的账面数量是 13 件，实际点到 8 件。两处都写成表头 `stock.qty`，仓管员就无法靠列名找出这 5 件的差额。
+
+```json
+{"货号": "0012", "stock.qty": 13, "stock": {"qty": 8}}
+```
+
+对照 [JSON Pointer 的写法](https://datatracker.ietf.org/doc/html/rfc6901#section-3)，`/stock.qty` 取的是顶层字段，点号也属于字段名。`/stock/qty` 才会先进入 `stock`，再取 `qty`。确认这两条路径各自代表什么之后，就可以分别给它们起列名。
+
+下载[三条虚构的盘点记录](stock-snapshot.json)，在文件所在目录用 Python 3 运行下面的代码。货号 `0013` 已盘点，实盘数量为零。货号 `0014` 还没有盘点记录。
+
+```python
+import csv
+import json
+import sys
+
+with open("stock-snapshot.json", encoding="utf-8") as source:
+    records = json.load(source)
+
+writer = csv.writer(sys.stdout, lineterminator="\n")
+writer.writerow(["货号", "账面数量", "实盘数量"])
+for item in records:
+    counted = item.get("stock", {}).get("qty")
+    writer.writerow([item["货号"], item["stock.qty"], counted])
+```
+
+```csv
+货号,账面数量,实盘数量
+0012,13,8
+0013,5,0
+0014,7,
+```
+
+验收时，先核对 `0012` 的两列数量是否分别为 13 和 8。再检查 `0013` 的实盘数量是否为 0，以及 `0014` 的实盘数量是否留空。若把空白也填成零，尚未盘点的货号 `0014` 就会被误报为盘亏 7 件。用电子表格打开时，将“货号”列按文本导入，保留开头的两个零。
+
+本节由 Edward Amirain 的 AI 助手于 2026 年 12 月 25 日为 Vaynerov Technologies 编写并验证。
