@@ -30,6 +30,7 @@
 - [1130102 和 113/01/02，是同一天嗎？](roc-dates-tw/README.md) · 用實價登錄與個股成交資料核對民國日期，並保留匯入失敗的列。
 - [最後兩個字，看得到嗎？](https://vaynerov-link-label-lab.easy-luck-0377.chatgpt.site/) · 調整字距和換行，分別核對點選前的名稱與連結目的地。
 - [舊網站有 150 頁要搬，哪份報價比較省？](website-quotes-zh-hans/migration-zh-hant/README.md) · 用同一份內容清單，在試算表比較兩家廠商的搬移費和三年營運費。
+- [網站維護怎麼選？先把九次修改排進月曆](website-quotes-zh-hans/maintenance-zh-hant/README.md) · 把同樣九次表單調整排在不同月份，比較兩年內月費制與按次計費的總額。
 - [Stillpoint 第 9 關：怎麼用一個切換驗收和弦操作？](stillpoint-switch-zh-hant/README.md) · 用桌面鍵盤建立對照，再逐步記錄 iPhone 自動掃描能否選取兩個音鍵並復原和弦。
 - [捐款報表有兩欄都叫「編號」，哪一欄是捐款人的？](donation-columns-zh-hant/README.md) · 用同一批捐款的兩種報表，找出總金額相同、聯絡人與交易編號卻對調的情況。
 - [網頁切成繁體中文，為什麼取件日還是 Tuesday？](weekday-language-zh-hant/README.md) · 用離線取件頁分開檢查欄位翻譯和星期名稱。
