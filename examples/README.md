@@ -2,7 +2,7 @@
 
 [Edward Amirain · Vaynerov Technologies](https://vaynerov.com/about#founder)
 
-[Bahasa Indonesia](#bahasa-indonesia) · [简体中文](#简体中文) · [繁體中文](#繁體中文) · [Deutsch](#deutsch) · [Français](#français) · [العربية](#العربية) · [English](#english) · [Español](#español) · [Italiano](#italiano) · [日本語](#日本語) · [Polski](#polski) · [Português](#português) · [Türkçe](#türkçe)
+[Bahasa Indonesia](#bahasa-indonesia) · [简体中文](#简体中文) · [繁體中文](#繁體中文) · [Deutsch](#deutsch) · [Français](#français) · [العربية](#العربية) · [English](#english) · [Español](#español) · [Italiano](#italiano) · [日本語](#日本語) · [한국어](#한국어) · [Polski](#polski) · [Português](#português) · [Türkçe](#türkçe)
 
 ## Bahasa Indonesia
 
@@ -146,6 +146,10 @@
 - [「漢字」を確定したら、メッセージまで送られた？](ime-submit-ja/README.md) · 日本語入力で変換を確定したときと、フォームを送信したときの記録を比べる実習
 - [この見積書は、どの版の図面を見て作ったか](drawing-revisions-ja/README.md) · SQLで確認できる見積書の受入テスト
 - [棚札のQRコード、同じ幅なら1セルは何ミリ？](qr-labels-ja/README.md) · 2枚のPNG画像とNode.jsの確認スクリプト
+
+## 한국어
+
+- [‘ㄷㅅㄱ’으로 도서관과 대사관을 함께 찾을 수 있을까?](catalog-search-ko/README.md) · 제목의 표기 방식과 초성 검색을 나누어 시험하고 자료 번호로 결과를 확인합니다.
 
 ## Polski
 
