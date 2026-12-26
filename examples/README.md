@@ -27,6 +27,7 @@
 
 ## 繁體中文
 
+- [一行放得下幾個字？](https://vaynerov-line-measure-tw.easy-luck-0377.chatgpt.site/) · 用自己的文字比較 ch 與 ic 欄寬，量出第一行能排幾個字。
 - [1130102 和 113/01/02，是同一天嗎？](roc-dates-tw/README.md) · 用實價登錄與個股成交資料核對民國日期，並保留匯入失敗的列。
 - [最後兩個字，看得到嗎？](https://vaynerov-link-label-lab.easy-luck-0377.chatgpt.site/) · 調整字距和換行，分別核對點選前的名稱與連結目的地。
 - [舊網站有 150 頁要搬，哪份報價比較省？](website-quotes-zh-hans/migration-zh-hant/README.md) · 用同一份內容清單，在試算表比較兩家廠商的搬移費和三年營運費。
