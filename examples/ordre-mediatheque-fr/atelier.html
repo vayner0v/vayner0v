@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Changer l’ordre des annonces · Atelier Vaynerov</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172f29;
+      --quiet: #425b52;
+      --green: #215f4e;
+      --line: #b5c6ba;
+      --paper: #fffefa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; color: var(--ink); background: #f1f3eb;
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+    main { max-width: 53rem; margin: 0 auto; padding: clamp(1rem, 4vw, 3rem) 1rem 1.25rem; }
+    header { border-top: .35rem solid var(--green); padding: 1.1rem 0 .5rem; }
+    h1, h2, p { margin: 0; }
+    h1 { font: 650 clamp(2rem, 5vw, 3.4rem)/1.08 Georgia, serif; text-wrap: balance; }
+    header p { max-width: 63ch; margin-top: .7rem; color: var(--quiet); }
+    h2 { font-size: 1.2rem; line-height: 1.3; }
+    .task { margin: 1rem 0; padding: .8rem 1rem; border-left: .25rem solid var(--green); background: #e3ece1; }
+    .panel { border: 1px solid var(--line); border-radius: .7rem; background: var(--paper); padding: clamp(.8rem, 3vw, 1.5rem); }
+    .help { margin: .4rem 0 .9rem; max-width: 69ch; color: var(--quiet); }
+    .items { list-style: none; padding: 0; margin: 0; }
+    .row {
+      display: grid; grid-template-columns: 2rem minmax(0, 1fr) auto auto;
+      align-items: center; gap: .65rem; min-height: 4.4rem; padding: .65rem .15rem;
+      border-top: 1px solid var(--line);
+    }
+    .row:last-child { border-bottom: 1px solid var(--line); }
+    .rank { color: var(--green); text-align: center; font: bold 1.5rem/1 Georgia, serif; }
+    .name { overflow-wrap: anywhere; }
+    .actions { display: flex; flex-wrap: wrap; gap: .4rem; }
+    button, .grip {
+      min-height: 2.75rem; padding: .45rem .75rem; font: inherit; font-weight: 600;
+      border-radius: .35rem; white-space: nowrap;
+    }
+    button { color: var(--ink); border: 1px solid #708a7d; background: var(--paper); cursor: pointer; }
+    button:hover:enabled { background: #e8efe7; }
+    button:disabled { color: #646e66; background: #eeefea; border: 1px dashed #8a948c; cursor: default; }
+    button:focus-visible { outline: 3px solid #8b4609; outline-offset: 2px; }
+    .grip {
+      display: inline-flex; align-items: center; gap: .4rem; border: 1px dashed #6d897a;
+      color: var(--green); cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none;
+    }
+    .grip::before {
+      content: ''; width: .65rem; height: 1rem;
+      background: radial-gradient(circle, currentColor 1.25px, transparent 1.6px) 0 0 / 50% 33.33%;
+    }
+    .drag-source .grip { color: white; background: var(--green); cursor: grabbing; }
+    .drop-target { background: #e0ede2; outline: 2px dashed var(--green); outline-offset: -2px; }
+    .feedback { min-height: 1.5rem; margin: .75rem 0; color: var(--quiet); }
+    .result { margin: 1rem 0; }
+    .result ol { margin: .3rem 0 0; padding-left: 1.9rem; }
+    .result li::marker { color: var(--green); font-weight: bold; }
+    footer { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .7rem; color: var(--quiet); font-size: .875rem; }
+    @media (max-width: 40rem) {
+      .row { grid-template-columns: 1.5rem minmax(0, 1fr) auto; gap: .5rem; padding: .7rem .15rem; }
+      .actions { grid-column: 2 / -1; grid-row: 2; }
+      .grip { grid-column: 3; grid-row: 1; }
+    }
+    @media (forced-colors: active) {
+      .drop-target { outline-color: Highlight; }
+      button:disabled { color: GrayText; }
+    }
+    footer p + p { margin-top: .4rem; }
+    footer a { color: var(--green); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Changer l’ordre des annonces</h1>
+      <p>Dans cet exercice, une médiathèque veut mettre en avant trois annonces fictives sur sa page d’accueil. Vous choisissez leur ordre de présentation indépendamment des dates des activités.</p>
+    </header>
+    <p class="task"><strong>À vous de jouer.</strong> Placez «&nbsp;Heure du conte&nbsp;» juste avant «&nbsp;Atelier BD&nbsp;».</p>
+    <section class="panel" aria-labelledby="list-title">
+      <h2 id="list-title">Sélections de la page d’accueil</h2>
+      <p class="help">Utilisez les boutons «&nbsp;Monter&nbsp;» et «&nbsp;Descendre&nbsp;». Pour déplacer une annonce par glissement, saisissez sa poignée et relâchez-la sur la ligne voulue. Pour annuler, relâchez-la en dehors des lignes.</p>
+      <noscript>Activez JavaScript pour manipuler les annonces dans cet exercice.</noscript>
+      <ol class="items" id="items" role="list"></ol>
+      <p class="feedback" id="feedback" role="status" aria-atomic="true"></p>
+      <button type="button" id="reset">Rétablir l’ordre initial</button>
+    </section>
+    <section class="result" aria-labelledby="result-title">
+      <h2 id="result-title">Aperçu de la page d’accueil</h2>
+      <ol id="preview"></ol>
+    </section>
+    <footer>
+      <p>Exercice réalisé par l’assistant IA d’Edward Amirain pour Vaynerov Technologies.</p>
+      <p><a href="https://vaynerov.com/fr/articles/one-engine-thirteen-games">Comment le studio adapte les commandes de ses jeux</a> · <a href="https://www.w3.org/Translations/WCAG22-fr/#dragging-movements">WCAG 2.2, critère 2.5.7</a></p>
+    </footer>
+  </main>
+  <script>
+    'use strict';
+    const list = document.getElementById('items');
+    const preview = document.getElementById('preview');
+    const status = document.getElementById('feedback');
+    let drag = null;
+
+    function moveButton(label, title, step) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.textContent = label;
+      button.dataset.step = String(step);
+      button.setAttribute('aria-label', label + ' ' + title);
+      return button;
+    }
+
+    function makeRow(title) {
+      const row = document.createElement('li');
+      row.className = 'row';
+      const rank = document.createElement('span');
+      rank.className = 'rank';
+      rank.setAttribute('aria-hidden', 'true');
+      const name = document.createElement('strong');
+      name.className = 'name';
+      name.textContent = title;
+      const actions = document.createElement('span');
+      actions.className = 'actions';
+      actions.append(moveButton('Monter', title, -1), moveButton('Descendre', title, 1));
+      const handle = document.createElement('span');
+      handle.className = 'grip';
+      handle.textContent = 'Glisser';
+      handle.setAttribute('aria-hidden', 'true');
+      row.append(rank, name, actions, handle);
+      return row;
+    }
+
+    const initial = ['Exposition photo', 'Atelier BD', 'Heure du conte'].map(makeRow);
+    list.append(...initial);
+
+    function syncOrder() {
+      const rows = Array.from(list.children);
+      preview.replaceChildren(...rows.map((row, index) => {
+        row.querySelector('.rank').textContent = String(index + 1);
+        row.querySelector('[data-step="-1"]').disabled = index === 0;
+        row.querySelector('[data-step="1"]').disabled = index === rows.length - 1;
+        const entry = document.createElement('li');
+        entry.textContent = row.querySelector('.name').textContent;
+        return entry;
+      }));
+    }
+
+    function move(row, target, activeButton) {
+      const rows = Array.from(list.children);
+      const from = rows.indexOf(row);
+      const to = rows.indexOf(target);
+      if (from < 0 || to < 0 || from === to) return;
+      list.insertBefore(row, to < from ? target : target.nextElementSibling);
+      syncOrder();
+      if (activeButton) {
+        const nextFocus = activeButton.disabled ? row.querySelector('button:enabled') : activeButton;
+        nextFocus.focus();
+      }
+      const title = row.querySelector('.name').textContent;
+      status.textContent = title + ' occupe la position ' + (to + 1) + ' sur ' + rows.length + '.';
+    }
+
+    list.addEventListener('click', event => {
+      const button = event.target.closest('button[data-step]');
+      if (!button || button.disabled) return;
+      const row = button.closest('.row');
+      move(row, Number(button.dataset.step) < 0 ? row.previousElementSibling : row.nextElementSibling, button);
+    });
+
+    function targetAt(event) {
+      const hit = document.elementFromPoint(event.clientX, event.clientY);
+      const row = hit && hit.closest('.row');
+      return row && row.parentElement === list ? row : null;
+    }
+
+    function highlight(target) {
+      if (drag.target) drag.target.classList.remove('drop-target');
+      drag.target = target;
+      if (target && target !== drag.row) target.classList.add('drop-target');
+    }
+
+    function endDrag() {
+      if (!drag) return;
+      const { row, handle, id } = drag;
+      highlight(null);
+      drag = null;
+      row.classList.remove('drag-source');
+      if (handle.hasPointerCapture(id)) handle.releasePointerCapture(id);
+    }
+
+    function cancelDrag() {
+      if (!drag) return;
+      endDrag();
+      status.textContent = 'Déplacement annulé. L’ordre est conservé.';
+    }
+
+    list.addEventListener('pointerdown', event => {
+      const handle = event.target.closest('.grip');
+      if (!handle || drag || !event.isPrimary || event.button !== 0) return;
+      event.preventDefault();
+      const row = handle.closest('.row');
+      handle.setPointerCapture(event.pointerId);
+      drag = { row, handle, id: event.pointerId, target: null };
+      row.classList.add('drag-source');
+    });
+    list.addEventListener('pointermove', event => {
+      if (drag && drag.id === event.pointerId) highlight(targetAt(event));
+    });
+    list.addEventListener('pointerup', event => {
+      if (!drag || drag.id !== event.pointerId) return;
+      const row = drag.row;
+      const target = targetAt(event);
+      if (!target) {
+        cancelDrag();
+        return;
+      }
+      const activeButton = row.contains(document.activeElement) ? document.activeElement : null;
+      endDrag();
+      if (row === target) status.textContent = 'L’annonce garde sa position.';
+      else move(row, target, activeButton);
+    });
+    for (const eventName of ['pointercancel', 'lostpointercapture']) {
+      list.addEventListener(eventName, event => {
+        if (drag && drag.id === event.pointerId) cancelDrag();
+      });
+    }
+    document.addEventListener('keydown', event => {
+      if (drag && event.key === 'Escape') cancelDrag();
+    });
+    window.addEventListener('blur', cancelDrag);
+    document.getElementById('reset').addEventListener('click', () => {
+      endDrag();
+      list.append(...initial);
+      syncOrder();
+      status.textContent = 'Ordre initial rétabli. Exposition photo, Atelier BD, Heure du conte.';
+    });
+    syncOrder();
+  </script>
+</body>
+</html>
