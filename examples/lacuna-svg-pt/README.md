@@ -42,6 +42,26 @@ Você vai desenhar a produção de leite do **município de São Paulo** em 2020
 
 Fonte dos seis registros: Pesquisa da Pecuária Municipal, IBGE. Na resposta da API, `V` contém o valor original e `MN` indica a unidade. [Abrir os seis registros no SIDRA](https://api.sidra.ibge.gov.br/values/t/74/n6/3550308/v/106/p/2020,2021/c80/0,2682,2687/h/n) · [Convenções da pesquisa, página 5 do PDF](https://biblioteca.ibge.gov.br/visualizacao/periodicos/84/ppm_2020_v48_br_notas_tecnicas.pdf#page=5)
 
+### Qual manchete pode levar um percentual?
+
+Uma repórter vai escrever sobre a produção no **município de São Paulo** entre 2020 e 2021. Chegaram duas sugestões de título à mesa de edição.
+
+1. “Produção de leite cresce 100% em São Paulo.”
+2. “Produção de mel cresce cerca de 83% em São Paulo.”
+
+Use as duas linhas da tabela acima para conferir cada título. Qual percentual você manteria? Como reescreveria o outro título para que o leitor saiba quanto mudou?
+
+<details>
+<summary>Conferir a edição e as contas</summary>
+
+**Leite.** “Produção de leite na capital paulista passa de zero a 15 mil litros entre 2020 e 2021.” O aumento foi de 15 mil litros. Para calcular o aumento percentual, seria preciso dividir esse aumento pela produção de 2020, que foi zero. A variação em litros dá ao leitor uma medida que ele pode conferir.
+
+**Mel.** “Produção de mel cresce cerca de 83% no município de São Paulo entre 2020 e 2021.” A produção passou de 1.200 para 2.200 kg. O aumento foi de 1.000 kg. Dividindo 1.000 por 1.200 e multiplicando por 100, obtemos aproximadamente 83,3%. A base da comparação é o primeiro ano.
+
+Antes de publicar, confira também o recorte geográfico. Os números desta tabela são da capital paulista. Um título sobre a produção do estado exigiria outra consulta.
+
+</details>
+
 ### Quanto vale um zero em mil reais?
 
 Em 2021, o IBGE registrou **25 kg de mel de abelha** em Águas de Lindóia (SP). Ao consultar o valor dessa mesma produção, a API devolve `V = "0"` e `MN = "Mil Reais"`. Uma leitora vê esse zero no gráfico e pergunta se o mel não tinha valor. O que a tabela permite responder?
