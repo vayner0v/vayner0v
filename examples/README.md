@@ -70,6 +70,7 @@
 
 ## Français
 
+- [Où couper « 12 500 m » ?](https://vaynerov-line-measure-tw.easy-luck-0377.chatgpt.site/fr-ch/distance-course.html) · Rétrécissez la fiche d’une course pour voir quand le « m » se détache ou que la distance dépasse du cadre.
 - [Xenoglyph : que remettre dans les cases 3 et 4 ?](xenoglyph-signal-fr/README.md) · Une manche à lire à deux, avec la réponse et une capture du jeu en français.
 - [Bulle, 2125 : quelle commune à la date de la fiche ?](bulle-2125/README.md) · Reproduire en SQL les cinq correspondances obtenues pour trois fiches d’archives fribourgeoises.
 - [3012 ou 3001 Berne ? Une visite et une enveloppe aux Archives](adresses-archives-berne-fr/README.md) · Inverser deux lignes d’un annuaire et vérifier le code postal sur chaque document.
