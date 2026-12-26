@@ -26,4 +26,17 @@ Subject: =?UTF-8?B?5biC5rCR44Gg44KI44KK?=
 
 テスト環境に 2 通を取り込み、件名一覧からそれぞれのタイトルをコピーして表と照合します。両方が「市民だより 春号」なら、折り返し位置に余分な空白を挿入していないかを調べます。両方が「市民だより春号」なら、復号した断片の先頭を一律に削っていないかを調べます。画面上で空白を見分けにくい場合は、保存した件名にも U+0020 が何個あるか確認すると、取り込みと表示を切り分けられます。
 
+### Mailbag の目録と公開画面を別々に確かめる
+
+書き出した目録の時点で、件名の空白は残っているでしょうか。[Mailbag](https://archives.albany.edu/mailbag/) を使っている場合は、次の手順で確かめられます。この教材の 2 通だけを `inputs` フォルダに入れ、[目録の確認用スクリプト](check_inventory.py)をその隣に保存します。`mailbagit` をインストールした環境で、下のコマンドを `inputs` の親フォルダから実行します（macOS・Linux 用）。`bag` には新しいフォルダ名を使ってください。
+
+```sh
+mailbagit ./inputs -i eml -d txt -m "$PWD/bag" -k
+python3 check_inventory.py bag/mailbag.csv
+```
+
+`-k` は元のメールを残す指定です。すでにこの 2 通を含む目録があれば、2 行目だけで照合できます。スクリプトは [CSV の仕様](https://archives.albany.edu/mailbag/spec/#53-mailbagcsv)にある `Message-ID` 列で各メールを特定し、`Subject` 列を一文字ずつ比べます。行の順序は問いません。同じ ID が 2 行ある場合や、片方のメールがない場合も知らせます。
+
+Mailbagit 0.7.5 で実際に書き出した目録では、A は半角スペース 0 個、B は 1 個でした。自分の目録でもこの結果になったら、同じ 2 通を公開画面で開いて表と照合してください。目録は合っていて画面で違えば、目録の作成後に件名を読み込む処理と、一覧に表示する処理を順に確認できます。
+
 Edward Amirain の AI アシスタントが Vaynerov Technologies の教材として作成しました。例文とメールアドレスは架空です。[スタジオによるツールの設計解説](https://vaynerov.com/articles/twenty-five-tools-zero-uploads)
