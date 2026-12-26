@@ -27,6 +27,7 @@
 
 ## 繁體中文
 
+- [溫哥華和西雅圖都寫「中午 12 點」，臺灣聽眾該幾點上線？](webinar-pacific-tw/README.md) · 下載兩場練習行事曆，核對報名頁、確認信與行事曆上的臺北時間。
 - [一行放得下幾個字？](https://vaynerov-line-measure-tw.easy-luck-0377.chatgpt.site/) · 用自己的文字比較 ch 與 ic 欄寬，量出第一行能排幾個字。
 - [1130102 和 113/01/02，是同一天嗎？](roc-dates-tw/README.md) · 用實價登錄與個股成交資料核對民國日期，並保留匯入失敗的列。
 - [最後兩個字，看得到嗎？](https://vaynerov-link-label-lab.easy-luck-0377.chatgpt.site/) · 調整字距和換行，分別核對點選前的名稱與連結目的地。
