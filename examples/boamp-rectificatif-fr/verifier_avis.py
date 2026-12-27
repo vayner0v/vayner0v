@@ -23,6 +23,29 @@ def consulter(identifiant):
         return json.load(reponse)
 
 
+def lire_avis_lie(formulaire, identifiant, numero):
+    if "annulation" in formulaire and "rectificatif" in formulaire:
+        raise ValueError(f"{numero} : plusieurs types d’avis, consulter la source.")
+    if "annulation" in formulaire:
+        avis = formulaire["annulation"]
+        titre = "Avis d’annulation"
+        champ = "infosAnnulation"
+        libelle = "Motif ou précisions"
+    elif "rectificatif" in formulaire:
+        avis = formulaire["rectificatif"]
+        titre = "Avis rectificatif"
+        champ = "infosRectif"
+        libelle = "Texte du rectificatif"
+    else:
+        return "Avis lié", "Consulter le texte de l’avis lié."
+
+    reference = avis.get("avisInitial", {}).get("idWeb")
+    if reference and reference != identifiant:
+        raise ValueError(f"{numero} : les deux références à l’avis initial divergent.")
+    texte = avis.get(champ)
+    return titre, f"{libelle} : {texte}" if texte else "Consulter le texte de l’avis lié."
+
+
 def afficher(export, identifiant):
     lignes = export["results"]
     if export["total_count"] != len(lignes):
@@ -42,20 +65,16 @@ def afficher(export, identifiant):
         est_initial = numero == identifiant
         if est_initial and "initial" not in formulaire:
             raise ValueError("Cet exercice attend un avis initial au format FNSimple.")
-        role = "Avis initial" if est_initial else "Avis lié"
+        role, precisions = "Avis initial", None
+        if not est_initial:
+            role, precisions = lire_avis_lie(formulaire, identifiant, numero)
         print(f"{ligne['dateparution']} | {role} {numero}")
         brut = ligne["datelimitereponse"]
         print("  Champ datelimitereponse :", "non renseigné" if brut is None else brut)
-        if not est_initial:
-            correction = formulaire.get("rectificatif", {})
-            if correction:
-                reference = correction.get("avisInitial", {}).get("idWeb")
-                if reference and reference != identifiant:
-                    raise ValueError(f"{numero} : les deux références à l’avis initial divergent.")
-            texte = correction.get("infosRectif")
-            print("  Texte du rectificatif :", texte or "Consulter le texte de l’avis lié.")
+        if precisions:
+            print(f"  {precisions}")
         print(f"  https://www.boamp.fr/pages/avis/?q=idweb:{numero}")
-    print("Avant de programmer une alerte, vérifier la dernière échéance et son fuseau sur le profil d’acheteur.")
+    print("Avant de programmer une alerte, vérifier sur le profil d’acheteur que le marché ou le lot concerné est toujours ouvert, puis confirmer son échéance et son fuseau.")
 
 
 def main():

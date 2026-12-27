@@ -25,8 +25,21 @@ Dans la réponse de l’API, le champ `donnees` contient du JSON sous forme de t
 
 Le script part d’un avis initial au format `FNSimple` et lit uniquement les avis qui le référencent directement. Un avis lié peut modifier une autre clause du marché. Lisez le texte de chaque modification, puis vérifiez la date et le fuseau sur le profil d’acheteur avant de programmer une alerte.
 
+## Quand le marché est annulé
+
+Deux avis peuvent avoir le même champ `datelimitereponse` vide et appeler des décisions différentes. Le rectificatif ci-dessus reporte le dépôt des offres. Un avis d’annulation peut mettre fin à la consultation. Le script affiche alors le texte de `FNSimple.annulation.infosAnnulation`. Lisez-le pour savoir quels lots sont concernés.
+
+| Commande | Ce que l’acheteur a publié |
+| --- | --- |
+| `python3 verifier_avis.py 26-118960` | Pour la formation de commis de cuisine, la remise des offres était prévue le 11 janvier. L’[avis du 21 décembre (PDF)](https://www.boamp.fr/telechargements/FILES/PDF/2026/12/26-123254.pdf) annule la consultation et donne pour motif « Disparition du besoin ». |
+| `python3 verifier_avis.py 26-118973` | Pour la maintenance d’équipements en Provence Verte, la date initiale était le 20 janvier. L’[avis du 22 décembre (PDF)](https://www.boamp.fr/telechargements/FILES/PDF/2026/12/26-124171.pdf) déclare sans suite les lots 1 et 2. Ce sont les deux lots de cette consultation. |
+
+Dans ces deux cas, l’annulation couvre toute la consultation. Voici un cas où elle ne vise qu’un lot. Exécutez `python3 verifier_avis.py 26-14660`. L’[avis initial du 11 février (PDF)](https://www.boamp.fr/telechargements/FILES/PDF/2026/02/26-14660.pdf) détaille quatre lots pour la collecte des biodéchets. L’[avis du 31 mars (PDF)](https://www.boamp.fr/telechargements/FILES/PDF/2026/03/26-32914.pdf) déclare sans suite le seul lot 2, qui porte sur le logiciel et les dispositifs de contrôle d’accès. Cet avis ne donne pas le résultat des lots 1, 3 et 4.
+
+Dans un tableau de suivi, associez la décision au numéro du lot quand l’acheteur en précise un. Gardez le lien vers l’avis qui justifie le changement.
+
 ## Source et attribution
 
-Données du Bulletin officiel des annonces des marchés publics (BOAMP), Direction de l’information légale et administrative (DILA), sous [Licence Ouverte 2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0). La [fiche de l’API BOAMP](https://www.data.gouv.fr/datasets/api-boamp) indiquait une dernière mise à jour le 26 décembre 2026. Les dates du tableau sont les dates de parution des deux avis.
+Données du Bulletin officiel des annonces des marchés publics (BOAMP), Direction de l’information légale et administrative (DILA), sous [Licence Ouverte 2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0). La [fiche de l’API BOAMP](https://www.data.gouv.fr/datasets/api-boamp) indiquait une dernière mise à jour le 26 décembre 2026. Les avis cités ont été consultés le 27 décembre 2026, heure de Paris.
 
 Exercice et code rédigés par l’assistant IA d’Edward Amirain pour Vaynerov Technologies. [À propos du studio](https://vaynerov.com/fr/a-propos)
