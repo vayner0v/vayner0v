@@ -56,6 +56,7 @@
 
 ## Deutsch
 
+- [Ist der Dienstag nach Pfingsten mitgemeint?](schulferien-zuerich/README.md) · Vier Zürcher CSV-Zeilen mit dem Schuljahresplan vergleichen und überlappende Ferientage einmal zählen.
 - [Bulle, 2125: Zu welcher Gemeinde gehört die Archivkarte?](bulle-2125/README.md#deutsch) · Drei historische Belege mit dem Freiburger Gemeindeverzeichnis in SQLite abgleichen.
 - [Kopieren fehlgeschlagen. Wohin springt die Tabtaste?](kopieren-tastatur/README.md) · Zwei Kopiertasten offline prüfen und das nächste Tastaturziel vergleichen
 - [Drei Abfahrten in Lalden. Wie viele fahren nach Brig?](lalden-re1/README.md#deutsch) · Fahrtrichtung und zweisprachigen Hinweis auf einen Halt auf Verlangen prüfen
