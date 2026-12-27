@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Vaynerov Technologies — Articles &amp; Blog</title>
+    <link>https://vaynerov.com/articles</link>
+    <description>Engineering deep-dives, build stories, essays, and lab notes from Vaynerov Technologies.</description>
+    <item>
+      <title>What We Shipped in Public in 2026</title>
+      <link>https://vaynerov.com/articles/the-year-in-public</link>
+      <guid isPermaLink="true">https://vaynerov.com/articles/the-year-in-public</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The website is live: a software studio that publishes its prices</title>
+      <link>https://vaynerov.com/articles/the-site-is-live</link>
+      <guid isPermaLink="true">https://vaynerov.com/articles/the-site-is-live</guid>
+      <pubDate>Fri, 24 Apr 2026 09:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
