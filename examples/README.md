@@ -125,6 +125,7 @@
 
 ## Italiano
 
+- [Nella locandina si vede l’ora. Si vede anche la sala?](locandina-animata-it/README.md) · Confronta una GIF di due fotogrammi con la copia WebP prima di inviare l’invito ai soci.
 - [Il tabellone ha ricevuto 200. Può già mostrare l’orario?](attesa-http-it/README.md) · Esegui due prove HTTP per distinguere l’arrivo delle intestazioni dalla lettura dell’orario completo.
 - [Due file si chiamano `programma.txt`. Quale va inviato ai soci?](versioni-programma-it/README.md) · Apri due piccoli ZIP e ritrova l’orario approvato per l’assemblea.
 - [Tre schede, due terremoti. Quali schede abbineresti?](schede-sismiche-it/README.md) · Ricostruisci due eventi del Servizio Sismico Svizzero e scopri perché contare le pagine non basta.
