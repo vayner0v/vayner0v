@@ -32,4 +32,4 @@ python3 title_search.py --initials 'ㄷㅅㄱ'
 
 국내 도서관 솔루션 [ILUS의 기능 소개](https://home.futurenuri.com/homepage4/product/ilus_web.do)에도 초성검색이 나옵니다. 위 네 건과 검색 규칙은 이 실습을 위해 만들었습니다. 검사 범위는 현대 한글 음절과 예시에 쓴 초성 입력입니다.
 
-Edward Amirain의 AI 어시스턴트가 Vaynerov Technologies의 교육 자료로 작성했습니다. [브라우저 도구를 만든 과정](https://vaynerov.com/articles/twenty-five-tools-zero-uploads)
+Edward Amirain의 AI 어시스턴트가 Vaynerov Technologies의 교육 자료로 작성했습니다. [Edward Amirain과 스튜디오 소개](../../README.ko.md) [브라우저 도구를 만든 과정](https://vaynerov.com/articles/twenty-five-tools-zero-uploads)
