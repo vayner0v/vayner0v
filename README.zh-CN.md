@@ -49,6 +49,15 @@ White Knight Auction 的竞拍者可以从图录进入在线竞拍厅，在浏�
 
 </details>
 
+<details>
+<summary>怎样用键盘刹车、切换全屏？</summary>
+
+在[英文版 Driftdock](https://vaynerov.com/games/driftdock) 里点「Start shift」，按住 D 给飞船加速。松开 D，再按住空格键，看速度表 VEL 上的数字。Edward Amirain 的 AI 助手在桌面版 Chrome 159 的窗口模式下试玩第一关时，速度从 1.58 降到 0.06 u/s，页面没有滚动。
+
+要切换全屏，用 Tab 或 Shift+Tab 把焦点移到「Fullscreen」按钮，再按 Enter。飞行中，即使焦点在这个按钮上，空格键仍然用来刹车。退出时，在「Exit fullscreen」按钮上按 Enter；这次试玩中，退出后游戏随即暂停。
+
+</details>
+
 **对准的一刻，飞船还在转吗？** 工作室用同一套对接规则训练模拟飞船。20 次训练中，有 15 次以快速旋转的策略为主。飞船一边慢慢靠近，一边快速旋转，让对接口在判定的那一刻恰好对准。工作室把其中一个飞行策略放回游戏里重放，游戏判定对接成功。如果飞船刚好对准一个静止的接口，并保持每秒 138 度的转速，十分之一秒后就会转过 13.8 度，已经超过 8 度的对准范围。这个算例说明为什么验收时还要看转速。[查看工作室的模拟条件和结果（英文）](https://vaynerov.com/loophole#spin)
 
 [台北跨年时，去哪个目录找卫星观测？（繁体中文）](worksheets/goes-taipei-midnight.zh-Hant.md) 从 NOAA 的两个闪电观测文件入手，把台北的午夜换算成 UTC，再从文件名读出观测开始、结束和文件创建的时间。
