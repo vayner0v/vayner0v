@@ -6,6 +6,15 @@
 
 [简体中文练习目录](examples/README.md#简体中文)
 
+## 读年度回顾：地图上的一个点在哪里？
+
+Vaynerov Technologies 的[2026 年公开项目回顾（英文）](https://vaynerov.com/articles/the-year-in-public)里有两颗可以转动的地球。假设你要为一张截图写图注：同样是地图上的一个点，它在天空、地面，还是地下？
+
+- 在闪电地图 [Arc](https://vaynerov.com/arc) 上挑一个闪光点。卫星从轨道上看云顶，坐标标的是闪光在观测图像中的中心。图注可以写“卫星在这一带观测到闪光”；仅凭这个点，无法判断闪电击中了哪栋楼。[Arc 的观测原理（英文）](https://vaynerov.com/articles/arc-is-live)
+- 在地震图 [Tremor](https://vaynerov.com/tremor) 上看地球的剖面。每个点按美国地质调查局目录给出的震源深度放置。写图注时可以留两个空：“震中在＿＿附近，震源深约＿＿公里。”把第二个空补上，读者就知道为什么点会出现在地球内部。[Tremor 怎样画出震源深度（英文）](https://vaynerov.com/articles/tremor-is-live)
+
+年度回顾由 Vaynerov Technologies 发布于 2026 年 12 月 27 日。本节中文读图练习由创始人 Edward Amirain 的 AI 助手编写。
+
 ## 看一个实际项目
 
 White Knight Auction 的竞拍者可以从图录进入在线竞拍厅，在浏览器里出价。拍卖师和记录员看到的是同一场拍卖的数据。我们为这家拍卖行设计、开发并运营这套平台。[项目案例（英文）](https://vaynerov.com/work/white-knight-auction) · [拍卖行对开发团队的介绍（英文）](https://whiteknightauction.com/about)
