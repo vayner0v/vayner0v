@@ -48,3 +48,28 @@ node read-relay.mjs
 [工作室的原始公开笔记](https://njump.me/nevent1qgs9zrummn0uklfmhgv7y6tqz2axyek698nwkp6nhj6fq7gaaq2wekcpzemhxue69uhhyetvv9ujuurjd9kkzmpwdejhgqpqtyh0e0yn608g9q8qy79n9t4uwl3j7zgpd4m87x3ypw222kyrcz8q5vlt3x) · [NIP-01 的事件与签名规则](https://github.com/nostr-protocol/nips/blob/master/01.md#events-and-signatures) · [工作室与创始人](https://vaynerov.com/about#founder)
 
 本练习在 AI 辅助下编写。样本来自工作室的公开发布记录，两个对照样本只在本地生成。
+
+### 更正后的长文，在目录里算几篇？
+
+甲馆发了一篇冬季开馆公告，一周后改了标题，补上周六的开放时间。乙馆也发了一篇公告。两家碰巧都用了 `opening-hours` 这个标识。现在把下面四条记录按收到的顺序导入目录：读者应该看到几篇文章？更正后的公告应该显示哪天首发？
+
+这是一个长文（`kind: 30023`）编目练习。甲馆和乙馆代表不同的作者公钥，馆名、标题、日期都是虚构的。表中时间统一为 UTC。
+
+| 收到的顺序 | 作者 | `d` 标识 | 收到的标题 | 版本更新时间 | 作者填写的首发时间 |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 甲馆 | `opening-hours` | 周六开馆时间 | 12 月 28 日 12:00 | 12 月 21 日 09:00 |
+| 2 | 乙馆 | `opening-hours` | 周六开馆时间 | 12 月 26 日 10:00 | 未注明 |
+| 3 | 甲馆 | `opening-hours` | 冬季开馆时间 | 12 月 21 日 09:00 | 12 月 21 日 09:00 |
+| 4 | 甲馆 | `winter-route` | 冬季参观路线 | 12 月 27 日 13:00 | 12 月 27 日 13:00 |
+
+**目录里应有三篇文章。** 第 1 和第 3 条是甲馆同一篇公告的两个版本。目录采用第 1 条的标题，首发栏填 12 月 21 日，更新栏填 12 月 28 日。第 3 条虽然来得晚，内容却更早。乙馆的公告与甲馆的更正版同名，标识也相同，但作者公钥不同。它应当单列，首发栏保留“未注明”。甲馆的参观路线也单列。
+
+下载 [article-dates.sql](article-dates.sql)，在该文件所在的目录运行下面的命令。它直接在内存里生成目录，输出精确到秒的 UTC 时间。
+
+```sh
+sqlite3 -header -column :memory: < article-dates.sql
+```
+
+核对导入器时，先看目录中能否同时找到两家馆的公告，再看甲馆的标题与两栏日期。长文地址由事件类型、作者公钥和 `d` 共同确定。对同一地址，本例中 `created_at` 较大的版本进入目录。可选的 `published_at` 标签记录作者给出的首次发表时间。仅凭乙馆这条记录，无法补出首发日期。四行数据没有同一地址更新时间相同的不同版本。这个查询只演示目录展示，原始版本可以另行保留。[NIP-01 的事件规则](https://github.com/nostr-protocol/nips/blob/master/01.md#kinds) · [NIP-23 的长文元数据](https://github.com/nostr-protocol/nips/blob/master/23.md#metadata)
+
+本节由 Edward Amirain 的 AI 助手为 Vaynerov Technologies 编写并测试。
