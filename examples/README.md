@@ -109,6 +109,7 @@
 
 ## English
 
+- [Which annual report takes the reader to the right edition?](annual-report-links-ie/README.md) · Proofread four English and Irish PDF links against their covers.
 - [Two routes to the same museum badge](museum-badge-evidence/README.md) · Compare three scripted visits, then try a second handover card to see which details a visitor checks.
 - [Can visitors still find a withdrawn quote in the catalogue?](oral-history-search/README.md) · Python example with English and Welsh catalogue text
 - [Software scope change worksheet](../worksheets/scope-change-zh-en.md) · Decide when a shipping address should lock, then write a check the client and developer can both run.
