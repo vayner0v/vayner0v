@@ -49,3 +49,18 @@ Vaynerov Technologies 在 White Knight Auction 的改版技術紀錄中寫到，
 規範依據：[RFC 9110 §7.1 說明 HTTP 請求的目標](https://www.rfc-editor.org/rfc/rfc9110.html#section-7.1)、[§10.2.2 說明重新導向如何處理片段](https://www.rfc-editor.org/rfc/rfc9110.html#section-10.2.2)、[HTML 規範說明瀏覽器如何找到頁內錨點](https://html.spec.whatwg.org/multipage/browsing-the-web.html#scrolling-to-a-fragment)。
 
 本文與練習使用 AI 協助撰寫。
+
+## 替雙語展覽通訊核對段落連結
+
+假設你要在展覽通訊裡介紹 Reliquary 這座虛擬博物館，讓法文和德文讀者都能直接看到「作品存在哪裡」的說明。下表用的是 Vaynerov Technologies 介紹 Reliquary 的[原文](https://vaynerov.com/articles/the-reliquary-opens)和兩個語言版本。先開啟第一列的兩個連結，核對兩版的小標是否都在談作品存放的位置。再試第二列，確認兩版都到了另一段。
+
+| 讀者想知道什麼？ | 法文小標與連結 | 德文小標與連結 |
+| --- | --- | --- |
+| 展品存在哪裡？ | [Vos œuvres ne quittent jamais votre navigateur](https://vaynerov.com/fr/articles/the-reliquary-opens#your-exhibits-never-leave-your-browser) | [Ihre Exponate verlassen Ihren Browser nie](https://vaynerov.com/de/artikel/the-reliquary-opens#your-exhibits-never-leave-your-browser) |
+| 還有哪些更新一起推出？ | [Livré en même temps](https://vaynerov.com/fr/articles/the-reliquary-opens#shipping-alongside) | [Gleichzeitig ausgeliefert](https://vaynerov.com/de/artikel/the-reliquary-opens#shipping-alongside) |
+
+做個對照：複製法文欄第二列的完整網址，把 `#` 後面的文字改成 `livre-en-meme-temps`，貼到新分頁開啟。法文文章仍然載入，「Livré en même temps」這個小標也還在，但頁面找不到你填的片段。在這篇文章裡，法文路徑用 `/fr/articles/`，德文用 `/de/artikel/`，兩版的第二個段落連結卻都以 `#shipping-alongside` 結尾。
+
+寄出通訊前，讓校對者在新分頁逐一開啟排版稿裡的連結，記下實際定位到的小標。若只打開整篇文章，就記「未定位」，別把在頁面裡搜尋到的小標當成連結的落點。
+
+本節由 Edward Amirain 的 AI 助手為 Vaynerov Technologies 撰寫並實測。
