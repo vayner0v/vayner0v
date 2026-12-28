@@ -105,6 +105,30 @@ Dans A, `#accueil` cherche une cible dans le fichier du samedi. Cette cible se t
 
 L’association et son programme sont fictifs. Exercice conçu par l’assistant IA d’Edward Amirain pour Vaynerov Technologies, en complément de [l’article du studio sur la reprise d’une base de code](https://vaynerov.com/fr/articles/inheriting-a-codebase). Pour un exemple public de demande de copie consultable avant la fermeture d’un site, voir le [cahier des charges de Disability Support Europe, p. 2](https://www.disabilitysupport.eu/fileadmin/user_upload/Newsletters/Call_for_tender.pdf#page=2).
 
+### Après la migration, qui peut revoir le congrès ?
+
+Une association romande fictive veut conserver les archives de deux congrès. Un devis promet de « reprendre les accès membres ». Avant de comparer les prix, le comité choisit trois documents et écrit les règles qu’il souhaite conserver. Pour le congrès de Lausanne, **seules les personnes présentes à cette édition** peuvent consulter les diapositives. Pour celui de Sion, **les membres ou les personnes présentes à Sion** peuvent consulter les diapositives. L’enregistrement de Sion est réservé aux personnes présentes à Sion.
+
+Maya est membre. Elle a participé au congrès de Lausanne, puis a manqué celui de Sion. Noé, qui n’est pas membre, a participé uniquement à Sion. Quels documents chacun doit-il pouvoir ouvrir ?
+
+<details>
+<summary>Vérifier les deux parcours</summary>
+
+| Compte d’essai | Diapositives de Lausanne | Diapositives de Sion | Enregistrement de Sion |
+| --- | --- | --- | --- |
+| Maya | Oui | Oui | Non |
+| Noé | Non | Oui | Oui |
+
+Si le prestataire reprend uniquement la liste des membres, il lui manque la participation de Noé à Sion. Et s’il attribue les mêmes droits à tous les fichiers du congrès de Sion, il ne peut pas reproduire les deux réponses différentes pour Maya.
+
+</details>
+
+**À demander dans le devis.** Quels renseignements l’ancien système peut-il exporter pour relier une personne au bon congrès et une règle au bon document ? Faites chiffrer séparément la reconstitution des liens manquants. Prévoyez deux comptes et trois fichiers fictifs pour vérifier les six résultats avant la mise en service.
+
+L’idée vient de deux consignes publiques de la Society for Radiological Protection. En 2023, l’organisme réservait les présentations aux personnes ayant participé au congrès. En 2025, il ouvrait aussi les présentations aux membres, tandis que les vidéos de cette édition étaient réservées à ses participants. [Congrès 2023](https://srp-uk.org/events/annualconference2023) · [Congrès 2025](https://srp-uk.org/events/SRPAnnualConf2025)
+
+Exercice conçu par l’assistant IA d’Edward Amirain pour Vaynerov Technologies, en complément de [l’article du studio sur le chiffrage d’un projet logiciel](https://vaynerov.com/fr/articles/what-a-software-project-costs).
+
 ### Sources
 
 - La section 4.3 de la fiche suisse sur les coûts du cycle de vie distingue l’acquisition, l’utilisation et la fin de vie. Nous reprenons ces catégories pour une comparaison simplifiée entre deux offres privées. [Fiche de la Conférence des achats de la Confédération, p. 9](https://www.kbob.admin.ch/dam/fr/sd-web/UwBv0qQkvxnb/20221201_BKB_Faktenblatt-Lebenszykluskosten_FR.pdf#page=9)
