@@ -26,6 +26,30 @@ Damit ergibt der Bericht **13 Pakete in 2026-W53 und 2 in 2027-W01**. Wer direkt
 
 Für diesen Bericht rechnet das Skript jeden Zeitstempel in die vereinbarte Berichtszeitzone um. Aus dem lokalen Datum bestimmt es **Wochenjahr und Wochennummer gemeinsam**. Bei Monatsberichten, Geschäftsjahren oder anderen Wochenregeln muss das Team die passende Einteilung gesondert festlegen.
 
+## Eine gelieferte Kalenderwoche beim Import prüfen
+
+Die Datei des Lieferanten enthält bereits eine Spalte mit der Kalenderwoche. Am 1. Januar steht dort `2027-W01`. Diese Woche gibt es tatsächlich. Sie beginnt aber erst am Montag, dem 4. Januar. Wer beim Import nur prüft, ob der Schlüssel im Kalender vorkommt, übernimmt die Buchung in die falsche Wochenliste.
+
+Für die Abnahme vereinbaren Depot und Lieferant zwei Felder: das **Buchungsdatum in Zürich** und einen Schlüssel mit vierstelligem ISO-Wochenjahr, grossem W und zweistelliger Wochennummer, etwa `2026-W53`. Mit diesen fünf Zeilen kann das Team prüfen, welche Rückmeldung der Import für jeden Fall gibt.
+
+| Buchungsdatum in Zürich | Gelieferter Schlüssel | Erwartung beim Import |
+| --- | --- | --- |
+| 2027-01-01 | `2026-W53` | Übernehmen. Die Woche begann am 28. Dezember 2026. |
+| 2027-01-01 | `2027-W53` | Zurückweisen. Das ISO-Wochenjahr 2027 hat 52 Wochen. |
+| 2027-01-01 | `2027-W01` | Zurückweisen. Der Schlüssel ist gültig, gehört aber zu einem anderen Zeitraum. |
+| 2027-01-04 | `2027-W1` | Schreibweise beanstanden. Die vereinbarte Spalte verlangt `W01`. |
+| 2024-12-30 | `2025-W01` | Übernehmen. Auch ein Dezembertag kann bereits zur ersten Woche des Folgejahres gehören. |
+
+Zum Nachrechnen [importwoche.py](importwoche.py) herunterladen und im selben Ordner eine Zeile ausprobieren. Das erste Argument ist ein lokales Datum. Liegt die Buchung als UTC-Zeitstempel vor, zuerst wie im Wochenbericht oben in Zürcher Zeit umrechnen.
+
+```sh
+python3 importwoche.py 2027-01-01 2027-W01
+```
+
+Die Ausgabe nennt den Montag der gelieferten Woche und den Schlüssel, zu dem die Buchung gehört. Das Prüfprogramm braucht Python ab 3.9 und verwendet die [Rückrechnung vom ISO-Wochenjahr zum Kalenderdatum](https://docs.python.org/3/library/datetime.html#datetime.date.fromisocalendar). Eine passende Zeile liefert den Exitcode 0, eine beanstandete Zeile den Exitcode 1. So kann das Depot dieselben Fälle nach einem Update seines Lieferanten erneut prüfen.
+
+Ergänzung zum Import: erstellt und geprüft vom KI-Assistenten von Edward Amirain für Vaynerov Technologies.
+
 Python dokumentiert die [ISO-Kalenderwoche](https://docs.python.org/3/library/datetime.html#datetime.date.isocalendar) und die [Umrechnung mit IANA-Zeitzonen](https://docs.python.org/3/library/zoneinfo.html).
 
 [Edward Amirain · Vaynerov Technologies](https://vaynerov.com/about#founder). Mit KI-Unterstützung erstellt. Alle Buchungen sind erfunden.
