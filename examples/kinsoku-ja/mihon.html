@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>見出しのかぎ括弧はどこで折り返す？</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; color: #232f2c; background: #f6f3e9; font: 1rem/1.7 system-ui, sans-serif; }
+  main { max-inline-size: 56rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
+  h1 { font-size: clamp(1.65rem, 4vw, 2.6rem); line-height: 1.35; margin-block: 0 1rem; }
+  fieldset { margin: 1.5rem 0; padding: .5rem 1rem; border: 1px solid #79847a; }
+  label { display: inline-block; padding: .3rem .6rem .3rem 0; }
+  .samples { --measure: 6em; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
+  main:has(#nine:checked) .samples { --measure: 9em; }
+  main:has(#wide:checked) .samples { --measure: 16em; }
+  section { background: white; border-block-start: .25rem solid #326655; padding: 1rem; }
+  h2 { font-size: 1rem; font-weight: 650; margin: 0; }
+  .headline { font: 1.125rem/1.75 "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    inline-size: var(--measure); max-inline-size: 100%; margin-block: 1rem .3rem;
+    background: #f4f1e7; outline: 1px dashed #8c8b79; }
+  .strict { line-break: strict; }
+  .anywhere { line-break: anywhere; }
+  footer { margin-block-start: 1.8rem; font-size: .875rem; }
+  a { color: #125b47; }
+</style>
+</head>
+<body>
+<main>
+  <h1>見出しのかぎ括弧はどこで折り返す？</h1>
+  <p>架空の展覧会の見出しです。6emでは各行の末尾を、9emでは次の行の先頭を見てください。点線が文字を配置できる範囲です。</p>
+  <fieldset>
+    <legend>見出しの組み幅</legend>
+    <label><input type="radio" name="measure" id="six" checked> 6em</label>
+    <label><input type="radio" name="measure" id="nine"> 9em</label>
+    <label><input type="radio" name="measure" id="wide"> 16em</label>
+  </fieldset>
+  <div class="samples">
+    <section>
+      <h2>禁則を適用 <code>strict</code></h2>
+      <p class="headline strict">春の企画展「紙の旅」を開きます。</p>
+    </section>
+    <section>
+      <h2>括弧の前後も改行可 <code>anywhere</code></h2>
+      <p class="headline anywhere">春の企画展「紙の旅」を開きます。</p>
+    </section>
+  </div>
+  <p>横幅を変えたとき、始め括弧は題名の最初の文字と同じ行にありますか。終わり括弧は最後の文字と同じ行にありますか。</p>
+  <footer>作成：Edward Amirain の AI アシスタント（Vaynerov Technologies）<br>
+    <a href="https://vaynerov.com/articles/where-a-line-breaks" lang="en">Where a Line Breaks</a>（スタジオの技術記事、英語）</footer>
+</main>
+</body>
+</html>
