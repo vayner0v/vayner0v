@@ -129,6 +129,7 @@
 
 ## Italiano
 
+- [Questa figura regge una colonna da 15 cm?](densita-stampa-it/README.md) · Misura sul PDF lo stesso JPEG impaginato a due larghezze e controlla se i pixel bastano per la stampa.
 - [Nella locandina si vede l’ora. Si vede anche la sala?](locandina-animata-it/README.md) · Confronta una GIF di due fotogrammi con la copia WebP prima di inviare l’invito ai soci.
 - [Il tabellone ha ricevuto 200. Può già mostrare l’orario?](attesa-http-it/README.md) · Esegui due prove HTTP per distinguere l’arrivo delle intestazioni dalla lettura dell’orario completo.
 - [Due file si chiamano `programma.txt`. Quale va inviato ai soci?](versioni-programma-it/README.md) · Apri due piccoli ZIP e ritrova l’orario approvato per l’assemblea.
