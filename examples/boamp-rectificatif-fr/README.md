@@ -25,6 +25,16 @@ Dans la réponse de l’API, le champ `donnees` contient du JSON sous forme de t
 
 Le script part d’un avis initial au format `FNSimple` et lit uniquement les avis qui le référencent directement. Un avis lié peut modifier une autre clause du marché. Lisez le texte de chaque modification, puis vérifiez la date et le fuseau sur le profil d’acheteur avant de programmer une alerte.
 
+## Quand faut-il poser sa question ?
+
+Une équipe prévoit de demander une précision à France Éducation international le lundi 11 janvier 2027. Son calendrier affiche bien le 20 janvier pour le dépôt des offres. A-t-elle prévu sa question assez tôt ?
+
+Le [règlement de la consultation, section VIII.1, page 16 (PDF)](https://www.marches-publics.gouv.fr/index.php?page=Entreprise.EntrepriseDownloadReglement&id=MzExMTM5Mg==&orgAcronyme=f2h#page=16) demande aux candidats de poser leurs questions par écrit sur PLACE au plus tard dix jours calendaires avant la remise des offres. Il précise que ces délais sont recalculés si la remise est reportée.
+
+En remontant de dix jours à partir du **mercredi 20 janvier**, on arrive au **dimanche 10 janvier**. Le lundi 11 est déjà à neuf jours du dépôt. Pour organiser le travail de l’équipe, programmez un rappel avant le week-end. La clause ne donne pas d’heure distincte pour les questions.
+
+Gardez un second repère pour relire les réponses. Si une précision est nécessaire pour préparer l’offre, l’acheteur prévoit de publier une réponse commune sur PLACE au plus tard six jours calendaires avant le dépôt. Ici, ce calcul donne le **jeudi 14 janvier**. Dans le calendrier de l’équipe, indiquez « consulter PLACE » pour ce jour-là. La publication effective d’une réponse reste à vérifier.
+
 ## Quand le marché est annulé
 
 Deux avis peuvent avoir le même champ `datelimitereponse` vide et appeler des décisions différentes. Le rectificatif ci-dessus reporte le dépôt des offres. Un avis d’annulation peut mettre fin à la consultation. Le script affiche alors le texte de `FNSimple.annulation.infosAnnulation`. Lisez-le pour savoir quels lots sont concernés.
