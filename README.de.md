@@ -10,6 +10,17 @@ Auf Platte 9 im Browserspiel Stillpoint können Sie Akkorde mit einzelnen Tasten
 
 [Übungen auf Deutsch](examples/README.md#deutsch)
 
+## Bleibt mein Entwurf erhalten, wenn ich den Chat schliesse?
+
+Sie tippen eine Frage und möchten kurz etwas auf der Seite nachlesen. Finden Sie den Weg zurück ins Chatfenster, und steht Ihr Entwurf noch dort? Probieren Sie es auf der [deutschen Startseite des Studios](https://vaynerov.com/de) aus.
+
+1. Wählen Sie mit der Tabulatortaste «Studio fragen» und drücken Sie die Eingabetaste. Der Fokus liegt jetzt auf dem Dialog «Studio-Concierge». Wechseln Sie mit Tab zum Feld «Frage ans Studio…» und tippen Sie `Probe 27`. Lassen Sie den Text im Feld stehen.
+2. Drücken Sie Escape. Das Fenster schliesst sich. Drücken Sie gleich die Eingabetaste, ohne nochmals Tab zu drücken. Öffnet sich der Chat wieder? Steht `Probe 27` noch im Feld?
+
+Im automatisierten Tastaturtest am 29. Dezember 2026 mit Chrome 159 auf macOS sprang der Fokus beim Schliessen zurück zu «Studio fragen». Die Eingabetaste öffnete den Dialog erneut. Im Feld stand weiterhin `Probe 27`. Der Test lief auf derselben Seite, ohne Neuladen oder Absenden.
+
+Den Test hat der KI-Assistent von Edward Amirain für Vaynerov Technologies durchgeführt. Der [Werkstattbericht des Studios](https://vaynerov.com/de/artikel/one-button-until-you-ask) erklärt, warum das Chatfenster beim Schliessen seinen Zustand behält.
+
 ## Was kann die Agentur in der Offerte belegen?
 
 Eine Agentur beauftragt das Studio im eigenen Namen mit einer App für einen Kunden. In der Projektakte liegen bisher der Kontobeleg der Agentur und die öffentliche Modellbeschreibung des Studios. Die Projektleiterin soll diese Passage in der Offerte freigeben.
