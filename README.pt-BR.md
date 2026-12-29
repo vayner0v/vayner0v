@@ -81,6 +81,31 @@ Peça que mostrem, para cada pedido de uma amostra, o CNPJ do fornecedor antes e
 
 Ao introduzir o CNPJ alfanumérico, a Receita Federal [preservou os CNPJs existentes](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-alfanumerico). A [primeira inscrição com letras](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/julho/receita-federal-gera-o-primeiro-cnpj-em-formato-alfanumerico) foi emitida em julho de 2026. O exercício trata da migração dos dados. O cálculo dos dígitos, por si só, não comprova inscrição nem situação cadastral.
 
+## O link do boletim ainda abre a matéria certa?
+
+Imagine que você edita um boletim. O site mudou, mas os e-mails enviados aos leitores continuam com os endereços antigos. A equipe testou dois links e avisou que ambos abrem. O que você pediria para conferir antes de aprovar a migração?
+
+Faça o teste com duas notícias do WordPress Brasil. Abra cada endereço e anote o título que aparece na página. Depois abra o endereço sem a parte que começa com `?`.
+
+| Link que o leitor recebeu | O que ele espera encontrar |
+| --- | --- |
+| [br.wordpress.org/?p=3780](https://br.wordpress.org/?p=3780) | As notas de lançamento do WP-CLI v3.0.0 |
+| [br.wordpress.org/?p=3797](https://br.wordpress.org/?p=3797) | O anúncio do WordPress 7.2 “Vince” |
+| [br.wordpress.org/](https://br.wordpress.org/) | A página inicial |
+
+<details>
+<summary>Conferir os resultados e decidir o que aprovar</summary>
+
+Em 29 de dezembro de 2026, os dois primeiros endereços responderam com um redirecionamento permanente (HTTP 301). Cada um levou à notícia esperada. O terceiro abriu “Conheça o WordPress”. Nos três casos, a resposta final foi HTTP 200.
+
+A diferença está em **quando** o número sai do endereço. O WordPress usa `p` para identificar a publicação. Depois de encontrar a matéria, ele pode encaminhar o leitor para um endereço por extenso. Se a migração descartar `?p=3780` e `?p=3797` antes dessa escolha, os dois links passam a apontar para a mesma página inicial.
+
+**Antes de aprovar a entrega, escolha dois links reais de um boletim antigo.** Se a prévia reproduz os caminhos do site, troque só o domínio e conserve o caminho e tudo o que vem depois de `?`. Anote a matéria esperada, o título que abriu e o endereço final. Se o domínio final for o do site antigo, você ainda precisa testar a página nova. Se os dois links abrirem a capa, devolva os exemplos à equipe. [Como funcionam os links permanentes do WordPress](https://wordpress.org/documentation/article/customize-permalinks/#plain-permalinks)
+
+</details>
+
+O assistente de IA de Edward Amirain verificou os três endereços e preparou o exercício para a Vaynerov Technologies. As notícias são do WordPress Brasil. [Guia do estúdio para testar uma prévia sem ler código](https://vaynerov.com/pt/artigos/test-a-preview-without-reading-code)
+
 ## Mais exemplos do estúdio
 
 - [Quem recebe a resposta à confirmação de reserva?](examples/resposta-da-reserva-pt/README.md) Confira em qual caixa de entrada a livraria vai receber um pedido de alteração de reserva.
