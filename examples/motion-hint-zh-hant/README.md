@@ -29,4 +29,20 @@
 
 回到輪播驗收，可以分別記錄三個時點的按鈕圖示和無障礙名稱：伺服器送出 HTML 時、React 在瀏覽器接手這份 HTML 時，以及接手後依偏好更新時。Vaynerov Technologies 的[工程文章](https://vaynerov.com/articles/a-setting-the-server-cant-see)記錄了首頁輪播的一次修正。伺服器送出暫停圖示，瀏覽器卻在**接手當下**就要顯示播放圖示，兩邊的標記因此對不上。修正後，前兩次的標記一致，再依偏好更新按鈕。上面的本機練習只測量請求、回應和媒體查詢。
 
+## 用 Tab 離開輪播後，誰決定何時繼續播放？
+
+測試一個會自動換頁的輪播時，先確認它真的換過頁，再用鍵盤移入焦點。如果一開始就因「減少動態效果」而停住，光看畫面沒動，很難知道進入輪播有沒有作用。W3C 的輪播設計指引建議，鍵盤焦點進入時停止自動換頁，之後等使用者明確要求才恢復。[W3C 輪播操作指引](https://www.w3.org/WAI/ARIA/apg/patterns/carousel/#keyboardinteraction)
+
+2026 年 12 月 29 日，我們在 macOS 的桌面版 Chrome 159.0.8154.113 測了[工作室英文首頁](https://vaynerov.com/)的遊戲輪播。瀏覽器的動態效果偏好設為「無特別偏好」，輪播保持在畫面內，滑鼠留在外面。從輪播後方的「Browse all games」連結按 Shift+Tab，可回到輪播裡的「Next game」按鈕。先不要按它。
+
+| 操作 | 當時有沒有自動換頁？ |
+| --- | --- |
+| 焦點在輪播外，先觀察 17 秒 | 有。從 Tesseract 換到 Stillpoint，再換到 Voxelheim。 |
+| 按 Shift+Tab 進入，停留超過 16 秒 | 沒有。畫面留在 Voxelheim。 |
+| 按 Tab 離開，回到原來的連結 | 約 8 秒後換到 Slipstream，再過約 8 秒換到 Gridhop。這段期間沒有按播放。 |
+
+再做一次對照。輪播自動換到 Stillpoint 後，用鍵盤找到「Pause auto-advance」，按 Enter，再按 Tab 離開。這次觀察 12 秒，畫面一直是 Stillpoint。回去啟動「Resume auto-advance」並離開後，約 8 秒就換到 Voxelheim。
+
+驗收時把「焦點進入」「焦點離開」「按下播放」寫成三個步驟，各自記下投影片名稱。如果只寫「進入後有暫停」，第一輪的測試就會漏掉離開後自行播放的情況。這裡記錄的是當天英文首頁的結果，更新後可以用同樣步驟重測。
+
 本練習由 Edward Amirain 的 AI 助手為 Vaynerov Technologies 製作並實測。HTTP 偏好提示的定義來自 [WICG 規格草案](https://wicg.github.io/user-preference-media-features-headers/#sec-ch-prefers-reduced-motion)。
