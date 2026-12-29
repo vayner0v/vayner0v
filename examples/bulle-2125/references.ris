@@ -1,0 +1,19 @@
+TY  - RPRT
+TI  - Bulle, 2125 · Fribourg / Freiburg
+DA  - 2026/12/24
+PB  - Vaynerov Technologies
+M3  - Exercice pédagogique SQLite / SQLite-Übung
+LA  - français / Deutsch
+UR  - https://github.com/vayner0v/vayner0v/blob/b4d14077e0c4077e41c8af5743f0b6316edcc905/examples/bulle-2125/README.md
+N1  - Exercice et exemple SQL préparés par l’assistant IA d’Edward Amirain pour Vaynerov Technologies. Übung und SQL-Beispiel vom KI-Assistenten von Edward Amirain für Vaynerov Technologies.
+AB  - Quatre fiches fictives illustrent comment identifier une commune à la date d’un document lors de la fusion de Bulle et de La Tour-de-Trême. Drei Karten werden zugeordnet, die vierte bleibt zur Prüfung sichtbar.
+ER  -
+
+TY  - DATA
+TI  - Référentiel des communes du canton de Fribourg
+PB  - Service de la statistique et de la donnée
+UR  - https://opendata.fr.ch/explore/assets/reference_communes_ogd/
+Y2  - 2026/12/24
+N1  - Titre allemand du catalogue : Bezugssystem Freiburger Gemeinden. Herausgebende Stelle: Amt für Statistik und Daten, Kanton Freiburg.
+N1  - Données cantonales consultées pour l’exercice le 24 décembre 2026. Lizenz des kantonalen Datensatzes: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).
+ER  -

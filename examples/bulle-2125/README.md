@@ -32,6 +32,14 @@ Die erste Abfrage liefert für A zwei Treffer, für B einen und für C zwei. Auc
 
 Die vierte Karte D trägt am 1. Januar 2006 noch die Nummer **2154**. Sie bleibt in der Ergebnistabelle sichtbar, die Gemeindefelder bleiben leer. Prüfen Sie den Originalbeleg, bevor Sie einen Wert ergänzen. Wer hier nur Treffer exportiert, verliert genau den Fall, den das Archiv prüfen muss.
 
+## Citer l’exercice et les données / Übung und Daten zitieren
+
+[Télécharger les deux notices RIS / Beide Literaturangaben als RIS herunterladen](references.ris?raw=true)
+
+Pour citer la méthode de jointure, choisissez *Bulle, 2125 · Fribourg / Freiburg*. Cette notice renvoie à la version du 24 décembre 2026, avec les fiches fictives et le SQL. Pour citer les numéros et les dates des communes, choisissez le *Référentiel des communes du canton de Fribourg*. Dans cette seconde notice, le 24 décembre est la date de consultation.
+
+Für die SQL-Übung wählen Sie den Eintrag *Bulle, 2125 · Fribourg / Freiburg*. Für die historischen Gemeindenummern und ihre Gültigkeitsdaten zitieren Sie den kantonalen Datensatz. Sein französischer Titel im Literaturverzeichnis lautet *Référentiel des communes du canton de Fribourg*.
+
 ## Sources / Quellen
 
 - [Référentiel des communes du canton de Fribourg](https://opendata.fr.ch/explore/assets/reference_communes_ogd/) · Service de la statistique et de la donnée. [Les trois entrées dans l’API / die drei Datensätze](https://opendata.fr.ch/api/explore/v2.1/catalog/datasets/reference_communes_ogd/records?where=nomactuel%3D%27Bulle%27&limit=3). Données consultées le 24 décembre 2026. Extrait abrégé, colonnes renommées, valeur « NA » de fin de validité représentée par NULL. Gekürzter Auszug mit umbenannten Spalten und NULL für das offene Enddatum. Données adaptées / bearbeitete Daten: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
