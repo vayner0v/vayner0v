@@ -29,6 +29,31 @@ python3 check.py archive.xml https://example.org/zh/guide --also entry.xml
 
 脚本只读取命令中列出的文件。实际发布时，逐项对照索引里的 `<sitemap><loc>`，确保要核对的子文件都已保存并传入。已传给脚本的子文件读不到时，退出码为 2，不输出总计。如果旧清单为 1、新清单为 0，总计也会通过，迁移却还没完成，所以要核对每个文件的计数。这里的“只留一条”是这个团队的迁移验收条件。[协议中的站点地图索引示例](https://www.sitemaps.org/protocol.html#index)
 
+## 中文页放进了英文清单，发布检查能发现吗？
+
+假设团队把英文页和中文页分开发布，编辑约定中文导览必须列在中文清单里。用前面的两份样本模拟一次交接：发布包里的文件名贴反了，但里面的网址一个也没少。
+
+在练习目录里运行下面的命令。前两行创建本地练习副本；如果已有同名文件，请换一个空目录并把样本和脚本复制进去。
+
+```sh
+cp entry.xml english-test.xml
+cp alternate.xml chinese-test.xml
+python3 check.py english-test.xml https://example.org/zh/guide --also chinese-test.xml
+python3 check.py english-test.xml https://example.org/zh/guide --destination chinese-test.xml
+```
+
+两次检查都会找到一个条目。第三行只看总数，退出码是 0。第四行还检查条目放在哪里：英文清单有 1 条，中文清单有 0 条，退出码是 1。在中文清单里搜网址仍然搜得到，因为它还出现在英文页的语言链接中。
+
+把两份内容放回各自的清单，再运行同一条发布检查：
+
+```sh
+cp alternate.xml english-test.xml
+cp entry.xml chinese-test.xml
+python3 check.py english-test.xml https://example.org/zh/guide --destination chinese-test.xml
+```
+
+现在英文清单有 0 条，中文清单有 1 条，退出码是 0。如果还有归档清单，可以用 `--also archive.xml` 一起核对；其中只要留有同一条目，检查也会失败。`--destination` 指定的文件会自动纳入统计。请把发布时需要检查的每一份清单都传给脚本。
+
 ## 检查一次真实发布
 
 从新文章 HTML 的 `<link rel="canonical">` 复制完整网址，保存本次发布后的站点地图，再把文件名和网址传给同一条命令。如果拿到的是 `<sitemapindex>`，先打开列出文章的子文件。对于刚发布、预计会出现在 RSS 里的文章，还可以另查订阅源中的 `<item><link>`。把检查时间和两处结果分别记下来，哪一处漏了就查哪一处的生成或缓存过程。
