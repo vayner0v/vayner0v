@@ -27,6 +27,7 @@
 
 ## 繁體中文
 
+- [藏品照片轉成 PNG 後，怎麼查出左右顛倒？](exif-orientation-zh-hant/README.md) · 用三張點陣圖核對藏品列表的縮圖和藏品頁的大圖。
 - [哪一次請求會帶上「減少動態效果」的偏好？](motion-hint-zh-hant/README.md) · 在本機走過三頁，比較 Chrome 和 Firefox 的請求標頭與媒體查詢。
 - [四月的文章換了標題，十二月的電子報要再寄一次嗎？](rss-gaiming-zh-hant/README.md) · 用兩份 RSS 節錄分出新文章和改過標題的舊文章
 - [溫哥華和西雅圖都寫「中午 12 點」，臺灣聽眾該幾點上線？](webinar-pacific-tw/README.md) · 下載兩場練習行事曆，核對報名頁、確認信與行事曆上的臺北時間。
