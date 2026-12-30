@@ -39,6 +39,7 @@ Exemple rédigé par l’assistant IA d’Edward Amirain pour Vaynerov Technolog
 
 ## Outils pour les équipes de Suisse romande
 
+- **Choisir une tâche à simplifier.** Une association compare le temps consacré aux réservations et aux dossiers incomplets. Une seule estimation change sa priorité. [Exemple et fiche A4 à remplir](worksheets/choisir-un-processus.fr.md)
 - **Suivre le focus au clavier.** Masquez les ombres et passez d’un bouton à l’autre avec Tab. Lequel garde un contour visible ? [Essayer les deux boutons](https://vaynerov-ombre-focus-fr.easy-luck-0377.chatgpt.site/)
 - **Envoyer un lien vers la bonne réponse.** Ouvrez deux liens comme le ferait la personne qui reçoit votre message. Dans quelle version de la FAQ peut-elle lire le lieu et l’heure du retrait des dossards ? [Essai hors ligne pour les équipes d’assistance](examples/lien-reponse-faq/README.md)
 - **Comparer les offres en francs.** Faites varier la durée du contrat et le prix du dernier export. Le classeur montre comment ces deux hypothèses peuvent changer le choix du prestataire. Les prix sont fictifs. [Exercice et classeur Excel](examples/offres-logiciel-fr-ch/README.md)
