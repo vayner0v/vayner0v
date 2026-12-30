@@ -8,6 +8,8 @@ Für das Auktionshaus White Knight Auction haben wir eine Auktionsplattform entw
 
 Auf Platte 9 im Browserspiel Stillpoint können Sie Akkorde mit einzelnen Tastendrücken spielen. [Platte 9 mit der Tastatur ausprobieren](press/stillpoint/README.de.md)
 
+Im Reparaturcafé bekommen Freiwillige ihre Einsatznummer nach der Einführung. Was passiert, wenn schon die Anmeldung danach fragt? [Zwei Formulare mit drei Rollenkarten ausprobieren](https://vaynerov-formularprobe-de.easy-luck-0377.chatgpt.site/)
+
 [Übungen auf Deutsch](examples/README.md#deutsch)
 
 ## Bleibt mein Entwurf erhalten, wenn ich den Chat schliesse?
