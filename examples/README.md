@@ -27,6 +27,7 @@
 
 ## 繁體中文
 
+- [活動流程貼進共筆後，為什麼兩個步驟變成一段？](markdown-list-zh-hant/README.md) · 比較全形句點、全形空格和清單編號，再動手修正。
 - [導管轉回原位，為什麼步數還是增加了？](starforge-return-zh-hant/README.md) · 在 Starforge 第一關比較反向旋轉和重新開局，並找出能量從哪裡漏出。
 - [藏品照片轉成 PNG 後，怎麼查出左右顛倒？](exif-orientation-zh-hant/README.md) · 用三張點陣圖核對藏品列表的縮圖和藏品頁的大圖。
 - [哪一次請求會帶上「減少動態效果」的偏好？](motion-hint-zh-hant/README.md) · 在本機走過三頁，比較 Chrome 和 Firefox 的請求標頭與媒體查詢。
