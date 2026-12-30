@@ -27,6 +27,7 @@
 
 ## 繁體中文
 
+- [下次匯入名錄時，怎麼保住志工剛改好的領取地點？](directory-corrections-zh-hant/README.md) · 用三筆 SQLite 資料驗證人工更正、刻意留白及撤銷更正。
 - [活動流程貼進共筆後，為什麼兩個步驟變成一段？](markdown-list-zh-hant/README.md) · 比較全形句點、全形空格和清單編號，再動手修正。
 - [導管轉回原位，為什麼步數還是增加了？](starforge-return-zh-hant/README.md) · 在 Starforge 第一關比較反向旋轉和重新開局，並找出能量從哪裡漏出。
 - [藏品照片轉成 PNG 後，怎麼查出左右顛倒？](exif-orientation-zh-hant/README.md) · 用三張點陣圖核對藏品列表的縮圖和藏品頁的大圖。
