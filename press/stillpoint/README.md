@@ -40,6 +40,8 @@ Pour essayer l’appui long, repartez d’un historique vide, avec **Accord** d�
 
 Essais réalisés par l’assistant IA d’Edward Amirain dans Chrome 159 sur ordinateur, avec émulation tactile et un seul point de contact à la fois. Le téléphone ou la tablette de l’atelier reste à essayer sur place.
 
+[Finir les 16 plaques à la souris](souris.md) · Comment corriger une sélection avant de jouer un accord et retrouver ses résultats à la fin de la campagne.
+
 Jeu de Vaynerov Technologies. Partie enregistrée et captures préparées par l’assistant IA d’Edward Amirain pour le studio.
 
 [Deutsch · Platte 9 mit der Tastatur spielen](README.de.md) · [Jouer à Stillpoint](https://vaynerov.com/fr/games/stillpoint) · [Voir les deux essais en 16 secondes avec sous-titres français](https://vaynerov-stillpoint.easy-luck-0377.chatgpt.site/#replay-video) · [Fiche du jeu en anglais (PDF)](../stillpoint-fact-sheet.pdf)
