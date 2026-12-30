@@ -16,6 +16,16 @@ A01 的「西門」在第二批匯入時就已存好。等志工核對完畢，�
 
 ## 自己跑一次
 
+### 在瀏覽器裡跑
+
+1. 開啟[練習的 SQL 純文字檔](https://raw.githubusercontent.com/vayner0v/vayner0v/main/examples/directory-corrections-zh-hant/directory.sql)，複製全文。
+2. 另開一個 [SQLite Fiddle](https://sqlite.org/fiddle/) 分頁。若只看到命令提示字元，按 **Toggle view** 切換成有 **Run** 按鈕的畫面。
+3. 用剛才複製的 SQL 取代輸入框裡的文字，按 **Run**。你會看到三張表，每張都有 A01、A02、A03。保留這個分頁，稍後可接著試第三、四批資料。
+
+Fiddle 會只執行反白選取的部分。若要從頭重做，另開一個新的 Fiddle 分頁，用完整的 `directory.sql` 開始。
+
+### 用本機的 SQLite 跑
+
 下載同目錄的 [directory.sql](directory.sql)。在裝有 SQLite 3.24 或更新版本的終端機，切換到檔案所在的目錄，執行以下指令。這次練習只用記憶體資料庫。
 
 ```sh
@@ -25,6 +35,30 @@ sqlite3 -header -csv :memory: < directory.sql
 在輸出裡找出 A01 的三列。比較 `source_place`（來源地點）和 `display_place`（讀者看到的地點）。接著把最後一個 `DELETE` 裡的 `A01` 改成 `A02`，重新執行。最後一組應該是北門、中庭、二樓。
 
 匯入指令依 `entry_id` 更新來源表。同一個代碼再出現，SQLite 就用這一批的地點更新該筆資料。顯示名錄時才連接更正表。找到更正紀錄便採用其值，包含空字串。找不到更正紀錄便採用最新來源值。這裡假設批次依序抵達，而且三個代碼都持續存在。來源漏列或批次順序顛倒時，需要另訂處理規則。[SQLite 的 UPSERT 說明](https://www.sqlite.org/lang_upsert.html) · [LEFT JOIN 說明](https://www.sqlite.org/lang_select.html)
+
+## 兩個地點欄都空白，下次會一起更新嗎？
+
+先跑完原版練習，讓 A01 回到採用來源地點的狀態，並保留 A02 的人工留白。假設合作單位第三批把這兩個地點都留白，第四批又把兩個地點都改成南門。只看第三批之後的名錄，能判斷哪一筆會跟著第四批更新嗎？
+
+在剛才的 Fiddle 分頁，把輸入框的內容換成下面這段，按 **Run**。在本機操作的話，把這段接在原版 `directory.sql` 的末尾，再用新的記憶體資料庫執行整份檔案。
+
+```sql
+-- 第三批：合作單位把兩個地點都留白。
+UPDATE source_entry SET pickup_place = '' WHERE entry_id IN ('A01', 'A02');
+SELECT d.entry_id AS id, length(d.display_place) AS displayed_length,
+       CASE WHEN c.entry_id IS NULL THEN '來源' ELSE '人工更正' END AS reason
+FROM directory AS d
+LEFT JOIN place_correction AS c ON c.entry_id = d.entry_id
+WHERE d.entry_id IN ('A01', 'A02')
+ORDER BY d.entry_id;
+
+-- 第四批：合作單位說兩處都改到南門。
+UPDATE source_entry SET pickup_place = '南門' WHERE entry_id IN ('A01', 'A02');
+SELECT entry_id AS id, source_place AS incoming, display_place AS shown
+FROM directory WHERE entry_id IN ('A01', 'A02') ORDER BY entry_id;
+```
+
+第一張表裡，兩筆的 `displayed_length` 都是 0，但 A01 的空白來自合作單位，A02 的空白來自人工更正。第二張表裡，兩筆的 `incoming` 都是南門，只有 A01 的 `shown` 變成南門。編輯交班時，若要知道某個地點為什麼留白，得看該筆資料有沒有更正紀錄。
 
 ## 給負責驗收名錄的編輯
 
