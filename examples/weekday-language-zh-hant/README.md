@@ -25,6 +25,19 @@
 
 HTML 的 `lang` 標示內容的語言。JavaScript 在建立 `Intl.DateTimeFormat` 時，如果沒有指定語言，就會採用執行環境的預設值。範例在每次切換時重新建立格式器，並把 `resolvedOptions().locale` 顯示在結果下方，方便追查。表格是該測試環境的輸出；跨瀏覽器測試可用產品指定的語言和時區另外建立參考格式器，再比對畫面上的文字。[HTML 語言屬性](https://html.spec.whatwg.org/multipage/dom.html#attr-lang) · [MDN 的 Intl.DateTimeFormat 建構式說明](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat)
 
+## 臺北跨年時，取件單該印哪一天？
+
+假設櫃檯在臺北，取件單要用民國年。伺服器留下兩筆 UTC 時間，只差一秒。先猜第二張該印星期四還是星期五，再[下載跨年取件單 kuanian.html](kuanian.html)（在檔案頁選 **Download raw file**）。用瀏覽器開啟後就能離線操作。
+
+| 伺服器記錄（UTC） | 臺北櫃檯的單據 | 若依 UTC 印單 |
+| --- | --- | --- |
+| `2026-12-31T15:59:59Z` | 民國115年12月31日，星期四 23:59:59 | 民國115年12月31日，星期四 15:59:59 |
+| `2026-12-31T16:00:00Z` | 民國116年1月1日，星期五 00:00:00 | 民國115年12月31日，星期四 16:00:00 |
+
+先固定臺北時區，把「民國年」切成「西元年」。第二張從民國116年變成西元2027年，仍是星期五。再切回民國年，把時區改成 UTC，第二張就回到星期四。驗收時，把顯示語言、曆法和櫃檯時區分開記錄。若單據印成「民國115年12月31日」，保留伺服器的原始時間，先核對格式器的時區設定。
+
+程式對同一筆時間分別指定 `calendar`（`roc` 或 `gregory`）及 `timeZone`（`Asia/Taipei` 或 `UTC`）。人事總處的公告並列民國116年與西元2027年，可用來核對年份。[人事總處公告](https://www.dgpa.gov.tw/information?pid=12983&uid=41) · [MDN 日期格式設定](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat)
+
 ## 練習來源
 
 Vaynerov Technologies 的技術文章介紹網站如何為不同語言載入各自的翻譯。另一個可參考的實例是 Deepak Meena 對 Cboard 的貢獻，其元件測試傳入西班牙文訊息，用「Volver」等名稱找按鈕。這裡的取件頁是另外製作的教學範例，用來觀察瀏覽器實際選用哪一種語言來顯示日期。[Vaynerov 的多語網站工程筆記](https://vaynerov.com/articles/six-languages-one-codebase) · [Cboard 的公開測試變更](https://github.com/cboard-org/cboard/pull/2451/files)

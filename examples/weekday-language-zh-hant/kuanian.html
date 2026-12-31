@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>臺北跨年的兩張取件單</title>
+  <style>
+    :root { font-family: system-ui, sans-serif; color: #233735; background: #f7f8f5; line-height: 1.65; }
+    body { max-width: 38rem; margin: 2rem auto; padding: 0 1rem; }
+    h1 { font-size: clamp(1.5rem, 5vw, 2.25rem); line-height: 1.3; }
+    .controls { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; padding: .5rem 0; }
+    label { display: grid; gap: .25rem; }
+    select { padding: .35rem; font: inherit; }
+    dl { padding: 0 1rem; border-inline-start: .25rem solid #207165; background: #fff; }
+    dt { padding-top: .9rem; }
+    time { display: block; font: .9rem/1.5 ui-monospace, monospace; color: #465a56; }
+    dd { margin: .3rem 0 0; padding-bottom: .9rem; font-size: 1.2rem; font-weight: 650; }
+    dd + dt { border-top: 1px solid #dbe4df; }
+    footer { font-size: .9rem; margin-top: 2rem; }
+    a { color: #125e59; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>臺北跨年的兩張取件單</h1>
+    <p>兩張模擬取件單的時間只差一秒。櫃檯在臺北，單據要印民國年。先猜哪一張會印出「民國116年」，再切換時區和曆法核對。</p>
+    <div class="controls">
+      <label>顯示時區
+        <select id="zone"><option value="Asia/Taipei">臺北</option><option value="UTC">UTC</option></select>
+      </label>
+      <label>年份寫法
+        <select id="calendar"><option value="roc">民國年</option><option value="gregory">西元年</option></select>
+      </label>
+    </div>
+    <dl aria-live="polite" aria-atomic="true">
+      <dt>第一張 <time datetime="2026-12-31T15:59:59Z">2026-12-31T15:59:59Z</time></dt>
+      <dd id="first"></dd>
+      <dt>第二張 <time datetime="2026-12-31T16:00:00Z">2026-12-31T16:00:00Z</time></dt>
+      <dd id="second"></dd>
+    </dl>
+    <noscript>請開啟 JavaScript，讓瀏覽器依選取的時區和曆法換算時間。</noscript>
+    <p>只改年份寫法，看看月份、日期和時間有沒有變。接著把時區改成 UTC，第二張還是元旦嗎？</p>
+  </main>
+  <footer>這個離線範例由 Edward Amirain 的 AI 助理為 Vaynerov Technologies 製作。<a href="https://www.dgpa.gov.tw/information?pid=12983&amp;uid=41">人事總處的民國與西元年份對照實例</a> · <a href="https://vaynerov.com/articles/six-languages-one-codebase">工作室的多語網站工程筆記</a></footer>
+  <script>
+    const zone = document.querySelector('#zone');
+    const calendar = document.querySelector('#calendar');
+    const receipts = document.querySelectorAll('dt time');
+
+    function render() {
+      const formatter = new Intl.DateTimeFormat('zh-TW', {
+        calendar: calendar.value, timeZone: zone.value, hourCycle: 'h23',
+        year: 'numeric', month: 'long', day: 'numeric', weekday: 'long',
+        hour: '2-digit', minute: '2-digit', second: '2-digit'
+      });
+      const supported = formatter.resolvedOptions().calendar === calendar.value;
+      for (const receipt of receipts) {
+        const result = receipt.parentElement.nextElementSibling;
+        result.textContent = supported
+          ? formatter.format(new Date(receipt.dateTime))
+          : '此瀏覽器無法顯示所選的曆法。';
+      }
+    }
+    zone.addEventListener('change', render);
+    calendar.addEventListener('change', render);
+    render();
+  </script>
+</body>
+</html>
