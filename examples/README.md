@@ -27,6 +27,7 @@
 
 ## 繁體中文
 
+- [九宮格裡，正中央那一格亮不亮？](aperture-nine-cells-zh-hant/README.md) · 天文社紙筆活動：用三枚硬幣重建影像，再選一格觀測來分辨兩張可能的圖。
 - [下次匯入名錄時，怎麼保住志工剛改好的領取地點？](directory-corrections-zh-hant/README.md) · 用三筆 SQLite 資料驗證人工更正、刻意留白及撤銷更正。
 - [活動流程貼進共筆後，為什麼兩個步驟變成一段？](markdown-list-zh-hant/README.md) · 比較全形句點、全形空格和清單編號，再動手修正。
 - [導管轉回原位，為什麼步數還是增加了？](starforge-return-zh-hant/README.md) · 在 Starforge 第一關比較反向旋轉和重新開局，並找出能量從哪裡漏出。
