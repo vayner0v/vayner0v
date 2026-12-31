@@ -48,6 +48,16 @@ Les trois lignes ont le même `ZIP_ID`, **831**. Les pourcentages répartissent 
 
 **Source / Quelle:** Office fédéral de topographie swisstopo · Bundesamt für Landestopografie swisstopo. [Répertoire officiel des localités](https://www.swisstopo.admin.ch/fr/repertoire-officiel-des-localites) · [Amtliches Ortschaftenverzeichnis](https://www.swisstopo.admin.ch/de/amtliches-ortschaftenverzeichnis). Le fichier lié est mis à jour chaque mois. Die verlinkte Datei wird monatlich aktualisiert.
 
+### À quoi correspond le 1er juillet 2008 ? / Was bedeutet der 1. Juli 2008?
+
+[Télécharger les trois lignes de décembre 2026 / Die drei Dezemberzeilen herunterladen](1635-2026-12-01.csv?raw=true) · CSV, UTF-8, point-virgule / Semikolon · ©swisstopo.
+
+Les trois lignes portent `2008-07-01` dans la colonne `Validity`. Pouvez-vous en conclure que 96,11 % des adresses associées au ZIP_ID 831 relevaient de Bulle en juillet 2008 ? La [définition de swisstopo, page 6](https://www.swisstopo.admin.ch/dam/fr/sd-web/63GBDVbxjKqw/Jan26_Amtliches%20Ortschaftenverzeichnis%20-%20Technical%20Documentation%20FR.pdf#page=6) donne le sens de cette date. Elle indique l’entrée en vigueur du **nom de la localité**. Les noms déjà en usage lors de l’introduction de l’ordonnance sur les noms géographiques ont reçu la date d’entrée en vigueur de l’ordonnance. La part de 96,11 % figure dans l’édition du **1er décembre 2026**. Pour chiffrer la répartition en 2008, il faudrait une source de cette époque.
+
+In allen drei Zeilen steht unter `Validity` der Wert `2008-07-01`. Er bezeichnet das Datum, ab dem der **Ortschaftsname** gilt. Für bereits gebräuchliche Namen wurde das Datum eingetragen, an dem die Verordnung über die geografischen Namen in Kraft trat. Der Adressenanteil von 96,11 % für Bulle (ZIP_ID 831) steht in der Ausgabe vom **1. Dezember 2026**. Um die Verteilung der Adressen im Juli 2008 zu bestimmen, bräuchte man eine Quelle aus jener Zeit.
+
+Le fichier reprend tous les champs des trois lignes du CSV fédéral LV95. Nous avons ajouté `Edition` et `Source` pour que la date et la provenance accompagnent l’extrait. Die beiden zusätzlichen Spalten nennen die Ausgabe und die Quelle. [Conditions d’utilisation / Nutzungsbedingungen](https://www.swisstopo.admin.ch/fr/conditions-utilisation-geodonnees-et-geoservices-gratuit).
+
 ## Citer l’exercice et les données / Übung und Daten zitieren
 
 [Télécharger les deux notices RIS / Beide Literaturangaben als RIS herunterladen](references.ris?raw=true)
