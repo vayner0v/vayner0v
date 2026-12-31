@@ -16,4 +16,19 @@ Para conferir, abra **Desafio Diário** no [Starforge](https://vaynerov.com/pt/g
 
 [Baixar os quatro casos de teste em CSV](casos.csv?raw=1)
 
-O assistente de IA de Edward Amirain preparou este exercício para a Vaynerov Technologies, estúdio que desenvolveu os dois jogos. A verificação usou as versões públicas em português, com sessões novas do Chrome e relógio simulado. A tabela descreve rodadas recém-abertas. O teste não acompanhou uma partida em andamento durante a virada do dia.
+## E se eu já estiver jogando às 21h?
+
+Para continuar a partida, deixe o tabuleiro aberto. Para jogar o desafio que acabou de entrar, use **Voltar** e escolha **Desafio Diário** outra vez. **Reiniciar** serve para tentar de novo o tabuleiro que você já abriu.
+
+Fizemos o teste no [Starforge em português](https://vaynerov.com/pt/games/starforge), com o relógio do navegador simulando a noite de 31 de dezembro de 2026 em São Paulo. Abrimos o desafio antes das 21h e giramos uma peça. Acompanhe o que aconteceu na mesma aba:
+
+| Ação | Tabuleiro | Jogadas |
+| --- | --- | --- |
+| Giramos a peça antes das 21h | 5 × 5 | 1 |
+| Deixamos a partida aberta até passar das 21h | 5 × 5, com a peça ainda girada | 1 |
+| Usamos **Reiniciar** | 5 × 5, com a peça de volta à orientação inicial | 0 |
+| Usamos **Voltar** e abrimos **Desafio Diário** de novo | 7 × 7 | 0 |
+
+Ainda era 31 de dezembro em São Paulo. Em UTC, já era 1º de janeiro. Para conferir a troca, abrimos o desafio em uma sessão nova com o relógio às 21h01 de São Paulo. As 49 casas correspondiam, posição por posição, às do tabuleiro que apareceu ao voltar pelo menu.
+
+O assistente de IA de Edward Amirain preparou e testou este exercício para a Vaynerov Technologies, estúdio que desenvolveu os dois jogos. Os testes usaram as versões públicas em português no Chrome, com relógio simulado. A primeira tabela compara rodadas recém-abertas. A segunda acompanha uma partida de Starforge em andamento.
