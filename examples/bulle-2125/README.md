@@ -32,6 +32,22 @@ Die erste Abfrage liefert für A zwei Treffer, für B einen und für C zwei. Auc
 
 Die vierte Karte D trägt am 1. Januar 2006 noch die Nummer **2154**. Sie bleibt in der Ergebnistabelle sichtbar, die Gemeindefelder bleiben leer. Prüfen Sie den Originalbeleg, bevor Sie einen Wert ergänzen. Wer hier nur Treffer exportiert, verliert genau den Fall, den das Archiv prüfen muss.
 
+## 1635 La Tour-de-Trême
+
+Sur un bulletin de décembre 2026, vous lisez « 1635 La Tour-de-Trême ». Le champ « commune » est vide. Pouvez-vous y inscrire **2125** ? Ouvrez le [CSV de swisstopo (ZIP)](https://data.geo.admin.ch/ch.swisstopo-vd.ortschaftenverzeichnis_plz/ortschaftenverzeichnis_plz/ortschaftenverzeichnis_plz_2056.csv.zip) dans un tableur avec le point-virgule comme séparateur. Filtrez la colonne `PLZ4` sur `1635` et `Ortschaftsname` sur `La Tour-de-Trême`. Voici les trois lignes obtenues dans l’édition du **1er décembre 2026**.
+
+| Commune / Gemeinde | Nº OFS / BFS-Nr. | Part des adresses / Adressenanteil |
+|---|---:|---:|
+| Bulle | 2125 | 96,11 % |
+| Gruyères | 2135 | 2,801 % |
+| Le Pâquier (FR) | 2145 | 1,089 % |
+
+Les trois lignes ont le même `ZIP_ID`, **831**. Les pourcentages répartissent les adresses de cet identifiant entre les communes. Même avec 96,11 % pour Bulle, la commune de ce bulletin reste inconnue. Pour une adresse actuelle, cherchez la rue et le numéro dans le [répertoire des adresses de bâtiments](https://www.swisstopo.admin.ch/fr/repertoire-officiel-des-adresses-de-batiments). Pour une pièce de 2005, conservez la mention originale et cherchez une source valable à sa date.
+
+**Auf Deutsch.** Auf einem Beleg vom Dezember 2026 steht nur «1635 La Tour-de-Trême». Welche BFS-Gemeindenummer tragen Sie ein? Filtern Sie in der CSV-Datei die Spalte `PLZ4` nach `1635` und `Ortschaftsname` nach `La Tour-de-Trême`. Die Tabelle zeigt drei Gemeinden. Die 96,11 % geben an, welcher Anteil der Adressen mit der `ZIP_ID` 831 zur Gemeinde Bulle gehört. Für den einzelnen Beleg reicht das zur Zuordnung nicht aus. Lassen Sie die Gemeindenummer offen. Liegen für einen heutigen Beleg Strasse und Hausnummer vor, prüfen Sie die Adresse im [amtlichen Verzeichnis der Gebäudeadressen](https://www.swisstopo.admin.ch/de/amtliches-verzeichnis-der-gebaeudeadressen). Für einen Beleg von 2005 brauchen Sie eine Quelle, die den damaligen Gemeindestand belegt.
+
+**Source / Quelle:** Office fédéral de topographie swisstopo · Bundesamt für Landestopografie swisstopo. [Répertoire officiel des localités](https://www.swisstopo.admin.ch/fr/repertoire-officiel-des-localites) · [Amtliches Ortschaftenverzeichnis](https://www.swisstopo.admin.ch/de/amtliches-ortschaftenverzeichnis). Le fichier lié est mis à jour chaque mois. Die verlinkte Datei wird monatlich aktualisiert.
+
 ## Citer l’exercice et les données / Übung und Daten zitieren
 
 [Télécharger les deux notices RIS / Beide Literaturangaben als RIS herunterladen](references.ris?raw=true)
