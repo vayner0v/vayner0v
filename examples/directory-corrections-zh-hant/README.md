@@ -60,6 +60,29 @@ FROM directory WHERE entry_id IN ('A01', 'A02') ORDER BY entry_id;
 
 第一張表裡，兩筆的 `displayed_length` 都是 0，但 A01 的空白來自合作單位，A02 的空白來自人工更正。第二張表裡，兩筆的 `incoming` 都是南門，只有 A01 的 `shown` 變成南門。編輯交班時，若要知道某個地點為什麼留白，得看該筆資料有沒有更正紀錄。
 
+## 已撤下的領取點，會被重送的舊檔加回來嗎？
+
+週一名錄有兩個領取點。週二合作單位只傳一筆異動：A01 北門停止開放。週三志工又收到週一那筆 A01 的舊資料。如果依收件順序覆寫，讀者就會白跑一趟。另一個領取點 A02 沒出現在週二的異動清單裡，服務照常。
+
+這一題單獨練習整筆資料的上下架。合作單位每次改動一筆資料，就替該代碼增加版號。重送時保留原版號和內容。試著在看答案前，寫下每次匯入後讀者應該看到哪幾個領取點。
+
+| 收到的異動 | 讀者名錄 |
+| --- | --- |
+| A01 第 1 版「北門」、A02 第 1 版「服務台」 | A01 北門、A02 服務台 |
+| A01 第 2 版撤下，清單只有這一筆 | A02 服務台 |
+| 又收到 A01 第 1 版「北門」 | A02 服務台 |
+| A01 第 3 版「東側櫃台」連續收到兩次 | A01 東側櫃台、A02 服務台 |
+
+另開一個空白的 [SQLite Fiddle](https://sqlite.org/fiddle/)，貼上 [withdrawal.sql 的全文](https://raw.githubusercontent.com/vayner0v/vayner0v/main/examples/directory-corrections-zh-hant/withdrawal.sql) 後執行。也可以下載 [withdrawal.sql](withdrawal.sql)，在本機執行：
+
+```sh
+sqlite3 -header -csv :memory: < withdrawal.sql
+```
+
+在「舊檔重送後」找 A01：讀者名錄只有 A02，但「編輯核對」裡仍保有 A01 的第 2 版和撤下標記 `withdraw`。正是這筆紀錄讓匯入程式認得更早的第 1 版。要重現錯誤，在練習副本把 `WHERE excluded.revision > latest.revision` 改成 `WHERE 1`，再從空的資料庫執行。看看北門在哪一步又出現了。
+
+這個判斷有兩個前提：收到的是異動清單，同一代碼的版號也能比較。若收到的是完整名冊，要先和提供者確認漏列代表什麼。若同一版號竟然給了兩個地點，本例會保留先收到的那筆，編輯仍須向提供者核對。SQLite 的條件式更新可見[官方 UPSERT 範例](https://www.sqlite.org/lang_upsert.html#examples)。公開資料交換也會遇到撤下紀錄的問題；[OAI-PMH 第 2.5.1 節](https://www.openarchives.org/OAI/openarchivesprotocol.html#DeletedRecords)說明資料庫可以如何告知使用者某筆紀錄已刪除。本練習的整數版號是虛構名錄自己的約定。
+
 ## 給負責驗收名錄的編輯
 
 打開工作室的 [Text diff 文字比對工具](https://vaynerov.com/tools/text-diff)，把第一段貼進 **Original**，第二段貼進 **Changed**。這兩段分別是志工更正後、第二批匯入後，讀者看到的名錄。等號後面沒有字，就代表該欄留白。
