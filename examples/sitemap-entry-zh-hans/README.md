@@ -60,4 +60,37 @@ python3 check.py english-test.xml https://example.org/zh/guide --destination chi
 
 2026 年 12 月 17 日，我们用工作室文章《The Sitemap That Stayed Behind》的英文规范网址做了这项检查。它在站点地图的 `<url><loc>` 和 RSS 的 `<item><link>` 中各出现一次。搜索引擎是否收录，需要另行核实。[工作室原文](https://vaynerov.com/articles/the-sitemap-that-stayed-behind) · [站点地图](https://vaynerov.com/sitemap.xml) · [文章 RSS](https://vaynerov.com/articles/rss.xml)
 
+## 重新生成站点地图，哪一页该改日期？
+
+一家虚构的展馆在 11 月 3 日发布了中英文参观指南。12 月 10 日，编辑改了全站页尾的版权文字，重新生成站点地图。三个网址都在，三个日期也都成了 12 月 10 日。拿编辑记录对一遍，问题就出来了。
+
+| 页面 | 编辑记录 | 本次应输出的 `<lastmod>` |
+| --- | --- | --- |
+| 中文指南 | 12 月 9 日把最晚入场时间从 17:00 更正为 16:30 | `2026-12-09` |
+| 英文指南 | 11 月 21 日把最晚入场时间更正为 16:30，此后正文没有改动 | `2026-11-21` |
+| 迁入的旧指南 | 原稿没有可核实的修改日期 | 省略整个元素 |
+
+在这个例子里，改页尾版权文字不会给指南正文重新定日期。中英文版的首次发布日期（`datePublished`）仍是 11 月 3 日。对于旧指南，`<lastmod/>` 是一个空元素，和省略元素是两种不同的输出。
+
+下载 [生成时统一盖日期的文件](dates-rebuilt.xml)、[按编辑记录修正的文件](dates-reviewed.xml) 和 [核对脚本](check.py)。先只数中文网址，再检查同一条记录的日期：
+
+```sh
+python3 check.py dates-rebuilt.xml https://example.org/zh/visit
+python3 check.py dates-rebuilt.xml https://example.org/zh/visit --lastmod 2026-12-09
+```
+
+第一条通过，第二条会显示原本应是 12 月 9 日，实际却写了 12 月 10 日。用修正后的文件再核对三页，三条都应通过：
+
+```sh
+python3 check.py dates-reviewed.xml https://example.org/zh/visit --lastmod 2026-12-09
+python3 check.py dates-reviewed.xml https://example.org/en/visit --lastmod 2026-11-21
+python3 check.py dates-reviewed.xml https://example.org/archive/visit --no-lastmod
+```
+
+脚本只核对指定条目和预期文本，不推断修改时间，也不换算时区。发布系统如果输出完整时间戳，就把有依据的完整值传给 `--lastmod`。预期值要从编辑记录取得；从待测文件抄一个日期回去，只能证明它和自己一样。
+
+**在实际网站上看。** 2026 年 12 月 31 日，我们查看了 [Vaynerov 的站点地图](https://vaynerov.com/sitemap.xml)。[当天的工作室文章](https://vaynerov.com/articles/a-guessed-date-is-worse-than-none)有自己的条目，`<lastmod>` 是 `2026-12-31T00:00:00.000Z`。[文章 RSS](https://vaynerov.com/articles/rss.xml) 中对应条目的发布时间（`pubDate`）写的是当天 12:00 GMT。站点地图里的零点不能当作发稿时刻。
+
+同一份站点地图中，[CSV 转 JSON 工具](https://vaynerov.com/tools/csv-json)也有自己的条目，却省略了这个字段。缺了日期，不能据此判断工具从未修改。协议允许省略修改日期；Google 的说明也把改正文和改版权年份区分开来。[Sitemaps 协议](https://www.sitemaps.org/protocol.html#xmlTagDefinitions) · [Google 关于站点地图的说明](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap?hl=zh-cn)
+
 中文练习、示例及核对由 Edward Amirain 的 AI 助手为 Vaynerov Technologies 完成。[工作室与创始人](https://vaynerov.com/about#founder)
