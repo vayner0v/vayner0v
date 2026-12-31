@@ -122,6 +122,7 @@
 
 ## Español
 
+- [El código ya es correcto. ¿Por qué sigue apareciendo el aviso?](aviso-del-formulario-es/README.md) · Una prueba sin conexión para distinguir el idioma del aviso y la validez del campo.
 - [¿Por qué el enlace de bicicletas lleva a la mesa de costura?](enlaces-talleres-es/README.md) · Comprueba qué ocurre con dos listas de materiales cuando cambia el orden del programa.
 - [Dos fichas web, ¿una aplicación o dos?](identidad-pwa-es/README.md) · compara en Chrome el identificador de la aplicación y la página que pide abrir al arrancar.
 - [Un contacto llena dos formularios. ¿Qué recibe cada equipo?](solicitudes-crm-es/README.md) · tres entregas de prueba para comprobar las bandejas de ventas y soporte

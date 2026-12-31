@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El código ya es correcto. ¿Por qué sigue apareciendo el aviso?</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0; color:#202c35; background:#faf9f5; font:1.05rem/1.55 system-ui,sans-serif}
+main {max-width:45rem;margin:auto;padding:1.5rem clamp(1rem,4vw,3rem) 3rem}
+h1,h2 {color:#193944;line-height:1.13}
+h1 {font:600 clamp(2.1rem,6vw,3.7rem)/1.04 Georgia,serif;letter-spacing:-.03em}
+h2 {font:600 1.5rem/1.2 Georgia,serif;margin:0 0 .8rem}
+.panel {background:white;border:1px solid #a4b3b7;border-top:.28rem solid #246069;padding:1.2rem;margin-top:1.2rem}
+label {font-weight:650;display:block;margin-top:.7rem}
+input,select,button {max-width:100%;font:inherit;padding:.48rem .65rem}
+input {width:8rem}button {cursor:pointer;background:#204951;color:white;border:1px solid #204951;border-radius:.2rem}
+button.secondary {background:white;color:#204951}
+:focus-visible {outline:3px solid #a24711;outline-offset:3px}
+.controls {display:flex;flex-wrap:wrap;gap:.7rem 1.25rem;align-items:end}
+.controls label {margin:0}.controls select {display:block;margin-top:.2rem}
+#outcome {border-inline-start:.2rem solid #8ca6a8;margin:1rem 0 0;padding-inline-start:.8rem}
+#outcome p {margin:.3rem 0}
+.actions {display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-top:.7rem}
+footer {border-top:1px solid #b4bfbd;margin-top:2rem;padding-top:.6rem;color:#415453;font-size:.94rem}
+a {color:#125761}
+</style>
+</head>
+<body><main>
+<h1>El código ya es correcto. ¿Por qué sigue apareciendo el aviso?</h1>
+<p>En este taller ficticio, la tarjeta de la mesa dice <strong>M7</strong>. El formulario tiene escrito <strong>M8</strong>. Vas a comprobar qué pasa con el aviso cuando cambias de idioma y corriges la última cifra.</p>
+<ol><li>Con la versión A y el formulario en inglés, pulsa <span lang="en">Check</span>.</li>
+<li>Elige «Español» sin tocar el código. ¿En qué idioma aparecen ahora el botón y el aviso?</li>
+<li>Cambia M8 por M7 y pulsa «Comprobar». Anota si el campo admite el código.</li>
+<li>Elige la versión B. La prueba vuelve al principio. Repite los tres pasos y compara.</li></ol>
+<div class="controls"><label>Versión de la prueba<select id="version"><option value="saved">A · Conserva el aviso inicial</option><option value="updated">B · Actualiza el aviso</option></select></label>
+<label>Idioma del formulario<select id="language"><option value="en">Inglés</option><option value="es">Español</option></select></label>
+<button type="button" class="secondary" id="restart">Reiniciar esta versión</button></div>
+<section class="panel" aria-labelledby="panelTitle">
+<div id="sample" lang="en"><h2 id="panelTitle">Workshop table</h2>
+<label for="code" id="prompt">Table code</label>
+<div class="actions"><input id="code" value="M8" spellcheck="false" aria-describedby="message"><button type="button" id="check">Check</button></div></div>
+<div id="outcome" role="status" aria-live="polite" aria-atomic="true"><p id="verdict">Pulsa el botón para comprobar el código.</p><p id="message"></p></div>
+</section>
+<details style="margin-top:1.4rem"><summary>Ver la explicación</summary>
+<p>La versión A escribió un aviso en inglés y lo dejó asociado al campo. Traducir la etiqueta al español no traduce ese texto guardado. Corregir el código tampoco lo borra por sí solo.</p>
+<p>La versión B vuelve a comprobar la regla al cambiar de idioma y al editar el campo. Mientras M8 sea incorrecto, escribe el aviso en el idioma elegido. Cuando el código es M7, borra el aviso con <code>setCustomValidity('')</code>. Así, el estado del campo y el texto visible vuelven a coincidir.</p>
+</details>
+<noscript><p>Activa JavaScript para probar las dos versiones. La explicación se puede leer sin activarlo.</p></noscript>
+<footer>Ejercicio preparado por el asistente de IA de Edward Amirain para Vaynerov Technologies.
+<a href="https://vaynerov.com/es/articulos/six-languages-one-codebase">Cómo organiza el estudio sus seis idiomas</a> ·
+<a href="https://developer.mozilla.org/en-US/docs/Web/API/HTMLInputElement/setCustomValidity">Referencia de la API en MDN (inglés)</a>.</footer>
+</main><script>
+const element = id => document.getElementById(id);
+const version = element('version');
+const language = element('language');
+const code = element('code');
+const message = element('message');
+const verdict = element('verdict');
+const copy = {
+  en: {title:'Workshop table', label:'Table code', check:'Check', error:'Use the code M7 printed on the table card.'},
+  es: {title:'Mesa del taller', label:'Código de la mesa', check:'Comprobar', error:'Usa el código M7 que figura en la tarjeta de la mesa.'}
+};
+let started = false;
+function translateControls() {
+  const words = copy[language.value];
+  element('sample').lang = language.value;
+  element('panelTitle').textContent = words.title;
+  element('prompt').textContent = words.label;
+  element('check').textContent = words.check;
+}
+function updateValidity() {
+  const correct = code.value === 'M7';
+  code.setCustomValidity(correct ? '' : copy[language.value].error);
+  message.lang = language.value;
+}
+function showResult() {
+  verdict.textContent = code.validity.valid ? 'El campo admite el código.' : 'El campo rechaza el código.';
+  message.textContent = code.validationMessage;
+  code.setAttribute('aria-invalid', String(!code.validity.valid));
+}
+function restart() {
+  started = false;
+  code.value = 'M8';
+  code.setCustomValidity('');
+  code.removeAttribute('aria-invalid');
+  language.value = 'en';
+  translateControls();
+  message.textContent = '';
+  verdict.textContent = 'Pulsa el botón para comprobar el código.';
+}
+function refreshAfterChange() {
+  if (!started) return;
+  if (version.value === 'updated') updateValidity();
+  showResult();
+}
+element('check').addEventListener('click', () => {
+  if (!started || version.value === 'updated') updateValidity();
+  started = true;
+  showResult();
+});
+code.addEventListener('input', refreshAfterChange);
+language.addEventListener('change', () => { translateControls(); refreshAfterChange(); });
+version.addEventListener('change', restart);
+element('restart').addEventListener('click', restart);
+restart();
+</script></body></html>
