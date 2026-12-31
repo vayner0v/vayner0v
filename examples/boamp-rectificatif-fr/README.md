@@ -48,6 +48,21 @@ Dans ces deux cas, l’annulation couvre toute la consultation. Voici un cas où
 
 Dans un tableau de suivi, associez la décision au numéro du lot quand l’acheteur en précise un. Gardez le lien vers l’avis qui justifie le changement.
 
+## Que devient le lot 2 après mars ?
+
+Pour suivre les abri-bacs du Centre Corse, partez du SIRET de l’acheteur (`24202007100047`), puis comparez l’objet et la référence de chaque marché. Le BOAMP donne la décision de mars. Les [données essentielles de la commande publique pour cet acheteur en 2026 (JSON)](https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2724202007100047%27+AND+datenotification+%3E%3D+date%272026-01-01%27+AND+datenotification+%3C+date%272027-01-01%27&select=id%2Cobjet%2Cdatenotification%2Cdatepublicationdonnees%2Cmontant%2Ctitulaire_id_1&limit=100) apportent deux résultats pour les biodéchets.
+
+| Fourniture | Référence déclarée par l’acheteur | Titulaire | Montant déclaré HT |
+| --- | --- | --- | ---: |
+| Lot 1 · Abris pour les bacs | `2026-03 LOT1` | Corse Collectivités | 54 950 € |
+| Lot 2 · Logiciel et dispositifs de contrôle d’accès | `2026-03 bis` | Balagne Réparation Électromécanique | 53 390 € |
+
+Les deux marchés portent la même date de notification, le **5 juin 2026**. Le **5 novembre** est la date de publication de leurs données. Le SIRET de chaque titulaire permet de retrouver son nom dans l’annuaire public ([lot 1](https://recherche-entreprises.api.gouv.fr/search?q=85087145000019&per_page=1), [lot 2](https://recherche-entreprises.api.gouv.fr/search?q=91067774900012&per_page=1)).
+
+Dans votre suivi du lot 2, conservez la décision « sans suite » de mars sous la référence initiale `2026-03`. Ajoutez une ligne pour le marché notifié en juin sous la référence `2026-03 bis`. Une recherche limitée à la référence exacte de février manquerait cette seconde ligne. Pour les lots 3 et 4, le résultat reste à vérifier. La recherche par acheteur et année, consultée le 31 décembre 2026, ne livre aucune ligne identifiable pour ces deux lots.
+
+Les montants et dates de notification proviennent des [données essentielles de la commande publique publiées par la Direction des affaires juridiques](https://data.economie.gouv.fr/explore/dataset/decp-2022-marches-valides/information/), sous Licence Ouverte 2.0. Le champ `montant` indique un forfait ou un maximum estimé hors taxes. Pour connaître les sommes effectivement payées, il faudrait une autre source.
+
 ## Source et attribution
 
 Données du Bulletin officiel des annonces des marchés publics (BOAMP), Direction de l’information légale et administrative (DILA), sous [Licence Ouverte 2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0). La [fiche de l’API BOAMP](https://www.data.gouv.fr/datasets/api-boamp) indiquait une dernière mise à jour le 26 décembre 2026. Les avis cités ont été consultés le 27 décembre 2026, heure de Paris.
