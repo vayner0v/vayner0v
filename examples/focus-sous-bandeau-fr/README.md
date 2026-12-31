@@ -44,6 +44,21 @@ Repérez d’abord ce qui défile. Dans l’atelier, c’est le panneau intérie
 
 Dans votre compte rendu, notez le champ quitté, le champ atteint, la direction de parcours et la partie encore visible. Une capture permet à une autre personne de vérifier ce que voyait la personne au clavier. [Technique C43 du W3C sur la réserve de défilement](https://www.w3.org/WAI/WCAG22/Techniques/css/C43).
 
+## Le rapport indique « Supports ». Que vérifier avant la mise en ligne ?
+
+Une bibliothèque commande un formulaire de réservation. Le prestataire lui remet le rapport d’accessibilité de son système de gestion de contenu (CMS). À la ligne **2.4.11**, elle lit « Supports ». Peut-elle en conclure que son bandeau « Horaires de fin d’année » laissera le champ « Salle » visible quand on reviendra dessus au clavier ?
+
+Il manque un essai sur la page équipée de ce bandeau. Pour voir ce que le prestataire peut déjà documenter, ouvrez deux rapports publics à cette même ligne.
+
+| Rapport | Ce que dit la ligne 2.4.11 | Périmètre indiqué par l’éditeur |
+| --- | --- | --- |
+| [CivicPlus, Municipal Websites Open](https://www.civicplus.help/municipal-websites-open/docs/web-open-accessibility-conformance-report), 27 mars 2026 | « Supports » pour les pages et composants examinés. | Le rapport porte sur la partie publique. Il exclut les contenus créés par les clients et les contenus tiers qu’ils ajoutent. Dans le PDF, voir les pages **numérotées 2 et 10**. |
+| [Wagtail 7.4](https://wagtail.github.io/accessibility/audits/acr/acr_wagtail_7.4_2.5-edition-wcag-2.2-508-en.html), 5 mai 2026 | « Supports » dans les rubriques « Web » et « Authoring Tool ». | Pour le Web, Wagtail précise que le CMS n’impose pas de styles particuliers qui influeraient sur ce critère. Le bandeau choisi par la bibliothèque reste donc à vérifier sur son propre site. |
+
+**Deux parcours à inscrire dans la recette.** Sur une copie de test de la page publique, affichez le bandeau et revenez de « Créneau » à « Salle » avec **Maj + Tab**. Notez quelle partie du champ reste visible. Puis, dans l’interface de rédaction, ouvrez le formulaire qui sert à modifier le bandeau. Au clavier, revenez du deuxième champ au premier pendant que la barre d’outils reste affichée. Consignez ce second résultat sur sa propre ligne, avec le nom des deux champs, la taille de la fenêtre et une capture.
+
+Si les 44 pixels du champ « Salle » disparaissent, comme dans la première variante de l’atelier, vous avez une anomalie reproductible sur **cette page publique**. Laissez le résultat de l’interface de rédaction en attente jusqu’à ce que quelqu’un y fasse l’essai. La bibliothèque et ses deux parcours sont fictifs.
+
 ## Pourquoi garder Maj + Tab dans le test automatisé ?
 
 Un script peut faire défiler la page jusqu’à « Salle » sans y déplacer le focus. Pour le vérifier, [le banc d’essai Playwright](verifier-defilement.mjs) place « Salle » derrière un en-tête fixe et donne le focus à « Créneau ». Chaque essai repart de cette même position. Ici, c’est le document entier qui défile.
