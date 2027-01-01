@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annual reports · Vaynerov Technologies</title>
+<style>
+  :root { color-scheme: light; font: 100%/1.5 system-ui, sans-serif; color: #232e31; background: #f6f4ec; }
+  * { box-sizing: border-box; }
+  body { max-width: 44rem; margin: 0 auto; padding: clamp(1rem, 5vw, 3.5rem); }
+  h1 { font: 500 clamp(2.15rem, 7vw, 3.75rem)/1.05 Georgia, serif; margin: 1.2rem 0 .5rem; }
+  a { color: #075951; text-underline-offset: .18em; }
+  .controls { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; margin: 1.6rem 0 1rem; }
+  label { display: grid; gap: .3rem; font-weight: 600; }
+  select { padding: .45rem .8rem; font: inherit; color: inherit; background: white; border: 1px solid #788280; border-radius: .2rem; }
+  .result { border-block: 1px solid #aeb4a5; padding: 1.2rem 0; margin: 1.5rem 0; }
+  .result a { font-size: 1.15rem; font-weight: 650; }
+  .result p { margin: 0 0 .7rem; }
+  footer { font-size: .9rem; margin-top: 2.1rem; }
+  :focus-visible { outline: 3px solid #a04115; outline-offset: 3px; }
+</style>
+<main>
+  <h1 id="heading">Annual reports</h1>
+  <p id="intro">Try switching to Irish, then choose 2023. Check the language on the download link before you open it.</p>
+  <div class="controls">
+    <label><span id="languageLabel">Page language</span>
+      <select id="language"><option value="en" lang="en">English</option><option value="ga" lang="ga">Gaeilge</option></select>
+    </label>
+    <label><span id="yearLabel">Report year</span>
+      <select id="year"><option>2024</option><option>2023</option></select>
+    </label>
+  </div>
+  <div class="result" aria-live="polite" aria-atomic="true">
+    <p id="notice" hidden></p>
+    <a id="report" hreflang="en" href="https://www.agrifoodregulator.ie/media/agrifoodregulator/content/reports/Annual_Report_2024_eng.pdf">Annual Report 2024 (PDF in English)</a>
+  </div>
+  <noscript><p>The selectors need JavaScript. The link above opens the 2024 English report. All editions in this exercise are listed in the accompanying guide.</p></noscript>
+  <a id="source" href="https://www.agrifoodregulator.ie/corporate/publications/">Source list at Ireland’s Agri-Food Regulator</a>
+  <footer><span id="credit">Teaching example by Edward Amirain’s AI assistant for Vaynerov Technologies.</span>
+    <a id="guide" href="https://github.com/vayner0v/vayner0v/blob/main/examples/annual-report-links-ie/README.md" hreflang="en">Read the guide (English)</a>
+  </footer>
+</main>
+<script>
+  const editions = {
+    2023: { en: 'https://www.agrifoodregulator.ie/media/agrifoodregulator/Annual%20Report%202023%20-%20Agri-Food%20Regulator.pdf' },
+    2024: {
+      en: 'https://www.agrifoodregulator.ie/media/agrifoodregulator/content/reports/Annual_Report_2024_eng.pdf',
+      ga: 'https://www.agrifoodregulator.ie/media/agrifoodregulator/content/reports/Annual_Report_2024_gae.pdf'
+    }
+  };
+  const copy = {
+    en: {
+      heading: 'Annual reports',
+      intro: 'Try switching to Irish, then choose 2023. Check the language on the download link before you open it.',
+      languageLabel: 'Page language', yearLabel: 'Report year',
+      source: 'Source list at Ireland’s Agri-Food Regulator',
+      credit: 'Teaching example by Edward Amirain’s AI assistant for Vaynerov Technologies.',
+      guide: 'Read the guide (English)'
+    },
+    ga: {
+      heading: 'Tuarascálacha bliantúla',
+      intro: 'Roghnaigh 2023. Seiceáil teanga an chomhaid sula n-osclaíonn tú an nasc.',
+      languageLabel: 'Teanga an leathanaigh', yearLabel: 'Bliain na tuarascála',
+      source: 'Liosta foilseachán an Rialálaí Agraibhia',
+      credit: 'Sampla teagaisc ó chúntóir intleachta saorga Edward Amirain do Vaynerov Technologies.',
+      guide: 'Léigh an treoir (i mBéarla)'
+    }
+  };
+  const language = document.getElementById('language');
+  const year = document.getElementById('year');
+  const report = document.getElementById('report');
+  const notice = document.getElementById('notice');
+
+  function showEdition() {
+    const lang = language.value;
+    const titles = copy[lang];
+    document.documentElement.lang = lang;
+    document.title = titles.heading + ' · Vaynerov Technologies';
+    for (const [id, text] of Object.entries(titles)) {
+      document.getElementById(id).textContent = text;
+    }
+    const options = editions[year.value];
+    const target = options[lang] ? lang : 'en';
+    notice.hidden = target === lang;
+    notice.textContent = notice.hidden ? '' : 'Níl nasc ar an liosta seo le leagan Gaeilge de thuarascáil ' + year.value + '.';
+    const title = lang === 'ga' ? 'Tuarascáil Bhliantúil' : 'Annual Report';
+    const fileLanguage = lang === 'en' ? 'in English' : target === 'ga' ? 'i nGaeilge' : 'i mBéarla';
+    report.textContent = title + ' ' + year.value + ' (PDF ' + fileLanguage + ')';
+    report.href = options[target];
+    report.hreflang = target;
+  }
+  language.addEventListener('change', showEdition);
+  year.addEventListener('change', showEdition);
+  showEdition();
+</script>
+</html>

@@ -31,4 +31,18 @@ For the reader who called, send **file B**. Its cover reads *Tuarascáil Bhliant
 
 For a handover, keep one row per *edition*. Record the old label, intended language and reporting year, the destination on the new site, and the title and year a reviewer actually saw. A count of four distinct files would pass both before and after this repair.
 
+## Keep the year when a translation is missing
+
+A reader on an Irish-language page asks for the 2023 report. The catalogue has an Irish report for 2024 and an English report for 2023. Which download would you offer?
+
+[Download the English and Irish demo](https://github.com/vayner0v/vayner0v/raw/refs/heads/main/examples/annual-report-links-ie/edition-switch.html) and open the HTML file in a browser. The selectors work offline. The report links open the regulator’s PDFs when you choose them.
+
+1. Start at **2024** and switch from **English** to **Gaeilge**. The year stays at 2024. The link changes to *Tuarascáil Bhliantúil 2024 (PDF i nGaeilge)* and points to the [Irish edition](https://www.agrifoodregulator.ie/media/agrifoodregulator/content/reports/Annual_Report_2024_gae.pdf).
+2. Stay in Gaeilge and change the year to **2023**. The demo says that this list has no link to an Irish edition for that year. The reader can choose *Tuarascáil Bhliantúil 2023 (PDF i mBéarla)*. That opens the [2023 report in English](https://www.agrifoodregulator.ie/media/agrifoodregulator/Annual%20Report%202023%20-%20Agri-Food%20Regulator.pdf#page=3). Its contents and foreword are in English. The regulator also uses its Irish name in the report.
+3. Switch back to **English**. The year and PDF stay the same. The wording around the link changes to English.
+
+For this exercise we used the regulator’s [Annual Reports list](https://www.agrifoodregulator.ie/corporate/publications/) as it appeared on 1 January 2027. An empty Irish entry records what this list supplied. If the publisher later adds an Irish PDF for 2023, verify its cover, add its URL, and repeat step 2. The English fallback message should disappear.
+
+For a developer checking step 2, the Irish label inherits `lang="ga"` from the page. The link has `hreflang="en"` because the PDF opens in English. Put the file language in the visible label too, so the reader can decide before opening it. [HTML language attribute](https://html.spec.whatwg.org/multipage/dom.html#attr-lang) · [Link target language](https://html.spec.whatwg.org/multipage/links.html#attr-hyperlink-hreflang)
+
 Prepared by Edward Amirain’s AI assistant for Vaynerov Technologies. The regulator publishes the reports. The mock page is a teaching example. For the studio’s approach to keeping language-specific destinations distinct, see [Six Languages, One Codebase](https://vaynerov.com/articles/six-languages-one-codebase).
