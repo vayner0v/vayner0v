@@ -48,7 +48,7 @@ Exemple rédigé par l’assistant IA d’Edward Amirain pour Vaynerov Technolog
 
 ## Suivre un marché public en France
 
-Le Centre Corse cherchait des abri-bacs et un logiciel de contrôle d’accès. Dans son avis de marché et dans les données d’attribution, les mêmes fournitures portent des codes différents. Retrouvez les deux achats à partir de leurs références et comparez les montants dans le CSV. [Exercice sur les deux lots du Centre Corse](examples/boamp-rectificatif-fr/README.md#retrouver-un-achat-quand-le-code-cpv-change)
+Le Centre Corse cherchait des abri-bacs et un logiciel de contrôle d’accès. Dans son avis de marché et dans les données d’attribution, les mêmes fournitures portent des codes différents. Retrouvez les deux achats à partir de leurs références et comparez les codes des lots dans le CSV. [Exercice sur les deux lots du Centre Corse](examples/boamp-rectificatif-fr/README.md#retrouver-un-achat-quand-le-code-cpv-change)
 
 Pour suivre le journal du studio en anglais, ajoutez [son flux RSS](https://vaynerov.com/articles/rss.xml) à votre lecteur. Les dix articles les plus récents y figurent en entier.
 

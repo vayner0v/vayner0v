@@ -80,7 +80,7 @@ Pour refaire la vérification, ouvrez [les deux lignes du ministère](https://da
 
 ## Retrouver un achat quand le code CPV change
 
-Vous avez repéré les abri-bacs dans l’avis de février. Pour retrouver le montant attribué, vous cherchez les huit chiffres du code de cet avis dans le relevé de juin. Combien des deux marchés retrouvez-vous ?
+Vous avez repéré les abri-bacs dans l’avis de février. Pour retrouver le montant attribué, vous cherchez les huit chiffres du code de cet avis dans les données des marchés notifiés en juin. Combien des deux marchés retrouvez-vous ?
 
 | Fourniture | CPV dans l’avis initial du BOAMP | Champ `codecpv` dans les données du marché notifié |
 | --- | --- | --- |
