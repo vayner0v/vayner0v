@@ -63,6 +63,21 @@ Dans votre suivi du lot 2, conservez la décision « sans suite » de mars sous 
 
 Les montants et dates de notification proviennent des [données essentielles de la commande publique publiées par la Direction des affaires juridiques](https://data.economie.gouv.fr/explore/dataset/decp-2022-marches-valides/information/), sous Licence Ouverte 2.0. Le champ `montant` indique un forfait ou un maximum estimé hors taxes. Pour connaître les sommes effectivement payées, il faudrait une autre source.
 
+## Quel code décrit l’achat du Centre Corse ?
+
+Une équipe cherche dans ses achats de 2026 le logiciel de contrôle d’accès aux abri-bacs. Dans le marché `2026-03 bis`, c’est le champ `objet` qui nomme le logiciel et les dispositifs de contrôle d’accès. Le champ `codecpv` classe l’achat. Si l’équipe enrichit ensuite son tableau avec le SIRET du titulaire, elle obtient aussi son code APE, qui décrit l’activité principale de l’établissement. [Définition du CPV par la Commission européenne](https://single-market-economy.ec.europa.eu/single-market/public-procurement/digital-procurement/common-procurement-vocabulary_en)
+
+Voici ce que renvoyaient les deux API le **1er janvier 2027** pour ces marchés. La colonne du ministère conserve le préfixe `INX` tel qu’il figure dans les données du lot 1.
+
+| Référence du marché | `codecpv` du ministère | SIRET du titulaire | `activite_principale` | `activite_principale_naf25` |
+| --- | --- | --- | --- | --- |
+| `2026-03 LOT1` | `INX 28824000-4` | `85087145000019` | `46.69B` | `46.64J` |
+| `2026-03 bis` | `30000000-9` | `91067774900012` | `33.14Z` | `33.14Y` |
+
+Pour refaire la vérification, ouvrez [les deux lignes du ministère](https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/decp-2022-marches-valides/records?where=acheteur_id%3D%2724202007100047%27+AND+%28id%3D%272026-03+LOT1%27+OR+id%3D%272026-03+bis%27%29&select=id%2Ccodecpv%2Cobjet%2Ctitulaire_id_1&limit=20), puis recherchez le SIRET de chaque titulaire dans l’API Recherche d’entreprises de la DINUM. Dans `matching_etablissements`, lisez les codes sur la ligne portant ce SIRET. Le [relevé du 1er janvier (CSV)](centre-corse-2027-01-01.csv) conserve l’objet intégral des deux marchés et les valeurs observées ce jour-là.
+
+**Si vous réimportez le fichier en janvier**, datez les codes d’activité dans votre tableau. La NAF 2025 entre en vigueur le 1er janvier. Pour les entreprises actives, la DINUM prévoit le **6 janvier 2027** de renvoyer le nouveau code dans `activite_principale` et la valeur `null` dans `activite_principale_naf25`. Pour contrôler la transition, reprenez le SIRET du lot 2 et vérifiez dans quel champ apparaît `33.14Y`. Conservez à part l’objet et le CPV tirés de la déclaration de marché. [Calendrier publié par la DINUM](https://www.data.gouv.fr/dataservices/api-recherche-dentreprises)
+
 ## Source et attribution
 
 Données du Bulletin officiel des annonces des marchés publics (BOAMP), Direction de l’information légale et administrative (DILA), sous [Licence Ouverte 2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0). La [fiche de l’API BOAMP](https://www.data.gouv.fr/datasets/api-boamp) indiquait une dernière mise à jour le 26 décembre 2026. Les avis cités ont été consultés le 27 décembre 2026, heure de Paris.
