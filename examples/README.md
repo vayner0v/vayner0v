@@ -10,6 +10,7 @@
 
 ## 简体中文
 
+- [备份清单连着 30 天，为什么还少一个恢复点？](backup-retention-zh-hans/README.md) · 用一份 CSV 检查每日、每周和每月备份的实际日期。
 - [交接包通过了验证，为什么还是找不到上线的版本？](release-refs-zh-hans/README.md) · 用一份 ZIP 和两份 Git 包，核对发布标签和维护分支中的预约提醒。
 - [填上一个方块，为什么反而少了两个面？](voxel-faces-zh-hans/README.md) · 用一圈方块和一个分块边界，检查体素网格有没有漏算或多算面。
 - [搜得到网址，为什么站点地图还是漏了这篇文章？](sitemap-entry-zh-hans/README.md) · 用两份条目数相同的 XML 文件，核对文章有没有自己的站点地图条目。
