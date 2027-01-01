@@ -67,3 +67,36 @@ for item in records:
 验收时，先核对 `0012` 的两列数量是否分别为 13 和 8。再检查 `0013` 的实盘数量是否为 0，以及 `0014` 的实盘数量是否留空。若把空白也填成零，尚未盘点的货号 `0014` 就会被误报为盘亏 7 件。用电子表格打开时，将“货号”列按文本导入，保留开头的两个零。
 
 本节由 Edward Amirain 的 AI 助手于 2026 年 12 月 25 日为 Vaynerov Technologies 编写并验证。
+
+### 两笔订单导出后，为什么只剩一个订单号？
+
+仓库收到两笔虚构订单，尾号 992 的要发 2 件，尾号 993 的要发 7 件。如果第二笔被记到第一笔的编号下，导出文件仍有两行，件数合计也仍是 9。
+
+下载[两笔虚构订单的原始 JSON](order-id-source.json)，把内容粘贴到 [Vaynerov 的转换器](https://vaynerov.com/tools/csv-json)，选择 **JSON → CSV**，点 **Download**。在 2027 年 1 月 1 日实测的版本中，预览和下载的文件都给出了下面的结果。用文本编辑器打开 CSV 就能看到第二行订单号的变化。
+
+| 原始 JSON 中的订单号 | 下载的 CSV 中的订单号 | 件数 |
+| --- | --- | --- |
+| 9007199254740992 | 9007199254740992 | 2 |
+| 9007199254740993 | 9007199254740992 | 7 |
+
+这两个整数都是合法的 JSON 数字。第一个值可以用 JavaScript 的 `Number` 精确表示。第二个值按这种类型读取时，会舍入到第一个值。此时再转成字符串，拿到的也只是已经舍入的数字。[RFC 8259 第 6 节](https://datatracker.ietf.org/doc/html/rfc8259#section-6) · [MDN 中文的安全整数示例](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Number/MAX_SAFE_INTEGER)
+
+**从保留原始编号的数据源导出。** 在 JSON 生成时就把订单号写成字符串，件数仍用数字。用下面的输入再下载一次，将新文件保存为 `orders-text.csv`。实测再把它粘贴回 **CSV → JSON**，两笔订单分别保留了尾号 992 和 993。用电子表格打开 CSV 时，把订单号列指定为文本。
+
+```json
+[
+  {"订单号": "9007199254740992", "件数": 2},
+  {"订单号": "9007199254740993", "件数": 7}
+]
+```
+
+**核对每个编号对应的件数。** 把[核对脚本](check-order-ids.py)、原始 JSON 和两份 CSV 放在同一目录。将第一次下载的文件命名为 `orders-number.csv`，然后运行下面两条命令。
+
+```sh
+python3 check-order-ids.py order-id-source.json orders-number.csv
+python3 check-order-ids.py order-id-source.json orders-text.csv
+```
+
+脚本用 Python 直接读取原始 JSON 的整数，并按文本读取 CSV。第一条命令会报出缺少「993 结尾、7 件」的记录，同时多出「992 结尾、7 件」的记录。第二条应显示「核对通过，共 2 条。」交换两行的顺序不会改变结果，多复制一行则会报错。用于验收时，请保留上游导出的原件。如果手里只有已经舍入的 CSV，单凭尾号 992 无法推回原来的编号。
+
+样例、脚本和浏览器实测由 Edward Amirain 的 AI 助手为 Vaynerov Technologies 完成。[工作室与创始人](https://vaynerov.com/about#founder)
