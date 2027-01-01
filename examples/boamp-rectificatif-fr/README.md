@@ -78,6 +78,21 @@ Pour refaire la vérification, ouvrez [les deux lignes du ministère](https://da
 
 **Si vous réimportez le fichier en janvier**, datez les codes d’activité dans votre tableau. La NAF 2025 entre en vigueur le 1er janvier. Pour les entreprises actives, la DINUM prévoit le **6 janvier 2027** de renvoyer le nouveau code dans `activite_principale` et la valeur `null` dans `activite_principale_naf25`. Pour contrôler la transition, reprenez le SIRET du lot 2 et vérifiez dans quel champ apparaît `33.14Y`. Conservez à part l’objet et le CPV tirés de la déclaration de marché. [Calendrier publié par la DINUM](https://www.data.gouv.fr/dataservices/api-recherche-dentreprises)
 
+## Retrouver un achat quand le code CPV change
+
+Vous avez repéré les abri-bacs dans l’avis de février. Pour retrouver le montant attribué, vous cherchez les huit chiffres du code de cet avis dans le relevé de juin. Combien des deux marchés retrouvez-vous ?
+
+| Fourniture | CPV dans l’avis initial du BOAMP | Champ `codecpv` dans les données du marché notifié |
+| --- | --- | --- |
+| Lot 1 · Abris pour les bacs | `44613800` | `INX 28824000-4` |
+| Lot 2 · Logiciel et dispositifs de contrôle d’accès | `48621000` | `30000000-9` |
+
+**Aucun des deux.** Même en comparant uniquement les huit chiffres de chaque code, les deux paires diffèrent. Pour reproduire le constat, relevez les codes des lots 1 et 2 à la page 2 de l’avis, puis comparez-les aux deux lignes du CSV. Pour poursuivre la recherche, partez du SIRET de l’acheteur, de l’objet de chaque lot et des références successives. [Avis initial du 11 février, section 5](https://www.boamp.fr/telechargements/FILES/PDF/2026/02/26-14660.pdf#page=2) · [Relevé des deux marchés notifiés le 5 juin](centre-corse-2027-01-01.csv)
+
+Le préfixe `INX` mérite d’être conservé. Dans le traitement publié par le ministère pour le format 2022, le script cherche le code dans le CPV 2008 et tente de le normaliser. Si le résultat échoue encore au contrôle de format, le script ajoute `INX` devant la valeur d’origine. [Traitement du champ CPV, lignes 910 à 937](https://github.com/139bercy/decp-arr2022/blob/df472302388a2a570a05aabdcac2b6ca7d294be7/augmente/nettoyage.py#L910-L937)
+
+En 2003, `28824000-4` désignait le « mobilier urbain ». La racine `28824000` est absente de la liste CPV 2008 publiée par TED. Dans votre tableau, gardez `44613800` dans la colonne de l’avis de février et la valeur avec son préfixe dans celle du marché notifié. On peut ainsi relire les deux sources sans attribuer à l’acheteur une correction qu’il n’a pas publiée dans ces documents. [Nomenclature de 2003, p. 68](https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX%3A32003R2151#page=68) · [Liste CPV 2008 de TED](https://github.com/OP-TED/eForms-SDK/blob/b423e8b91762b37075ac117f404e2fcbaab5aa22/codelists/cpv.gc)
+
 ## Source et attribution
 
 Données du Bulletin officiel des annonces des marchés publics (BOAMP), Direction de l’information légale et administrative (DILA), sous [Licence Ouverte 2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0). La [fiche de l’API BOAMP](https://www.data.gouv.fr/datasets/api-boamp) indiquait une dernière mise à jour le 26 décembre 2026. Les avis cités ont été consultés le 27 décembre 2026, heure de Paris.

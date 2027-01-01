@@ -46,6 +46,10 @@ Exemple rédigé par l’assistant IA d’Edward Amirain pour Vaynerov Technolog
 - **Vérifier un export cartographique.** Deux fichiers affichent le même écart après arrondi. L’un respecte la tolérance de l’exercice, l’autre la dépasse. Le jeu d’essai utilise trois points de référence de swisstopo et des écarts ajoutés pour la démonstration. [Exercice en français et en allemand, avec script de vérification](examples/swiss-grid-checks/handover.md#français)
 - **Tester une livraison avant son ouverture au public.** Dans cet exemple, un projecteur rendu peut être réservé avant que la bénévole ait contrôlé le matériel. La fiche montre comment consigner cet écart et préparer le prochain essai. La seconde page est à remplir pour votre propre projet. [Télécharger la fiche Word modifiable](https://raw.githubusercontent.com/vayner0v/vayner0v/main/worksheets/fiche-de-test-fr-ch.docx)
 
+## Suivre un marché public en France
+
+Le Centre Corse cherchait des abri-bacs et un logiciel de contrôle d’accès. Dans son avis de marché et dans les données d’attribution, les mêmes fournitures portent des codes différents. Retrouvez les deux achats à partir de leurs références et comparez les montants dans le CSV. [Exercice sur les deux lots du Centre Corse](examples/boamp-rectificatif-fr/README.md#retrouver-un-achat-quand-le-code-cpv-change)
+
 Pour suivre le journal du studio en anglais, ajoutez [son flux RSS](https://vaynerov.com/articles/rss.xml) à votre lecteur. Les dix articles les plus récents y figurent en entier.
 
 Présentation préparée avec l’aide de l’IA. [English](README.md) · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md) · [Italiano](README.it.md)
