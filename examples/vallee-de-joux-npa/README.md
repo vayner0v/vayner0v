@@ -1,6 +1,6 @@
 # 1345, c’est Le Lieu ou Le Séchey ?
 
-Un habitant du Séchey remplit un formulaire. Il choisit le numéro postal **1345** et le formulaire inscrit automatiquement « Le Lieu ». Il ne peut plus indiquer son village. Les deux localités ont pourtant le même numéro postal d’acheminement (NPA), y compris après la fusion qui a créé la commune de La Vallée de Joux le 1er janvier 2027. Le canton de Vaud précise que les noms et numéros des localités postales restent en vigueur. [Avis cantonal sur les fusions](https://www.vd.ch/territoire-et-construction/cadastre-et-geoinformation/geodonnees/fusions-de-communes/fusions-au-1er-janvier-2027) · [Fiche de la mutation à l’OFS](https://www.agvchapp.bfs.admin.ch/fr/mutations/4007)
+Imaginons qu’un habitant du Séchey remplisse un formulaire. Il choisit le numéro postal **1345** et le formulaire inscrit automatiquement « Le Lieu ». Il ne peut plus indiquer son village. Les deux localités ont pourtant le même numéro postal d’acheminement (NPA), y compris après la fusion qui a créé la commune de La Vallée de Joux le 1er janvier 2027. Le canton de Vaud précise que les noms et numéros des localités postales restent en vigueur. [Avis cantonal sur les fusions](https://www.vd.ch/territoire-et-construction/cadastre-et-geoinformation/geodonnees/fusions-de-communes/fusions-au-1er-janvier-2027) · [Fiche de la mutation à l’OFS](https://www.agvchapp.bfs.admin.ch/fr/mutations/4007)
 
 ## Essayer le formulaire
 
@@ -9,6 +9,18 @@ Un habitant du Séchey remplit un formulaire. Il choisit le numéro postal **134
 1. Choisir **1345**. La deuxième liste propose **Le Lieu** et **Le Séchey**. Choisir Le Séchey. Le récapitulatif doit afficher « 1345 Le Séchey » et l’identifiant 9297.
 2. Passer au **1347**. Le choix précédent s’efface. Cette fois, les deux possibilités sont **Le Sentier** et **Le Solliat**. Choisir Le Solliat et vérifier son identifiant, 7447.
 3. Passer au **1348**. Dans cet extrait, une seule localité correspond, **Le Brassus**. Le formulaire peut la sélectionner directement.
+
+## Où a lieu le rendez-vous ?
+
+La Municipalité parle de **onze villages** dans son annonce sur l’accueil de la population. L’article 3 de la convention de fusion énumère **dix localités**. On retrouve ces dix noms dans l’extrait postal. **Derrière-la-Côte** illustre la différence. L’étude de fusion le décrit comme un village. Dans l’annuaire régional, la société d’intérêt public de Derrière-la-Côte a pour localité postale **1347 Le Sentier**. [Annonce de la Municipalité](https://fusion.valleedejoux.ch/2026/12/une-commune-a-votre-service-des-le-11-janvier-2027/) · [Convention de fusion, article 3, p. 6 du dossier cantonal](https://www.vd.ch/fileadmin/user_upload/organisation/gc/fichiers_pdf/2022-2027/24_LEG_213_TexteCE.pdf#page=6) · [Étude de fusion, p. 21](https://fusion.valleedejoux.ch/wp-content/uploads/2023/06/Rapport-etude-de-faisabilite-Compas-Management.pdf#page=21) · [Fiche de la société locale](https://www.valleedejoux.ch/entreprises-commerces/societe-dinteret-publique-de-derriere-la-cote/)
+
+Supposons qu’une association prépare un atelier à Derrière-la-Côte. Son formulaire d’annonce doit conserver deux renseignements qui serviront à deux personnes différentes. Le participant cherche le village où se rendre. La personne qui prépare le courrier a besoin de la localité postale de l’organisateur.
+
+1. Dans [le formulaire à télécharger](https://github.com/vayner0v/vayner0v/raw/refs/heads/main/examples/vallee-de-joux-npa/choix-localite.html), choisir **1347**, puis **Le Sentier**. Saisir **Derrière-la-Côte** comme village du rendez-vous et afficher l’aperçu.
+2. Vérifier que le village du rendez-vous et la localité du courrier figurent sur deux lignes distinctes.
+3. Remplacer **Le Sentier** par **Le Solliat** pour simuler un changement de destinataire. Afficher à nouveau l’aperçu. Seule la ligne du courrier doit changer.
+
+Limiter les deux champs au répertoire postal empêcherait de saisir le lieu de cet atelier fictif. La fiche de la société fournit un exemple d’adresse. Pour un autre destinataire, demander sa propre adresse.
 
 ## Vérifier les données importées
 

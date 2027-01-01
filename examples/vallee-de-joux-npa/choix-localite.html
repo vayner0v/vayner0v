@@ -10,10 +10,12 @@ h1 { font-family: Georgia, serif; font-weight: 500; font-size: clamp(2rem, 7vw, 
 p { line-height: 1.5; }
 fieldset { border: 1px solid #799185; padding: 1rem 1.2rem 1.3rem; margin: 1.7rem 0 1rem; background: #fff; }
 legend, label { font-weight: 650; }
-label, select { display: block; }
-select { box-sizing: border-box; margin: .35rem 0 .9rem; font: inherit; padding: .6rem; width: 100%; }
+label, select, input { display: block; }
+select, input { box-sizing: border-box; margin: .35rem 0 .9rem; font: inherit; padding: .6rem; width: 100%; }
 :focus-visible { outline: 3px solid #16579a; outline-offset: 2px; }
 #result { display: block; min-height: 3em; line-height: 1.55; }
+button { font: inherit; padding: .55rem .8rem; cursor: pointer; }
+#fiche { margin-bottom: 0; white-space: pre-line; line-height: 1.55; }
 footer { border-top: 1px solid #b0c0b6; margin-top: 2rem; font-size: .85rem; padding-top: .8rem; }
 a { color: #19584c; }
 </style>
@@ -28,6 +30,14 @@ a { color: #19584c; }
 <label for="place">Localité</label>
 <select id="place" disabled><option value="">Choisir d’abord un NPA</option></select>
 <output id="result" for="npa place" aria-live="polite">Aucun NPA sélectionné.</output>
+</fieldset>
+<fieldset>
+<legend>Lieu d’un rendez-vous fictif</legend>
+<p>Indiquez où les participants se retrouveront. Le NPA et la localité choisis plus haut servent au courrier de l’organisateur.</p>
+<label for="village">Village du rendez-vous</label>
+<input id="village" type="text" placeholder="Par exemple, Derrière-la-Côte" autocomplete="off">
+<button type="button" id="apercu">Afficher l’aperçu</button>
+<p id="fiche" role="status"></p>
 </fieldset>
 </main>
 <footer>Exercice de l’assistant IA d’Edward Amirain pour Vaynerov Technologies. Données du 1er janvier 2027 ©swisstopo. <a href="https://www.swisstopo.admin.ch/fr/repertoire-officiel-des-localites">Répertoire officiel des localités</a>.</footer>
@@ -92,7 +102,15 @@ for (const code of new Set(localites.map(row => row.npa))) {
   npa.add(new Option(code, code));
 }
 
+const village = document.getElementById("village");
+const fiche = document.getElementById("fiche");
+
+function effacerApercu() {
+  fiche.textContent = "";
+}
+
 function afficherChoix() {
+  effacerApercu();
   const choix = localites.find(row => row.npa === npa.value && row.id === place.value);
   if (choix) {
     result.textContent = choix.npa + " " + choix.nom + " · ZIP_ID " + choix.id + " · commune OFS 5940";
@@ -114,5 +132,20 @@ npa.addEventListener("change", () => {
   afficherChoix();
 });
 place.addEventListener("change", afficherChoix);
+village.addEventListener("input", effacerApercu);
+document.getElementById("apercu").addEventListener("click", () => {
+  if (!village.value.trim()) {
+    fiche.textContent = "Saisissez le village du rendez-vous.";
+    village.focus();
+    return;
+  }
+  if (!place.value) {
+    fiche.textContent = "Choisissez le NPA et la localité du courrier.";
+    (npa.value ? place : npa).focus();
+    return;
+  }
+  const nomPostal = place.selectedOptions[0].textContent;
+  fiche.textContent = `Village du rendez-vous · ${village.value.trim()}\nCourrier de l’organisateur · ${npa.value} ${nomPostal}`;
+});
 </script>
 </html>
