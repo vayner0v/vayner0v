@@ -20,6 +20,17 @@ Votre association publie le programme d’un atelier. La rubrique, les menus et 
 
 Pour reproduire le test sur votre site de prévisualisation, gardez une capture de l’avis **et** relevez la langue déclarée sur la consigne elle-même ou sur le premier élément qui l’englobe et possède un attribut `lang`. Une capture seule ne permet pas de départager A et B. Si vous essayez aussi un lecteur d’écran, indiquez lequel et quelles voix sont activées. Le panneau de l’exercice lit le balisage HTML. La prononciation dépend aussi du logiciel et de ses réglages.
 
-**D’où vient la question ?** L’Union postale universelle décrit un cas de publication en anglais sur la version française d’un site, avec un avis bilingue en attendant la traduction. L’atelier et les trois aperçus sont fictifs. Les critères du W3C sur la langue de la page et celle d’un passage expliquent pourquoi les deux vérifications se complètent. [Règles éditoriales de l’UPU, annexe 6, sections 5 et 9](https://www.upu.int/getmedia/1f4f61df-3ff5-4919-bf05-1477a804064a/UPU-RFP-Annex-6-Roles-Publishing-Routes-and-Editorial-Rules) · [Langue de la page](https://www.w3.org/WAI/WCAG22/Understanding/language-of-page.html) · [Langue d’un passage](https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts.html)
+### Comparer deux lectures à voix haute
+
+Gardez le même navigateur, le même lecteur d’écran et les mêmes voix pour A et B. En lecture continue, partez du titre « Atelier de reliure » et écoutez jusqu’à la consigne. Notez séparément ce qui se passe sur la phrase anglaise de l’avis et sur « Please use door 4 ». L’avis permet de vérifier si vous entendez déjà un changement de voix sur un passage balisé en anglais dans les deux fichiers.
+
+| À relever | A | B |
+| --- | --- | --- |
+| Phrase anglaise de l’avis : qu’entendez-vous ? | | |
+| Consigne d’entrée : qu’entendez-vous ? | | |
+
+Avec votre relevé, indiquez les versions du navigateur et du lecteur d’écran, les voix française et anglaise disponibles et le réglage de changement automatique de langue. Si vous n’entendez aucune différence, consignez cette observation avec vos réglages. Le panneau « Afficher les langues déclarées » permet de vérifier le balisage séparément.
+
+**D’où vient la question ?** L’Union postale universelle décrit un cas de publication en anglais sur la version française d’un site, avec un avis bilingue en attendant la traduction. L’atelier et les trois aperçus sont fictifs. Les critères du W3C sur la langue de la page et celle d’un passage expliquent pourquoi les deux vérifications se complètent. [Règles éditoriales de l’UPU, sections 5 et 9 (annexe 6, PDF en anglais)](https://www.upu.int/getmedia/1f4f61df-3ff5-4919-bf05-1477a804064a/UPU-RFP-Annex-6-Roles-Publishing-Routes-and-Editorial-Rules) · [Langue de la page](https://www.w3.org/Translations/WCAG22-fr/#language-of-page) · [Langue d’un passage](https://www.w3.org/Translations/WCAG22-fr/#language-of-parts)
 
 Pour consigner ce que vous observez sur un aperçu de votre propre site, consultez le guide de Vaynerov Technologies. [Comment tester un lien de prévisualisation sans lire de code](https://vaynerov.com/fr/articles/test-a-preview-without-reading-code)
