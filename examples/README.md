@@ -80,6 +80,7 @@
 
 ## Français
 
+- [Deux comptes actifs par mois. Quelle offre de formation coûte le moins cher ?](comptes-actifs-fr-ch/README.md) · Comparez deux devis en francs suisses à partir de douze mois de connexions fictives.
 - [1345, c’est Le Lieu ou Le Séchey ?](vallee-de-joux-npa/README.md) · Tester les dix choix de localité dans un formulaire après la fusion de La Vallée de Joux.
 - [Comment retrouver « été » sans sélectionner « répétée » ?](mot-ete-fr/README.md) · Essayez deux recherches sur cinq titres de programme et vérifiez lesquels ressortent.
 - [Suivre le rectificatif d’un avis du BOAMP](boamp-rectificatif-fr/README.md) · Retrouvez la nouvelle date de remise des offres lorsque le champ de date du rectificatif est vide.
