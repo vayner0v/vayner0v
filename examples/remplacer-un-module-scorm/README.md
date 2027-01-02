@@ -6,7 +6,7 @@ Le cas s’adresse aux équipes formation de Suisse romande qui comparent des pl
 
 ## Préparer les quatre modules
 
-1. [Téléchargez le nécessaire](https://raw.githubusercontent.com/vayner0v/vayner0v/main/examples/remplacer-un-module-scorm/kit-source.zip) et décompressez-le dans un dossier. Il contient le programme Python, la page du module et la fiche de relevé CSV.
+1. [Téléchargez le nécessaire](https://raw.githubusercontent.com/vayner0v/vayner0v/main/examples/remplacer-un-module-scorm/kit-source.zip) et décompressez-le dans un dossier. Il contient les deux programmes Python, la page du module, le guide et la fiche de relevé CSV.
 2. Sur la [page des schémas de Rustici Software](https://scorm.com/scorm-explained/technical-scorm/content-packaging/xml-schema-definition-files/), téléchargez les archives **SCORM 1.2** et **SCORM 2004 3rd Edition (for content without metadata)**. Gardez-les compressées, dans ce même dossier, sous les noms `schemas12.zip` et `schemas2004.zip`. Le programme utilise le modèle de manifeste et les fichiers de contrôle de ces deux archives locales.
 3. Depuis ce dossier, lancez la commande ci-dessous avec Python 3.8 ou plus récent. Le dossier de sortie `paquets` doit être nouveau. La fabrication fonctionne hors ligne, avec la bibliothèque standard de Python.
 
@@ -20,6 +20,20 @@ python3 fabriquer.py schemas12.zip schemas2004.zip paquets
 | SCORM 2004, 3e édition | atelier-2004-A.zip | atelier-2004-B.zip |
 
 Les identifiants du module et de son activité restent stables entre A et B dans chaque paire. Le repère de salle et le score fictif changent exprès. La page seule permet de lire le contenu. Le suivi demande un lancement par une plateforme qui expose l’interface SCORM de l’édition choisie.
+
+## Le cours a le même titre. A-t-il gardé les mêmes repères ?
+
+Avant de remplacer un cours sur votre plateforme, comparez les deux exports de votre outil auteur. Dans ILIAS 11.8, l’aide à l’import invite à contrôler les identifiants du manifeste. L’ajout d’une question ou d’une réponse peut aussi changer la manière dont un outil auteur reprend une tentative. [Aide de la version 11.8](https://github.com/ILIAS-eLearning/ILIAS/blob/5e36b5c876714285aa63eb666a76e4fd2fc2ca09/lang/ilias_en.lang#L4429-L4430)
+
+Depuis le dossier du kit, essayez d’abord la paire fournie. Remplacez ensuite les deux chemins par ceux de vos propres exports de la même édition. Le [comparateur](comparer.py) lit uniquement le manifeste à la racine de chaque ZIP, sur votre ordinateur. Il accepte un manifeste de 4 Mio au maximum, sans sous-manifeste.
+
+```sh
+python3 comparer.py paquets/atelier-2004-A.zip paquets/atelier-2004-B.zip
+```
+
+Pour la paire de l’exercice, le titre est inchangé, la salle passe de 204 à 208 et les repères comparés restent identiques. Si un autre outil renomme l’activité `i1` en `i2`, le relevé indique le retrait de `i1` et l’ajout de `i2`, même si le titre et le fichier d’entrée sont les mêmes. Gardez ces deux lignes pour demander au fournisseur comment sa plateforme rattache l’ancienne tentative à l’activité mise à jour.
+
+Le relevé compare les identifiants du manifeste, des organisations, des activités et des ressources. Pour chaque activité, il vérifie aussi le parent et la référence à la ressource. Il laisse de côté l’ordre des activités, l’organisation par défaut, les fichiers du cours et les questions internes. Pour savoir ce que retrouve Léa dans son dossier, faites l’essai sur la plateforme même si tous les repères concordent. Le code de sortie est 0 si les repères concordent, 1 si des différences sont relevées et 2 si la comparaison est impossible.
 
 ## Faire l’essai avec deux comptes fictifs par édition
 
