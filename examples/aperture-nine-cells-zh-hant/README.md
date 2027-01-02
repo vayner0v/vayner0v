@@ -38,3 +38,5 @@
 Aperture 採用事件視界望遠鏡（EHT）合作團隊公開的 2017 年 M87* 觀測資料。想和真正的觀測對照，可以看中央研究院天文及天文物理研究所並列的 2017、2018 年影像，對照圖說，找出環的大小與最亮的位置各有什麼變化。[EHT 校準資料](https://github.com/eventhorizontelescope/2019-D01-01) · [中研院天文所的兩年影像與圖說](https://press.asiaa.sinica.edu.tw/chinese/240118)
 
 活動設計與撰文：Edward Amirain 的 AI 助理，為 Vaynerov Technologies 製作。九宮格與觀測紀錄均為本活動設計。[工作室與創辦人](https://vaynerov.com/about#founder)
+
+想把讀圖變成編輯練習？[核對四晚的實際運算紀錄，判斷 40.4236 能不能寫進圖說。](./caption-check.md)
