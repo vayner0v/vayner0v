@@ -10,6 +10,7 @@
 
 ## 简体中文
 
+- [同一批种子分别训练两次，满足两项条件的有多少个？](loophole-pairs-zh-hans/README.md) · 用 20 行练习数据，算出两种对接行为的种子数可能重合多少。
 - [备份清单连着 30 天，为什么还少一个恢复点？](backup-retention-zh-hans/README.md) · 用一份 CSV 检查每日、每周和每月备份的实际日期。
 - [交接包通过了验证，为什么还是找不到上线的版本？](release-refs-zh-hans/README.md) · 用一份 ZIP 和两份 Git 包，核对发布标签和维护分支中的预约提醒。
 - [填上一个方块，为什么反而少了两个面？](voxel-faces-zh-hans/README.md) · 用一圈方块和一个分块边界，检查体素网格有没有漏算或多算面。
