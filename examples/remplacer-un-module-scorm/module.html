@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier de lecture · Version @REVISION@</title>
+<style>
+body { max-width: 38rem; margin: 3rem auto; padding: 0 1rem; font: 1.15rem/1.55 system-ui, sans-serif; color: #202328; background: #fafaf7 }
+button { font: inherit; padding: .4rem .8rem }
+</style>
+<main>
+<h1>Atelier de lecture</h1>
+<p>Version <strong>@REVISION@</strong> · Le rendez-vous a lieu en <strong>salle @ROOM@</strong>.</p>
+<p>Pour cet exercice, le bouton transmet un score fictif de @SCORE@ sur 100. À la réouverture du dossier déjà terminé, consultez le repère de salle et quittez le module sans appuyer sur le bouton.</p>
+<button id="save" disabled>Enregistrer @SCORE@ / 100 et terminer</button>
+<p id="message" role="status">Ouverture du module…</p>
+</main>
+<script>
+"use strict";
+const classic = "@EDITION@" === "12";
+const button = document.getElementById("save");
+const message = document.getElementById("message");
+const prefix = classic ? "cmi.core." : "cmi.";
+const method = classic
+    ? { begin: "LMSInitialize", end: "LMSFinish", get: "LMSGetValue", set: "LMSSetValue", commit: "LMSCommit", error: "LMSGetLastError" }
+    : { begin: "Initialize", end: "Terminate", get: "GetValue", set: "SetValue", commit: "Commit", error: "GetLastError" };
+const apiName = classic ? "API" : "API_1484_11";
+let api;
+let open = false;
+
+function findApi(start) {
+    let frame = start;
+    try {
+        for (let depth = 0; frame && depth < 100; depth++) {
+            if (frame[apiName]) return frame[apiName];
+            if (frame.parent === frame) break;
+            frame = frame.parent;
+        }
+    } catch {
+        // A cross-origin parent cannot expose its runtime to this page.
+    }
+    return null;
+}
+
+function requireSuccess(operation, ...args) {
+    if (String(api[method[operation]](...args)) !== "true")
+        throw new Error(method[operation] + " · code " + api[method.error]());
+}
+
+function read(key) {
+    const value = api[method.get](key);
+    const error = String(api[method.error]());
+    if (error !== "0") throw new Error(key + " · code " + error);
+    return value;
+}
+
+function finish() {
+    if (!open) return;
+    open = false;
+    requireSuccess("end", "");
+}
+
+function start() {
+    api = findApi(window) || findApi(window.opener);
+    if (!api) {
+        message.textContent = "Aperçu hors plateforme. Le suivi est indisponible.";
+        return;
+    }
+    requireSuccess("begin", "");
+    open = true;
+    const status = read(prefix + (classic ? "lesson_status" : "completion_status"));
+    const mode = read(prefix + (classic ? "lesson_mode" : "mode"));
+    const credit = read(prefix + "credit");
+    const passed = classic ? status === "passed" : read("cmi.success_status") === "passed";
+    const completed = passed || status === "completed";
+    if (completed || mode !== "normal" || credit !== "credit") {
+        message.textContent = "Consultation. Le module conserve le résultat existant.";
+        return;
+    }
+    if (["not attempted", "unknown"].includes(status)) {
+        requireSuccess("set", prefix + (classic ? "lesson_status" : "completion_status"), "incomplete");
+    }
+    button.disabled = false;
+    message.textContent = "Prêt pour la tentative fictive.";
+}
+
+button.addEventListener("click", () => {
+    button.disabled = true;
+    try {
+        const raw = "@SCORE@";
+        requireSuccess("set", prefix + "score.raw", raw);
+        if (classic) {
+            requireSuccess("set", prefix + "lesson_status", "passed");
+        } else {
+            requireSuccess("set", "cmi.score.scaled", String(Number(raw) / 100));
+            requireSuccess("set", "cmi.success_status", "passed");
+            requireSuccess("set", "cmi.completion_status", "completed");
+        }
+        requireSuccess("commit", "");
+        finish();
+        message.textContent = "La plateforme a accepté les appels de suivi. Fermez le module et vérifiez le résultat dans le rapport.";
+    } catch (error) {
+        message.textContent = "Enregistrement non confirmé. Vérifiez le rapport avant toute reprise. " + error.message;
+    }
+});
+
+window.addEventListener("pagehide", () => {
+    if (open) finish();
+});
+try {
+    start();
+} catch (error) {
+    message.textContent = "Suivi indisponible. " + error.message;
+}
+</script>
+</html>
