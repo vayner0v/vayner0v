@@ -64,6 +64,7 @@
 
 ## Deutsch
 
+- [Bleibt Tor 7 auf dem Titelbild?](bildausschnitt-ch/README.md) · Mit einem Lageplan den Tastaturzugang zum Bildzuschnitt und zwei gespeicherte Ansichten prüfen.
 - [Ist der Dienstag nach Pfingsten mitgemeint?](schulferien-zuerich/README.md) · Vier Zürcher CSV-Zeilen mit dem Schuljahresplan vergleichen und überlappende Ferientage einmal zählen.
 - [Bulle, 2125: Zu welcher Gemeinde gehört die Archivkarte?](bulle-2125/README.md#deutsch) · Drei historische Belege mit dem Freiburger Gemeindeverzeichnis in SQLite abgleichen.
 - [Kopieren fehlgeschlagen. Wohin springt die Tabtaste?](kopieren-tastatur/README.md) · Zwei Kopiertasten offline prüfen und das nächste Tastaturziel vergleichen
