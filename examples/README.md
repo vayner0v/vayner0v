@@ -82,6 +82,7 @@
 
 ## Français
 
+- [La rubrique est en français. Et la phrase à lire ?](traduction-en-attente-fr/README.md) · Trois aperçus à comparer avant et après la traduction d’une consigne.
 - [Deux comptes actifs par mois. Quelle offre de formation coûte le moins cher ?](comptes-actifs-fr-ch/README.md) · Comparez deux devis en francs suisses à partir de douze mois de connexions fictives.
 - [1345, c’est Le Lieu ou Le Séchey ?](vallee-de-joux-npa/README.md) · Tester les dix choix de localité dans un formulaire après la fusion de La Vallée de Joux.
 - [Comment retrouver « été » sans sélectionner « répétée » ?](mot-ete-fr/README.md) · Essayez deux recherches sur cinq titres de programme et vérifiez lesquels ressortent.
