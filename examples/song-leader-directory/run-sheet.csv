@@ -1,0 +1,13 @@
+Stage,Reader,Screen or action,Expected result,Observed result,Notes
+Before edit,Visitor,Filter by Northbank and Harmony,Kit alone (1),,
+Before edit,Visitor,Open Rowan from the full Northbank list,Warm-ups / no cover note visible,,
+Before edit,Member,Filter by Northbank and Harmony,Kit alone (1),,
+Before edit,Member,Open Rowan from the full Northbank list,Warm-ups / Thursday cover,,
+Edit awaiting approval,Visitor,Filter by Northbank and Harmony,Kit alone (1),,
+Edit awaiting approval,Visitor,Open Rowan from the full Northbank list,Warm-ups / no cover note visible,,
+Edit awaiting approval,Member,Filter by Northbank and Harmony,Kit alone (1),,
+Edit awaiting approval,Member,Open Rowan from the full Northbank list,Warm-ups / Thursday cover,,
+Edit approved,Visitor,Filter by Northbank and Harmony,Kit and Rowan (2),,
+Edit approved,Visitor,Open Rowan from the full Northbank list,Harmony / no cover note visible,,
+Edit approved,Member,Filter by Northbank and Harmony,Kit and Rowan (2),,
+Edit approved,Member,Open Rowan from the full Northbank list,Harmony / Tuesday cover,,
