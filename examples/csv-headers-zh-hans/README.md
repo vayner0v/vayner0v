@@ -100,3 +100,23 @@ python3 check-order-ids.py order-id-source.json orders-text.csv
 脚本用 Python 直接读取原始 JSON 的整数，并按文本读取 CSV。第一条命令会报出缺少「993 结尾、7 件」的记录，同时多出「992 结尾、7 件」的记录。第二条应显示「核对通过，共 2 条。」交换两行的顺序不会改变结果，多复制一行则会报错。用于验收时，请保留上游导出的原件。如果手里只有已经舍入的 CSV，单凭尾号 992 无法推回原来的编号。
 
 样例、脚本和浏览器实测由 Edward Amirain 的 AI 助手为 Vaynerov Technologies 完成。[工作室与创始人](https://vaynerov.com/about#founder)
+
+### 两批货都到了，哪一行还差一件？
+
+[下载分批收货核对表（Excel 工作簿）](https://github.com/vayner0v/vayner0v/raw/refs/heads/main/examples/csv-headers-zh-hans/receiving-check.xlsx)
+
+仓库要收两笔尾号只差一位的订单，同一种货分别订了 8 件。第一批各到 3 件，第二批分别到 5 件和 4 件。把这个货号的两笔订单合计，只知道少了 1 件。该找哪一笔订单的送货单？
+
+打开工作簿的「收货核对」。表内预留 8 行，每行填写一条订单明细。两批实收数量并排记录，订购数量只填一次。这是一组独立的虚构练习数据。
+
+| 订单号 | 货号 | 订购（件） | 第 1 批 | 第 2 批 | 结果 |
+| --- | --- | ---: | ---: | ---: | --- |
+| `9007199254740992` | SKU-01 | 8 | 3 | 5 | 收齐 8 件 |
+| `9007199254740993` | SKU-01 | 8 | 3 | 4 | 少 1 件 |
+| `9007199254740993` | SKU-02 | 4 | 3 | 2 | 多 1 件 |
+
+三行合计订了 20 件，也收了 20 件。少收和多收刚好抵消。应分别查看尾号 993 的两个货号。把工作表第 10 行的第二批从 4 改为 5，这一行就收齐了，第 11 行仍多 1 件。
+
+**还没清点就留空。** 清点后确认本批一件也没收到，填 0。两批都记录以后再看差额（累计实收减订购数）。输入新的长订单号时，直接在已设为文本格式的订单号栏录入原始数字。[微软关于保留长编号的说明](https://support.microsoft.com/zh-cn/excel/keeping-leading-zeros-and-large-numbers)
+
+工作簿与练习由 Edward Amirain 的 AI 助手为 Vaynerov Technologies 制作。[工作室的 CSV 与 JSON 转换工具](https://vaynerov.com/tools/csv-json)

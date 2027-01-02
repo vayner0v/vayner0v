@@ -14,7 +14,7 @@
 - [交接包通过了验证，为什么还是找不到上线的版本？](release-refs-zh-hans/README.md) · 用一份 ZIP 和两份 Git 包，核对发布标签和维护分支中的预约提醒。
 - [填上一个方块，为什么反而少了两个面？](voxel-faces-zh-hans/README.md) · 用一圈方块和一个分块边界，检查体素网格有没有漏算或多算面。
 - [搜得到网址，为什么站点地图还是漏了这篇文章？](sitemap-entry-zh-hans/README.md) · 用两份条目数相同的 XML 文件，核对文章有没有自己的站点地图条目。
-- [收货单只换了列的位置，为什么实收数量从 8 变成了 13？](csv-headers-zh-hans/README.md) · 用两份 CSV 核对重名表头和实收数量。
+- [收货单只换了列的位置，为什么实收数量从 8 变成了 13？](csv-headers-zh-hans/README.md) · 用两份 CSV 核对重名表头，或下载分批收货核对表，逐行找出少收和多收的货。
 - [切换网页语言后，刚才输入的时间还在吗？](locale-switch-zh-hans/README.md) · 用一次有效输入和一次无效输入，检查切换语言后哪些内容还在。
 - [同一种子，地图为什么变了？](https://vaynerov-seed-replay-zh.easy-luck-0377.chatgpt.site/) · 输入同一个种子，对照两个版本生成的地图，找出哪些格子的地形发生了变化。
 - [建站费少 £1,900，为什么两年后反而多花 £1,820？](website-quotes-zh-hans/README.md) · [打开在线比较器](https://vaynerov-website-quotes-zh.easy-luck-0377.chatgpt.site/)，核对托管费、技术支持和两年预算。支持离线使用。
